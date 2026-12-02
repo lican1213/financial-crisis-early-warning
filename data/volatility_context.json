@@ -1,38 +1,38 @@
 {
   "alert_role": "context_only_no_independent_family_or_notification_gate",
-  "as_of_date_utc": "2026-12-01",
+  "as_of_date_utc": "2026-12-02",
   "context": {
     "equity_vol_index_term_structure": {
-      "equity_index_spread_vix9d_minus_vix3m": 0.26,
-      "equity_index_spread_vix_minus_vix3m": -0.67,
+      "equity_index_spread_vix9d_minus_vix3m": -1.37,
+      "equity_index_spread_vix_minus_vix3m": -1.52,
       "instrument": "CBOE_EQUITY_IMPLIED_VOL_INDICES_NOT_VIX_FUTURES",
-      "near_term_equity_implied_vol_higher": true,
-      "observation_date": "2026-11-30"
+      "near_term_equity_implied_vol_higher": false,
+      "observation_date": "2026-12-01"
     },
     "indexes": {
       "VIX": {
-        "date": "2026-11-30",
+        "date": "2026-12-01",
         "source_url": "https://cdn.cboe.com/api/global/us_indices/daily_prices/VIX_History.csv",
         "tenor_days": 30,
-        "value": 21.96
+        "value": 19.26
       },
       "VIX3M": {
-        "date": "2026-11-30",
+        "date": "2026-12-01",
         "source_url": "https://cdn.cboe.com/api/global/us_indices/daily_prices/VIX3M_History.csv",
         "tenor_days": 90,
-        "value": 22.63
+        "value": 20.78
       },
       "VIX6M": {
-        "date": "2026-11-30",
+        "date": "2026-12-01",
         "source_url": "https://cdn.cboe.com/api/global/us_indices/daily_prices/VIX6M_History.csv",
         "tenor_days": 180,
-        "value": 23.97
+        "value": 22.34
       },
       "VIX9D": {
-        "date": "2026-11-30",
+        "date": "2026-12-01",
         "source_url": "https://cdn.cboe.com/api/global/us_indices/daily_prices/VIX9D_History.csv",
         "tenor_days": 9,
-        "value": 22.89
+        "value": 19.41
       }
     },
     "move": {
@@ -44,41 +44,41 @@
     },
     "treasury_realized_yield_volatility": {
       "DGS10": {
-        "observation_date": "2026-11-27",
-        "std_daily_yield_change_bp_20d": 6.13424,
+        "observation_date": "2026-12-01",
+        "std_daily_yield_change_bp_20d": 6.56466,
         "window": 20
       },
       "DGS2": {
-        "observation_date": "2026-11-27",
-        "std_daily_yield_change_bp_20d": 7.34775,
+        "observation_date": "2026-12-01",
+        "std_daily_yield_change_bp_20d": 7.43675,
         "window": 20
       },
       "DGS30": {
-        "observation_date": "2026-11-27",
-        "std_daily_yield_change_bp_20d": 4.95878,
+        "observation_date": "2026-12-01",
+        "std_daily_yield_change_bp_20d": 5.33607,
         "window": 20
       },
       "DGS5": {
-        "observation_date": "2026-11-27",
-        "std_daily_yield_change_bp_20d": 7.5007,
+        "observation_date": "2026-12-01",
+        "std_daily_yield_change_bp_20d": 7.72487,
         "window": 20
       }
     },
     "vx_futures": {
       "backwardation": false,
       "contract_basis": "STANDARD_MONTHLY_VX_FUTURES",
-      "f2_minus_f1": 0.2086,
+      "f2_minus_f1": 0.6711,
       "front": {
         "expiration_date": "2026-12-16",
-        "settlement": 21.4069,
+        "settlement": 19.5987,
         "symbol": "VX/Z6"
       },
       "second": {
         "expiration_date": "2027-01-20",
-        "settlement": 21.6155,
+        "settlement": 20.2698,
         "symbol": "VX/F7"
       },
-      "settlement_date": "2026-11-30",
+      "settlement_date": "2026-12-01",
       "source_url": "https://www.cboe.com/markets/us/futures/market-statistics/settlement/futures/daily"
     }
   },
