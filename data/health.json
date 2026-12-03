@@ -4,16 +4,16 @@
   "lagging_live_observations_business_days": {},
   "last_observation_dates": {
     "ANFCI": "2026-11-27",
-    "BAMLH0A0HYM2": "2026-12-01",
-    "BGCR": "2026-12-01",
+    "BAMLH0A0HYM2": "2026-12-02",
+    "BGCR": "2026-12-02",
     "DGS10": "2026-12-01",
     "DGS30": "2026-12-01",
     "NFCI": "2026-11-27",
-    "OFR_FSI": "2026-11-30",
-    "SOFR": "2026-12-01",
+    "OFR_FSI": "2026-12-01",
+    "SOFR": "2026-12-02",
     "STLFSI4": "2026-11-27",
-    "TGCR": "2026-12-01",
-    "VIXCLS": "2026-12-01"
+    "TGCR": "2026-12-02",
+    "VIXCLS": "2026-12-02"
   },
   "last_successful_data": true,
   "live_families": [
