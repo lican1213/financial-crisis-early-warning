@@ -5,8 +5,8 @@
   "confirmation_matches": {},
   "confirming_families": [],
   "critical_families": [],
-  "evidence_sha256": "5296ead2f608ba9817cb6ed7180d5f0ad845d0010bb0d27e580601a89152e58c",
-  "first_recorded_utc": "2026-12-03T21:49:31.686278+00:00",
+  "evidence_sha256": "643cb6ab5ef3d84ce1c6fa1d5ff7f758cafc515151459b332fa4855034efe61d",
+  "first_recorded_utc": "2026-12-04T19:05:05.026770+00:00",
   "observations": {
     "ANFCI": {
       "date": "2026-11-27",
@@ -14,14 +14,14 @@
       "value": -0.428
     },
     "BAMLH0A0HYM2": {
-      "date": "2026-12-02",
+      "date": "2026-12-03",
       "source": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
       "value": 3.48
     },
     "BGCR": {
-      "date": "2026-12-02",
+      "date": "2026-12-03",
       "source": "https://www.newyorkfed.org/markets/reference-rates/bgcr",
-      "value": 3.97
+      "value": 3.91
     },
     "DGS10": {
       "date": "2026-12-02",
@@ -39,14 +39,14 @@
       "value": -0.407
     },
     "OFR_FSI": {
-      "date": "2026-12-01",
+      "date": "2026-12-02",
       "source": "https://www.financialresearch.gov/financial-stress-index/data/fsi.csv",
-      "value": -1.747
+      "value": -1.783
     },
     "SOFR": {
-      "date": "2026-12-02",
+      "date": "2026-12-03",
       "source": "https://www.newyorkfed.org/markets/reference-rates/sofr",
-      "value": 3.99
+      "value": 3.93
     },
     "STLFSI4": {
       "date": "2026-11-27",
@@ -54,14 +54,14 @@
       "value": -0.143
     },
     "TGCR": {
-      "date": "2026-12-02",
+      "date": "2026-12-03",
       "source": "https://www.newyorkfed.org/markets/reference-rates/tgcr",
-      "value": 3.97
+      "value": 3.91
     },
     "VIXCLS": {
-      "date": "2026-12-02",
+      "date": "2026-12-03",
       "source": "https://fred.stlouisfed.org/series/VIXCLS",
-      "value": 18.38
+      "value": 18.46
     }
   },
   "present_families": [
