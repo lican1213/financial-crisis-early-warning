@@ -14,3 +14,5 @@ summary: Architecture decisions with explicit tradeoffs and supersession history
 - [ADR-0004: restore Sunday research within the existing hourly task](ADR-0004.md)
 
 Add a new ADR for material reversals rather than rewriting an adopted decision. Back to [master index](../_index.md).
+
+- [ADR-0005: Independent weekly report and hourly warning](ADR-0005.md)

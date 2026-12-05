@@ -46,11 +46,33 @@ class WorkflowSafetyTests(unittest.TestCase):
         self.assertIn("cron: '43 * * * *'", content)
         self.assertIn("git pull --rebase origin main", content)
 
-    def test_standalone_sunday_task_stays_paused_but_hourly_task_has_research_branch(self):
+    def test_weekly_exact_schedule_isolated_from_hourly_alert_gate(self):
         content = (ROOT / "docs/operations/CADENCE.md").read_text(encoding="utf-8")
-        self.assertIn("Paused ChatGPT", content)
-        self.assertIn("Sunday **10:00 Beijing time**", content)
-        self.assertNotIn("| Sunday | **10:00** | Existing ChatGPT", content)
+        # Only the current cadence table is authoritative, not historical ADR text.
+        table = content.split("## Delivery boundary", 1)[0]
+        hourly = [line for line in table.splitlines() if line.startswith("| Hourly |")]
+        weekly = [line for line in table.splitlines() if line.startswith("| Sunday 10:00 |")]
+        self.assertEqual(len(hourly), 1)
+        self.assertEqual(len(weekly), 1)
+        self.assertIn("condition-watch", hourly[0])
+        self.assertIn("including Sunday 10:00", hourly[0])
+        self.assertIn("only original four material-risk gates", hourly[0])
+        self.assertIn("Otherwise silent", hourly[0])
+        self.assertNotIn("six-module", hourly[0])
+        self.assertIn("exact-schedule", weekly[0])
+        self.assertIn("even without a crisis alert", weekly[0])
+        self.assertIn("not GitHub baseline or completed status", weekly[0])
+        self.assertIn("Missing sources/baseline writes must not suppress report", weekly[0])
+        self.assertNotIn("Paused ChatGPT", table)
+        self.assertNotIn("condition-watch", weekly[0])
+
+    def test_agent_contract_does_not_reintroduce_combined_weekly_route(self):
+        for name in ("AGENTS.md", "docs/operations/DEVELOPMENT.md"):
+            content = (ROOT / name).read_text(encoding="utf-8")
+            self.assertIn("ADR-0005", content)
+            self.assertIn("alert-only", content)
+            self.assertNotIn("No separate weekly task:", content)
+            self.assertNotIn("weekly report automation remains disabled", content)
 
     def test_cboe_context_covers_friday_us_close_without_feature_branch_writes(self):
         content = (ROOT / ".github/workflows/volatility.yml").read_text(encoding="utf-8")
