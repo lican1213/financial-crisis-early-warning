@@ -45,3 +45,7 @@ Tracking: [taskboard](../tasks.md), [point-in-time testing](../concepts/point-in
 - [Ponytail](https://github.com/DietrichGebert/ponytail): apply the minimal complete change, reuse existing code and avoid unnecessary dependencies; preserve nontrivial risk validation. Adopted in [development protocol](../../docs/operations/DEVELOPMENT.md), not installed as another runtime component.
 - [QuantConnect LEAN time frontier](https://github.com/QuantConnect/Lean), [time-slice specification](https://www.quantconnect.com/docs/v2/writing-algorithms/key-concepts/time-modeling/timeslices): release availability determines what is observable at each decision. Reuse [existing replay](../../src/fcews/backtest.py) for benchmark/coverage rather than importing a trading engine. [ALFRED official API](https://fred.stlouisfed.org/docs/api/fred/series_observations.html) distinguishes vintage revisions; raw licensed data stay outside Git. No new dependency.
 
+
+## 2026-12-06 — delivery fault isolation
+
+Re-read Healthchecks period/grace and Alertmanager routing patterns; [pingcap/dead-mans-switch](https://github.com/pingcap/dead-mans-switch) illustrates external pipeline probing. The existing heartbeat and source fallback are reused; restore the original fixed-schedule report independent of the conditional watcher. No external service deployed or new SLA guarantee. [ADR-0005](../decisions/ADR-0005.md).
