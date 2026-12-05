@@ -25,16 +25,16 @@
   },
   "DGS10": {
     "available_at_utc": null,
-    "date": "2026-12-02",
-    "retrieved_utc": "2026-12-03T21:49:32.211580+00:00",
+    "date": "2026-12-03",
+    "retrieved_utc": "2026-12-05T01:48:34.385712+00:00",
     "series": "DGS10",
     "source": "https://fred.stlouisfed.org/series/DGS10",
-    "value": 5.07
+    "value": 5.08
   },
   "DGS30": {
     "available_at_utc": null,
-    "date": "2026-12-02",
-    "retrieved_utc": "2026-12-03T21:49:32.221855+00:00",
+    "date": "2026-12-03",
+    "retrieved_utc": "2026-12-05T01:48:34.410152+00:00",
     "series": "DGS30",
     "source": "https://fred.stlouisfed.org/series/DGS30",
     "value": 5.42
