@@ -2,12 +2,12 @@
   "schema": "fcews.chatgpt.watchdog.v1",
   "origin": "automation_unverified_schedule",
   "scheduled_for_utc": null,
-  "checked_at_utc": "2026-12-06T13:18:19Z",
+  "checked_at_utc": "2026-12-06T14:11:36Z",
   "operational_only": true,
   "authorizes_notification": false,
   "last_successful_scheduled_poll_utc": "2026-12-06T10:24:51.924043+00:00",
   "run_id": "47638290499",
-  "heartbeat_age_minutes": 173.45,
+  "heartbeat_age_minutes": 226.73,
   "natural_run_intervals": null,
   "continuous_24h": null,
   "coverage": "partial",
@@ -16,10 +16,10 @@
   "delivery_status": "unknown",
   "evidence": [
     {
-      "indicator": "BAMLH0A0HYM2",
-      "value": 3.48,
+      "indicator": "VIXCLS",
+      "value": 18.46,
       "observation_date": "2026-12-03",
-      "source_url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
+      "source_url": "https://fred.stlouisfed.org/series/VIXCLS",
       "status": "verified"
     },
     {
@@ -30,13 +30,6 @@
       "status": "verified"
     },
     {
-      "indicator": "VIXCLS",
-      "value": 18.46,
-      "observation_date": "2026-12-03",
-      "source_url": "https://fred.stlouisfed.org/series/VIXCLS",
-      "status": "verified"
-    },
-    {
       "indicator": "DGS10",
       "value": 5.08,
       "observation_date": "2026-12-03",
@@ -44,10 +37,10 @@
       "status": "verified"
     },
     {
-      "indicator": "STLFSI4",
-      "value": -0.143,
-      "observation_date": "2026-11-27",
-      "source_url": "https://fred.stlouisfed.org/series/STLFSI4",
+      "indicator": "DGS30",
+      "value": 5.42,
+      "observation_date": "2026-12-03",
+      "source_url": "https://fred.stlouisfed.org/series/DGS30",
       "status": "verified"
     },
     {
@@ -65,6 +58,16 @@
       "status": "verified"
     },
     {
+      "indicator": "BAMLH0A0HYM2",
+      "source_url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
+      "status": "page_read_value_unavailable"
+    },
+    {
+      "indicator": "STLFSI4",
+      "source_url": "https://fred.stlouisfed.org/series/STLFSI4",
+      "status": "page_read_value_unavailable"
+    },
+    {
       "indicator": "OFR_FSI",
       "source_url": "https://www.financialresearch.gov/financial-stress-index/",
       "status": "page_read_value_unavailable"
@@ -75,26 +78,22 @@
       "status": "partial_review"
     },
     {
-      "indicator": "repo_Russia",
-      "source_url": "https://www.cbr.ru/eng/press/PR/?file=639318345979440968ENG_BOR.htm",
-      "observation_date": "2026-12-02",
-      "status": "scheduled_liquidity_operation_no_confirmed_contagion"
-    },
-    {
-      "indicator": "sovereign_energy_nonbank",
-      "source_url": "https://www.bankofengland.co.uk/financial-stability-report/2026/november-2026",
-      "status": "reviewed_background_risks_limited_cross_market_spillovers_reported"
+      "indicator": "private_credit",
+      "source_url": "https://www.federalreserve.gov/publications/files/financial-stability-report-20261113.pdf",
+      "status": "background_only"
     }
   ],
   "missing": [
+    "credit OAS value",
+    "STLFSI4 value",
     "OFR FSI value",
-    "MOVE and volatility term structure",
+    "MOVE and term structure",
     "repo spreads and dollar funding",
-    "30-year Treasury and liquidity",
+    "Treasury liquidity",
     "equity drawdowns",
     "comprehensive institutional and sovereign contagion review",
     "current private credit and CRE",
-    "current energy and emergency measures",
+    "energy and emergency measures",
     "historical deduplication and full four-gate review",
     "natural run history"
   ]
