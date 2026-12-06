@@ -2,13 +2,13 @@
   "schema": "fcews.chatgpt.watchdog.v1",
   "origin": "automation_unverified_schedule",
   "scheduled_for_utc": null,
-  "checked_at_utc": "2026-12-06T19:01:14Z",
+  "checked_at_utc": "2026-12-06T19:50:17Z",
   "operational_only": true,
   "authorizes_notification": false,
   "github": {
-    "last_natural_success_utc": "2026-12-06T18:15:07.589634Z",
-    "run_id": "47684062591",
-    "heartbeat_age_minutes": 46.10685,
+    "last_natural_success_utc": "2026-12-06T19:16:40.527455+00:00",
+    "run_id": "47690423647",
+    "heartbeat_age_minutes": 33.61,
     "natural_run_intervals_minutes": null,
     "continuous_24h": null,
     "full_poll_completed": true,
@@ -30,6 +30,13 @@
       "status": "normal"
     },
     {
+      "channel": "volatility",
+      "source_url": "https://fred.stlouisfed.org/series/VIXCLS",
+      "observation_date": "2026-12-03",
+      "value": 18.46,
+      "status": "normal"
+    },
+    {
       "channel": "sovereign",
       "source_url": "https://fred.stlouisfed.org/series/DGS10",
       "observation_date": "2026-12-03",
@@ -37,11 +44,11 @@
       "status": "elevated"
     },
     {
-      "channel": "volatility",
-      "source_url": "https://fred.stlouisfed.org/series/VIXCLS",
+      "channel": "sovereign",
+      "source_url": "https://fred.stlouisfed.org/series/DGS30",
       "observation_date": "2026-12-03",
-      "value": 18.46,
-      "status": "normal"
+      "value": 5.42,
+      "status": "elevated"
     },
     {
       "channel": "composite",
@@ -59,7 +66,7 @@
     },
     {
       "channel": "composite",
-      "source_url": "https://fred.stlouisfed.org/graph/?g=1Ykn9",
+      "source_url": "https://fred.stlouisfed.org/series/STLFSI4",
       "observation_date": "2026-11-27",
       "value": -0.143,
       "status": "normal"
@@ -81,8 +88,15 @@
     },
     {
       "channel": "institutional_contagion",
-      "source_url": "https://www.ecb.europa.eu/press/financial-stability-publications/fsr/html/ecb.fsr202611~e03b919d36.en.html",
-      "status": "search_result_reviewed_not_current_event_verification"
+      "source_url": "https://www.bcp.gov.py/es/web/institucional/w/bcp-aprueba-el-balance-de-exclusion-de-ueno-bank-y-avanza-hacia-la-transferencia-de-activos-y-pasivos",
+      "observation_date": "2026-12-03",
+      "status": "existing_resolution_progress_cross_market_contagion_not_established"
+    },
+    {
+      "channel": "institutional_contagion",
+      "source_url": "https://www.oas.org/fr/CIDH/jsForm/?File=%2Fen%2Fiachr%2Fmedia_center%2FPReleases%2F2026%2F272.asp",
+      "observation_date": "2026-12-04",
+      "status": "existing_Ueno_resolution_depositor_impact_not_new_failure"
     }
   ],
   "coverage": "partial",
@@ -91,12 +105,12 @@
     "OFR current value",
     "MOVE",
     "VIX index term structure",
-    "repo spreads and dollar funding breadth",
-    "30-year Treasury and liquidity",
+    "BGCR/TGCR and dollar funding breadth",
+    "Treasury liquidity",
     "major equity drawdowns",
     "complete global institutional contagion, private credit, CRE, energy and emergency policy verification",
     "same-basis regrading and historical alert deduplication",
-    "natural run history unavailable"
+    "natural run history API rejected"
   ],
   "decision": "unknown",
   "delivery_status": "unknown"
