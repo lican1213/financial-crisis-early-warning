@@ -1,6 +1,7 @@
 {
-  "checked_utc_date": "2026-12-05",
-  "observation": {
+  "checked_utc_date": "2026-12-06",
+  "error_type": "TimeoutError",
+  "previous": {
     "code": "ECB_NEW_CISS_EUROAREA",
     "date": "2026-12-03",
     "family": "system_context",
@@ -10,5 +11,5 @@
     "unit": "index_0_to_1",
     "value": 0.030352446789400845
   },
-  "status": "ok"
+  "status": "error"
 }
