@@ -1,0 +1,72 @@
+{
+  "schema": "fcews.chatgpt.watchdog.v1",
+  "origin": "manual_audit",
+  "scheduled_for_utc": null,
+  "checked_on_beijing": "2026-12-06",
+  "operational_only": true,
+  "authorizes_notification": false,
+  "github": {
+    "run_id": "47592056554",
+    "last_natural_success_utc": "2026-12-06T01:14:48.508796+00:00",
+    "previous_natural_run_completed_utc": "2026-12-05T19:29:54Z",
+    "gap_minutes_approx": 345,
+    "continuous_90min_sla": "failed"
+  },
+  "official_checks": [
+    {
+      "series": "VIXCLS",
+      "observation_date": "2026-12-03",
+      "value": 18.46,
+      "source": "https://fred.stlouisfed.org/series/VIXCLS",
+      "status": "read_verified"
+    },
+    {
+      "series": "BAMLH0A0HYM2",
+      "observation_date": "2026-12-03",
+      "value": 3.48,
+      "source": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
+      "status": "read_verified"
+    },
+    {
+      "series": "NFCI",
+      "observation_date": "2026-11-27",
+      "value": -0.407,
+      "source": "https://fred.stlouisfed.org/series/NFCI",
+      "status": "read_verified"
+    },
+    {
+      "series": "STLFSI4",
+      "observation_date": "2026-11-27",
+      "value": -0.143,
+      "source": "https://fred.stlouisfed.org/series/STLFSI4",
+      "status": "read_verified"
+    },
+    {
+      "series": "SOFR",
+      "observation_date": "2026-12-03",
+      "value": 3.93,
+      "source": "https://fred.stlouisfed.org/series/SOFR",
+      "status": "read_verified"
+    },
+    {
+      "series": "DGS10",
+      "observation_date": "2026-12-03",
+      "value": 5.08,
+      "source": "https://fred.stlouisfed.org/series/DGS10",
+      "status": "read_verified"
+    }
+  ],
+  "coverage": "partial",
+  "four_gate_review": "not_complete",
+  "decision": "unknown",
+  "delivery_status": "unknown",
+  "missing": [
+    "OFR FSI",
+    "ANFCI",
+    "direct Cboe Friday source",
+    "MOVE",
+    "complete repo and sovereign financing evidence",
+    "institutional contagion and other event review"
+  ],
+  "note": "Manual audit only; does not certify natural ChatGPT run, full market review, or user receipt. Official-page readings are distinct from repository snapshots."
+}
