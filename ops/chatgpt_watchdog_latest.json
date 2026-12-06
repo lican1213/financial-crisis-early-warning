@@ -2,12 +2,12 @@
   "schema": "fcews.chatgpt.watchdog.v1",
   "origin": "automation_unverified_schedule",
   "scheduled_for_utc": null,
-  "checked_at_utc": "2026-12-06T08:05:23Z",
+  "checked_at_utc": "2026-12-06T10:29:35Z",
   "operational_only": true,
   "authorizes_notification": false,
-  "github_last_natural_success_utc": "2026-12-06T01:41:48.009392Z",
-  "run_id": "47594390264",
-  "heartbeat_age_minutes": 383.58,
+  "github_last_natural_success_utc": "2026-12-06T10:24:51.924043Z",
+  "run_id": "47638290499",
+  "heartbeat_age_minutes": 4.72,
   "natural_run_intervals": null,
   "coverage": "partial",
   "four_gate_review": "partial",
@@ -65,22 +65,27 @@
     },
     {
       "channel": "institutional",
-      "source_url": "https://www.financialresearch.gov/press-releases/2026/12/04/ofr-releases-2026-annual-report-to-congress/",
+      "source_url": "https://www.federalreserve.gov/recentpostings.htm",
       "publication_date": "2026-12-04",
-      "status": "verified_report_context_not_current_event_clearance"
+      "status": "verified_recent_postings_not_global_clearance"
+    },
+    {
+      "channel": "funding",
+      "source_url": "https://www.cbr.ru/eng/press/PR/?file=639318345979440968ENG_BOR.htm",
+      "publication_date": "2026-12-02",
+      "status": "verified_scheduled_repo_resumption_no_confirmed_cross_market_contagion"
     }
   ],
   "missing": [
-    "OFR FSI original numerical observation",
+    "OFR FSI",
     "MOVE",
     "Cboe term structure",
     "repo spreads and dollar funding",
-    "Treasury liquidity",
+    "Treasury liquidity and 30-year yield",
     "equity drawdowns",
-    "current global institution/payment/sovereign event review",
+    "comprehensive global institution/payment/sovereign events",
     "private credit and CRE",
-    "energy and emergency central bank actions",
-    "natural run intervals and 24h continuity",
+    "energy disruption and comprehensive emergency central bank review",
     "historical user delivery deduplication"
   ],
   "candidate_count": 0
