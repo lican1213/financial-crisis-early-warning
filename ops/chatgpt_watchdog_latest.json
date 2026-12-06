@@ -2,27 +2,25 @@
   "schema": "fcews.chatgpt.watchdog.v1",
   "origin": "automation_unverified_schedule",
   "scheduled_for_utc": null,
-  "checked_at_utc": "2026-12-06T01:48:29Z",
+  "checked_at_utc": "2026-12-06T02:48:03Z",
   "checked_at_basis": "runtime_start_context_not_completion",
   "operational_only": true,
   "authorizes_notification": false,
   "github": {
     "run_id": "47594390264",
     "last_natural_success_utc": "2026-12-06T01:41:48.009392+00:00",
-    "heartbeat_age_minutes": 6.68,
+    "heartbeat_age_minutes": 66.25,
     "full_poll_completed": true,
     "candidate_count": 0,
-    "continuous_90min_sla": "failed",
     "observed_natural_start_gaps_minutes": [
-      27,
-      344.97,
-      13.82,
-      483.98,
       28.05,
-      483.92
+      484.01666666666665,
+      13.816666666666666,
+      344.96666666666664,
+      27
     ],
-    "gap_basis": "successful first-attempt schedule run creation times, not completion intervals",
-    "past_24h_complete": false
+    "past_24h_complete": false,
+    "continuous_90min_sla": "failed"
   },
   "official_checks": [
     {
@@ -30,30 +28,6 @@
       "observation_date": "2026-12-03",
       "value": 3.48,
       "source": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
-      "status": "read_verified",
-      "assessment": "no_independent_extreme_pressure_established"
-    },
-    {
-      "series": "STLFSI4",
-      "observation_date": "2026-11-27",
-      "value": -0.143,
-      "source": "https://fred.stlouisfed.org/series/STLFSI4",
-      "status": "read_verified",
-      "assessment": "no_independent_extreme_pressure_established"
-    },
-    {
-      "series": "NFCI",
-      "observation_date": "2026-11-27",
-      "value": -0.407,
-      "source": "https://fred.stlouisfed.org/series/NFCI",
-      "status": "read_verified",
-      "assessment": "no_independent_extreme_pressure_established"
-    },
-    {
-      "series": "ANFCI",
-      "observation_date": "2026-11-27",
-      "value": -0.428,
-      "source": "https://fred.stlouisfed.org/series/ANFCI",
       "status": "read_verified",
       "assessment": "no_independent_extreme_pressure_established"
     },
@@ -90,24 +64,46 @@
       "assessment": "elevated_yield_not_confirmed_contagion"
     },
     {
+      "series": "NFCI",
+      "observation_date": "2026-11-27",
+      "value": -0.407,
+      "source": "https://fred.stlouisfed.org/series/NFCI",
+      "status": "read_verified",
+      "assessment": "no_independent_extreme_pressure_established"
+    },
+    {
+      "series": "ANFCI",
+      "observation_date": "2026-11-27",
+      "value": -0.428,
+      "source": "https://fred.stlouisfed.org/series/ANFCI",
+      "status": "read_verified",
+      "assessment": "no_independent_extreme_pressure_established"
+    },
+    {
+      "series": "STLFSI4",
+      "observation_date": "2026-11-27",
+      "value": -0.143,
+      "source": "https://fred.stlouisfed.org/series/STLFSI4",
+      "status": "read_verified",
+      "assessment": "no_independent_extreme_pressure_established"
+    },
+    {
       "series": "OFR_FSI",
       "source": "https://www.financialresearch.gov/financial-stress-index/",
       "status": "page_read_value_unavailable"
     },
     {
       "series": "VIX_term",
-      "source": "https://www.cboe.com/tradable-products/vix/vix-historical-data",
-      "status": "page_read_csv_unavailable"
-    },
-    {
-      "series": "MOVE",
-      "source": "https://www.nasdaq.com/docs/global-indexes/global-markets-dashboard-dec-04-2026",
-      "status": "exchange_dashboard_read_not_ICE_original",
-      "value": 89.4,
-      "observation_date": "2026-12-04"
+      "source": "https://www.cboe.com/tradable-products/vix/vix-historical-data/",
+      "status": "page_read_values_unavailable"
     },
     {
       "series": "institutional_contagion",
+      "source": "https://www.federalreserve.gov/recentpostings.htm",
+      "status": "partial_review_no_qualifying_event_established"
+    },
+    {
+      "series": "ECB_stability",
       "source": "https://www.ecb.europa.eu/press/financial-stability-publications/fsr/html/ecb.fsr202611~e03b919d36.en.html",
       "status": "background_review_partial"
     }
@@ -117,14 +113,14 @@
   "decision": "unknown",
   "delivery_status": "unknown",
   "missing": [
-    "OFR current numeric value",
-    "direct Cboe Friday VIX and term structure/VX settlements",
-    "ICE original MOVE",
+    "OFR numeric value",
+    "Cboe Friday term structure and VX settlements",
+    "ICE MOVE",
     "BGCR/TGCR and broader dollar funding",
     "Treasury liquidity",
     "major index official drawdowns",
-    "complete current bank/fund/sovereign/payment/private credit/CRE/energy/emergency central bank event review",
-    "comparable aggregate risk rating"
+    "complete current institutional, private credit, CRE, energy and emergency policy event review",
+    "comparable aggregate rating"
   ],
-  "note": "No sufficient positive evidence for a new qualifying event in verified subset; no inference of normality for missing channels."
+  "note": "No sufficient positive evidence of a new qualifying event in verified subset; missing channels not assumed normal."
 }
