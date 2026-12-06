@@ -2,39 +2,56 @@
   "schema": "fcews.chatgpt.watchdog.v1",
   "origin": "automation_unverified_schedule",
   "scheduled_for_utc": null,
-  "checked_at_utc": "2026-12-06T19:50:17Z",
+  "checked_at_utc": "2026-12-06T23:21:19Z",
   "operational_only": true,
   "authorizes_notification": false,
-  "github": {
-    "last_natural_success_utc": "2026-12-06T19:16:40.527455+00:00",
-    "run_id": "47690423647",
-    "heartbeat_age_minutes": 33.61,
-    "natural_run_intervals_minutes": null,
-    "continuous_24h": null,
-    "full_poll_completed": true,
-    "candidate_count": 0
-  },
-  "official_evidence": [
+  "last_successful_scheduled_poll_utc": "2026-12-06T19:16:40.527455Z",
+  "run_id": "47690423647",
+  "heartbeat_age_minutes": 244.64,
+  "natural_run_intervals_minutes": null,
+  "past_24h_continuity": null,
+  "coverage": "partial",
+  "four_gate_review": "partial",
+  "decision": "unknown",
+  "delivery_status": "unknown",
+  "evidence": [
     {
       "channel": "credit",
       "source_url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
       "observation_date": "2026-12-03",
       "value": 3.48,
-      "status": "normal"
-    },
-    {
-      "channel": "funding",
-      "source_url": "https://fred.stlouisfed.org/series/SOFR",
-      "observation_date": "2026-12-03",
-      "value": 3.93,
-      "status": "normal"
+      "status": "checked_no_stress_breakout"
     },
     {
       "channel": "volatility",
-      "source_url": "https://fred.stlouisfed.org/series/VIXCLS",
-      "observation_date": "2026-12-03",
-      "value": 18.46,
-      "status": "normal"
+      "source_url": "https://www.cboe.com/data/quotes/vix/metrics",
+      "observation_date": "2026-12-04",
+      "value": 21.67,
+      "status": "checked"
+    },
+    {
+      "channel": "volatility",
+      "source_url": "https://www.cboe.com/markets/us/futures/market-statistics/settlement/futures/daily",
+      "observation_date": "2026-12-04",
+      "value": {
+        "front": 20.6876,
+        "second": 21.207
+      },
+      "status": "checked_contango"
+    },
+    {
+      "channel": "composite",
+      "source_url": "https://fred.stlouisfed.org/series/NFCI",
+      "observation_date": "2026-11-27",
+      "value": -0.407,
+      "status": "checked"
+    },
+    {
+      "channel": "composite",
+      "source_url": "https://fred.stlouisfed.org/series/ANFCI",
+      "observation_date": "2026-11-27",
+      "value": -0.428,
+      "status": "checked"
     },
     {
       "channel": "sovereign",
@@ -44,74 +61,37 @@
       "status": "elevated"
     },
     {
-      "channel": "sovereign",
-      "source_url": "https://fred.stlouisfed.org/series/DGS30",
+      "channel": "equity",
+      "source_url": "https://fred.stlouisfed.org/series/SP500",
       "observation_date": "2026-12-03",
-      "value": 5.42,
-      "status": "elevated"
+      "value": 7405.98,
+      "status": "checked_partial"
     },
     {
-      "channel": "composite",
-      "source_url": "https://fred.stlouisfed.org/series/NFCI",
+      "channel": "institution",
+      "source_url": "https://www.banking.senate.gov/imo/media/doc/20261202_letter_to_treasury_oig_reunitedfidelitybank.pdf",
       "observation_date": "2026-11-27",
-      "value": -0.407,
-      "status": "normal"
+      "status": "historical_failure_confirmed_contagion_not_established"
     },
     {
-      "channel": "composite",
-      "source_url": "https://fred.stlouisfed.org/series/ANFCI",
-      "observation_date": "2026-11-27",
-      "value": -0.428,
-      "status": "normal"
-    },
-    {
-      "channel": "composite",
-      "source_url": "https://fred.stlouisfed.org/series/STLFSI4",
-      "observation_date": "2026-11-27",
-      "value": -0.143,
-      "status": "normal"
-    },
-    {
-      "channel": "volatility",
-      "source_url": "https://www.cboe.com/markets/us/futures/market-statistics/settlement/futures/daily/",
-      "observation_date": "2026-12-04",
-      "value": {
-        "front": 20.6876,
-        "second": 21.207
-      },
-      "status": "normal_contango"
+      "channel": "funding",
+      "source_url": "https://www.newyorkfed.org/markets/reference-rates/sofr",
+      "status": "page_read_value_unavailable"
     },
     {
       "channel": "composite",
       "source_url": "https://www.financialresearch.gov/financial-stress-index/",
-      "status": "current_value_unavailable"
-    },
-    {
-      "channel": "institutional_contagion",
-      "source_url": "https://www.bcp.gov.py/es/web/institucional/w/bcp-aprueba-el-balance-de-exclusion-de-ueno-bank-y-avanza-hacia-la-transferencia-de-activos-y-pasivos",
-      "observation_date": "2026-12-03",
-      "status": "existing_resolution_progress_cross_market_contagion_not_established"
-    },
-    {
-      "channel": "institutional_contagion",
-      "source_url": "https://www.oas.org/fr/CIDH/jsForm/?File=%2Fen%2Fiachr%2Fmedia_center%2FPReleases%2F2026%2F272.asp",
-      "observation_date": "2026-12-04",
-      "status": "existing_Ueno_resolution_depositor_impact_not_new_failure"
+      "status": "page_read_value_unavailable"
     }
   ],
-  "coverage": "partial",
-  "four_gate_review": "partial",
   "missing": [
-    "OFR current value",
+    "current OFR FSI and STLFSI4",
     "MOVE",
-    "VIX index term structure",
-    "BGCR/TGCR and dollar funding breadth",
-    "Treasury liquidity",
-    "major equity drawdowns",
-    "complete global institutional contagion, private credit, CRE, energy and emergency policy verification",
-    "same-basis regrading and historical alert deduplication",
-    "natural run history API rejected"
-  ],
-  "decision": "unknown",
-  "delivery_status": "unknown"
+    "SOFR repo dollar funding values",
+    "Treasury liquidity and 30y",
+    "full equity drawdowns",
+    "full institutional sovereign payment private credit CRE energy and central bank event coverage",
+    "natural run history",
+    "same-date full threshold review and historical delivery dedup"
+  ]
 }
