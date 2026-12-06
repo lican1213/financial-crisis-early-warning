@@ -2,91 +2,99 @@
   "schema": "fcews.chatgpt.watchdog.v1",
   "origin": "automation_unverified_schedule",
   "scheduled_for_utc": null,
-  "checked_at_utc": "2026-12-06T10:29:35Z",
+  "checked_at_utc": "2026-12-06T10:37:15Z",
   "operational_only": true,
   "authorizes_notification": false,
-  "github_last_natural_success_utc": "2026-12-06T10:24:51.924043Z",
+  "last_successful_scheduled_poll_utc": "2026-12-06T10:24:51.924043+00:00",
   "run_id": "47638290499",
-  "heartbeat_age_minutes": 4.72,
+  "heartbeat_age_minutes": 12.38,
   "natural_run_intervals": null,
+  "continuous_24h": null,
   "coverage": "partial",
   "four_gate_review": "partial",
   "decision": "unknown",
   "delivery_status": "unknown",
-  "official_evidence": [
+  "evidence": [
     {
-      "channel": "credit",
+      "indicator": "BAMLH0A0HYM2",
       "source_url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
       "observation_date": "2026-12-03",
       "value": 3.48,
-      "status": "verified_observation"
+      "status": "verified"
     },
     {
-      "channel": "volatility",
-      "source_url": "https://fred.stlouisfed.org/series/VIXCLS",
-      "observation_date": "2026-12-03",
-      "value": 18.46,
-      "status": "verified_observation"
-    },
-    {
-      "channel": "funding",
+      "indicator": "SOFR",
       "source_url": "https://fred.stlouisfed.org/series/SOFR",
       "observation_date": "2026-12-03",
       "value": 3.93,
-      "status": "verified_observation"
+      "status": "verified"
     },
     {
-      "channel": "sovereign",
+      "indicator": "DGS10",
       "source_url": "https://fred.stlouisfed.org/series/DGS10",
       "observation_date": "2026-12-03",
       "value": 5.08,
-      "status": "verified_observation"
+      "status": "verified"
     },
     {
-      "channel": "system",
+      "indicator": "VIXCLS",
+      "source_url": "https://fred.stlouisfed.org/series/VIXCLS",
+      "observation_date": "2026-12-03",
+      "value": 18.46,
+      "status": "verified"
+    },
+    {
+      "indicator": "STLFSI4",
       "source_url": "https://fred.stlouisfed.org/series/STLFSI4",
       "observation_date": "2026-11-27",
       "value": -0.143,
-      "status": "verified_observation"
+      "status": "verified"
     },
     {
-      "channel": "system",
+      "indicator": "NFCI",
       "source_url": "https://fred.stlouisfed.org/series/NFCI",
       "observation_date": "2026-11-27",
       "value": -0.407,
-      "status": "verified_observation"
+      "status": "verified"
     },
     {
-      "channel": "system",
+      "indicator": "ANFCI",
       "source_url": "https://fred.stlouisfed.org/series/ANFCI",
       "observation_date": "2026-11-27",
       "value": -0.428,
-      "status": "verified_observation"
+      "status": "verified"
     },
     {
-      "channel": "institutional",
-      "source_url": "https://www.federalreserve.gov/recentpostings.htm",
-      "publication_date": "2026-12-04",
-      "status": "verified_recent_postings_not_global_clearance"
+      "indicator": "VX",
+      "source_url": "https://www.cboe.com/markets/us/futures/market-statistics/settlement/futures/daily/",
+      "observation_date": "2026-12-04",
+      "value": {
+        "front": 20.6876,
+        "second": 21.207
+      },
+      "status": "verified"
     },
     {
-      "channel": "funding",
-      "source_url": "https://www.cbr.ru/eng/press/PR/?file=639318345979440968ENG_BOR.htm",
-      "publication_date": "2026-12-02",
-      "status": "verified_scheduled_repo_resumption_no_confirmed_cross_market_contagion"
+      "indicator": "OFR_FSI",
+      "source_url": "https://www.financialresearch.gov/financial-stress-index/",
+      "status": "value_unavailable"
+    },
+    {
+      "indicator": "institutional_risk",
+      "source_url": "https://www.financialresearch.gov/annual-reports/2026-annual-report/",
+      "status": "publication_page_only"
     }
   ],
   "missing": [
-    "OFR FSI",
+    "OFR FSI current value",
     "MOVE",
-    "Cboe term structure",
+    "VIX9D/VIX3M",
     "repo spreads and dollar funding",
-    "Treasury liquidity and 30-year yield",
+    "30-year Treasury and liquidity",
     "equity drawdowns",
-    "comprehensive global institution/payment/sovereign events",
+    "institutional contagion and sovereign events comprehensive review",
     "private credit and CRE",
-    "energy disruption and comprehensive emergency central bank review",
-    "historical user delivery deduplication"
-  ],
-  "candidate_count": 0
+    "energy disruption and emergency central bank actions",
+    "historical alert deduplication and full four-gate review"
+  ]
 }
