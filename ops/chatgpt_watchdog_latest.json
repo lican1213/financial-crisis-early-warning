@@ -2,12 +2,12 @@
   "schema": "fcews.chatgpt.watchdog.v1",
   "origin": "automation_unverified_schedule",
   "scheduled_for_utc": null,
-  "checked_at_utc": "2026-12-07T08:27:30Z",
+  "checked_at_utc": "2026-12-07T08:47:02Z",
   "operational_only": true,
   "authorizes_notification": false,
   "last_successful_scheduled_poll_utc": "2026-12-07T01:52:24.895449Z",
   "run_id": "47731800374",
-  "heartbeat_age_minutes": 395.085,
+  "heartbeat_age_minutes": 414.62,
   "natural_run_intervals": null,
   "coverage": "partial",
   "four_gate_review": "partial",
@@ -18,30 +18,6 @@
       "source_url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
       "observation_date": "2026-12-03",
       "value": 3.48,
-      "status": "read"
-    },
-    {
-      "source_url": "https://fred.stlouisfed.org/series/VIXCLS",
-      "observation_date": "2026-12-03",
-      "value": 18.46,
-      "status": "read"
-    },
-    {
-      "source_url": "https://fred.stlouisfed.org/series/SOFR",
-      "observation_date": "2026-12-03",
-      "value": 3.93,
-      "status": "read"
-    },
-    {
-      "source_url": "https://fred.stlouisfed.org/series/DGS10",
-      "observation_date": "2026-12-03",
-      "value": 5.08,
-      "status": "read"
-    },
-    {
-      "source_url": "https://fred.stlouisfed.org/series/STLFSI4",
-      "observation_date": "2026-11-27",
-      "value": -0.143,
       "status": "read"
     },
     {
@@ -57,26 +33,62 @@
       "status": "read"
     },
     {
-      "source_url": "https://www.bankofengland.co.uk/financial-stability-report/2026/november-2026",
-      "status": "read; limited cross-market spillovers, vulnerabilities remain"
+      "source_url": "https://fred.stlouisfed.org/graph/?graph_id=1291976",
+      "observation_date": "2026-11-27",
+      "value": -0.143,
+      "status": "read"
     },
     {
-      "source_url": "https://www.federalreserve.gov/recentpostings.htm",
-      "status": "read; partial institutional review"
+      "source_url": "https://fred.stlouisfed.org/series/DGS10",
+      "observation_date": "2026-12-03",
+      "value": 5.08,
+      "status": "read"
     },
     {
-      "source_url": "https://www.cbr.ru/eng/press/pr/?file=639318345979440968ENG_BOR.htm",
-      "publication_date": "2026-12-02",
-      "status": "read; scheduled repo auctions, year-end liquidity imbalances"
+      "source_url": "https://fred.stlouisfed.org/series/DGS30",
+      "observation_date": "2026-12-03",
+      "value": 5.42,
+      "status": "read"
+    },
+    {
+      "source_url": "https://www.cboe.com/data/quotes/vix/metrics",
+      "observation_date": "2026-12-04",
+      "value": 21.67,
+      "status": "read"
+    },
+    {
+      "source_url": "https://www.cboe.com/markets/us/futures/market-statistics/settlement/futures/daily/",
+      "observation_date": "2026-12-04",
+      "value": {
+        "front": 20.6876,
+        "second": 21.207
+      },
+      "status": "read; contango"
+    },
+    {
+      "source_url": "https://www.financialresearch.gov/financial-stress-index/",
+      "status": "page read; current numerical observation not extracted"
+    },
+    {
+      "source_url": "https://www.newyorkfed.org/markets/reference-rates/sofr",
+      "status": "page read; current numerical observation not extracted"
+    },
+    {
+      "source_url": "https://www.newyorkfed.org/markets/reference-rates/tgcr",
+      "status": "page read; current numerical observation not extracted"
+    },
+    {
+      "source_url": "https://www.newyorkfed.org/markets/reference-rates/bgcr",
+      "status": "page read; current numerical observation not extracted"
     }
   ],
   "missing": [
-    "OFR FSI",
-    "MOVE and Cboe term structure",
-    "repo spreads and dollar funding",
-    "30-year yield and Treasury liquidity",
+    "OFR FSI current value",
+    "SOFR/TGCR/BGCR numerical independent confirmation and dollar funding",
+    "MOVE and implied volatility index tenor series",
+    "Treasury liquidity",
     "equity drawdowns",
-    "comprehensive institutional contagion, private credit, CRE and energy review",
-    "natural run intervals"
+    "current institutional contagion, private credit, CRE, energy and emergency central bank review",
+    "natural run intervals; workflow API rejected"
   ]
 }
