@@ -2,13 +2,18 @@
   "schema": "fcews.chatgpt.watchdog.v1",
   "origin": "automation_unverified_schedule",
   "scheduled_for_utc": null,
-  "checked_at_utc": "2026-12-07T17:30:27Z",
+  "checked_at_utc": "2026-12-07T18:48:10Z",
   "operational_only": true,
   "authorizes_notification": false,
   "last_successful_scheduled_poll_utc": "2026-12-07T11:35:17.015747Z",
   "run_id": "47811560971",
-  "heartbeat_age_minutes": 355.17,
-  "natural_run_intervals_minutes": null,
+  "heartbeat_age_minutes": 432.88,
+  "natural_run_intervals_minutes": [
+    157.71666666666667,
+    425.1666666666667,
+    73.15,
+    322.56666666666666
+  ],
   "coverage": "partial",
   "four_gate_review": "partial",
   "decision": "unknown",
@@ -16,23 +21,48 @@
   "candidate_count": 0,
   "evidence": {
     "credit": {
-      "source_url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
-      "observation_date": "2026-12-04",
-      "value": 3.55,
-      "status": "read"
-    },
-    "volatility": {
-      "source_url": "https://fred.stlouisfed.org/series/VIXCLS",
-      "observation_date": "2026-12-04",
-      "value": 21.67,
-      "status": "read"
-    },
-    "sovereign": {
-      "source_url": "https://fred.stlouisfed.org/series/DGS10",
+      "source_url": "https://fred.stlouisfed.org/graph/?graph_id=1177453",
       "observation_date": "2026-12-03",
-      "value": 5.08,
+      "value": 3.48,
       "status": "read"
     },
+    "volatility": [
+      {
+        "source_url": "https://fred.stlouisfed.org/graph/?g=i3X1",
+        "observation_date": "2026-12-03",
+        "value": 18.46,
+        "status": "read"
+      },
+      {
+        "source_url": "https://www.cboe.com/markets/us/futures/market-statistics/settlement/futures/daily/",
+        "observation_date": "2026-12-04",
+        "value": {
+          "front": 20.6876,
+          "second": 21.207
+        },
+        "status": "read_contango"
+      }
+    ],
+    "funding": {
+      "source_url": "https://fred.stlouisfed.org/series/SOFR",
+      "observation_date": "2026-12-04",
+      "value": 3.91,
+      "status": "read"
+    },
+    "sovereign": [
+      {
+        "source_url": "https://fred.stlouisfed.org/series/DGS10",
+        "observation_date": "2026-12-03",
+        "value": 5.08,
+        "status": "read"
+      },
+      {
+        "source_url": "https://fred.stlouisfed.org/series/DGS30",
+        "observation_date": "2026-12-03",
+        "value": 5.42,
+        "status": "read"
+      }
+    ],
     "composite": [
       {
         "source_url": "https://fred.stlouisfed.org/series/STLFSI4",
@@ -57,25 +87,31 @@
         "status": "page_read_value_unavailable"
       }
     ],
-    "funding": {
-      "source_url": "https://www.newyorkfed.org/markets/reference-rates/sofr",
-      "status": "page_read_value_unavailable"
-    },
-    "institutional": {
-      "source_url": "https://www.bis.org/publications/aer-2026/high-public-debt-shifting-financial-markets",
-      "status": "background_only_not_current_event"
-    }
+    "equity": [
+      {
+        "source_url": "https://fred.stlouisfed.org/series/SP500",
+        "observation_date": "2026-12-03",
+        "value": 7405.98,
+        "status": "read"
+      },
+      {
+        "source_url": "https://fred.stlouisfed.org/series/NASDAQCOM",
+        "observation_date": "2026-12-04",
+        "value": 24186.78,
+        "status": "read"
+      }
+    ]
   },
   "missing": [
+    "latest credit and VIX observations beyond Dec 3",
     "MOVE",
-    "VIX9D/VIX3M/VX settlements",
-    "SOFR/BGCR/TGCR current values",
-    "OFR current value",
+    "VIX9D/VIX3M",
+    "BGCR/TGCR",
     "dollar funding breadth",
-    "Treasury liquidity and 30-year yield",
-    "equity drawdowns",
-    "current primary institution/payment/CRE/private credit/energy event coverage",
-    "natural run intervals",
+    "OFR current value",
+    "Treasury liquidity",
+    "full equity drawdowns",
+    "current primary bank/fund/sovereign/payment/CRE/private credit/energy and central bank event coverage",
     "historical alert deduplication"
   ]
 }
