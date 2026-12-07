@@ -2,14 +2,21 @@
   "schema": "fcews.chatgpt.watchdog.v1",
   "origin": "automation_unverified_schedule",
   "scheduled_for_utc": null,
-  "checked_at_utc": "2026-12-06T23:48:00Z",
+  "checked_at_utc": "2026-12-07T02:06:57Z",
   "operational_only": true,
   "authorizes_notification": false,
-  "last_successful_scheduled_poll_utc": "2026-12-06T19:16:40.527455Z",
-  "run_id": "47690423647",
-  "heartbeat_age_minutes": 271.32,
-  "natural_run_intervals_minutes": null,
-  "past_24h_continuity": null,
+  "last_successful_scheduled_poll_utc": "2026-12-07T01:52:24.895449Z",
+  "run_id": "47731800374",
+  "heartbeat_age_minutes": 14.535083333333333,
+  "natural_run_intervals_minutes": [
+    73.15,
+    322.57,
+    61.57,
+    470.33,
+    56.5,
+    466.48
+  ],
+  "past_24h_continuity": false,
   "coverage": "partial",
   "four_gate_review": "partial",
   "decision": "unknown",
@@ -20,13 +27,6 @@
       "source_url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
       "observation_date": "2026-12-03",
       "value": 3.48,
-      "status": "checked"
-    },
-    {
-      "channel": "volatility",
-      "source_url": "https://fred.stlouisfed.org/series/VIXCLS",
-      "observation_date": "2026-12-03",
-      "value": 18.46,
       "status": "checked"
     },
     {
@@ -111,26 +111,36 @@
       "status": "unavailable"
     },
     {
-      "channel": "institution",
-      "source_url": "https://www.cbr.ru/eng/press/pr/?file=639318345979440968ENG_BOR.htm",
-      "observation_date": "2026-12-02",
-      "status": "scheduled_repo_auctions_year_end_liquidity_no_contagion_established"
+      "channel": "volatility",
+      "source_url": "https://www.cboe.com/data/quotes/vix/metrics",
+      "observation_date": "2026-12-04",
+      "value": 21.67,
+      "status": "checked_rising"
+    },
+    {
+      "channel": "volatility",
+      "source_url": "https://www.cboe.com/tradable-products/vix/term-structure/",
+      "observation_date": "2026-12-04",
+      "value": {
+        "first": 22.88,
+        "second": 21.94
+      },
+      "status": "checked_near_term_inversion_SPX_options_not_VX"
     },
     {
       "channel": "institution",
-      "source_url": "https://www.federalreserve.gov/recentpostings.htm",
-      "observation_date": "2026-12-04",
-      "status": "recent_postings_checked_partial"
+      "source_url": "https://www.ecb.europa.eu/press/financial-stability-publications/fsr/html/ecb.fsr202611~e03b919d36.en.html",
+      "status": "background_only_not_current_event_verification"
     }
   ],
   "missing": [
-    "OFR FSI value",
-    "MOVE and equity implied volatility index term structure",
+    "OFR FSI current value",
+    "MOVE",
     "BGCR TGCR and broader dollar funding",
     "Treasury liquidity",
     "full equity drawdowns",
     "full sovereign institution fund payment private credit CRE energy and central bank event coverage",
-    "natural run history endpoint rejected",
     "full same-date threshold review and historical delivery dedup"
-  ]
+  ],
+  "notes": "Run context start timestamp used as check time reference; exact completion time unavailable. Repository feed candidate_count=0; independent credit and SOFR do not corroborate volatility rise. Natural successful run list shows multi-hour gaps; no claim of complete coverage."
 }
