@@ -2,13 +2,13 @@
   "schema": "fcews.chatgpt.watchdog.v1",
   "origin": "automation_unverified_schedule",
   "scheduled_for_utc": null,
-  "checked_at_utc": "2026-12-07T12:30:16Z",
+  "checked_at_utc": "2026-12-07T13:35:30Z",
   "operational_only": true,
   "authorizes_notification": false,
   "github": {
     "last_successful_scheduled_poll_utc": "2026-12-07T11:35:17.015747+00:00",
     "run_id": "47811560971",
-    "heartbeat_age_minutes": 55,
+    "heartbeat_age_minutes": 120.2,
     "natural_run_intervals_minutes": null,
     "full_poll_completed": true,
     "candidate_count": 0
@@ -25,8 +25,8 @@
     {
       "channel": "funding",
       "series": "SOFR",
-      "observation_date": "2026-12-03",
-      "value": 3.93,
+      "observation_date": "2026-12-04",
+      "value": 3.91,
       "source_url": "https://fred.stlouisfed.org/series/SOFR",
       "status": "verified_observation"
     },
@@ -63,19 +63,19 @@
       "status": "verified_observation"
     },
     {
+      "channel": "sovereign",
+      "series": "DGS30",
+      "observation_date": "2026-12-03",
+      "value": 5.42,
+      "source_url": "https://fred.stlouisfed.org/series/DGS30",
+      "status": "verified_observation"
+    },
+    {
       "channel": "equity",
       "series": "SP500",
       "observation_date": "2026-12-03",
       "value": 7405.98,
       "source_url": "https://fred.stlouisfed.org/series/SP500",
-      "status": "verified_observation"
-    },
-    {
-      "channel": "equity",
-      "series": "NASDAQCOM",
-      "observation_date": "2026-12-04",
-      "value": 24186.78,
-      "source_url": "https://fred.stlouisfed.org/series/NASDAQCOM",
       "status": "verified_observation"
     },
     {
@@ -96,9 +96,9 @@
     },
     {
       "channel": "funding",
-      "source_url": "https://www.cbr.ru/eng/press/pr/?file=639318345979440968ENG_BOR.htm",
       "publication_date": "2026-12-02",
-      "status": "verified_scheduled_repo_announcement_no_cross_market_contagion_established"
+      "source_url": "https://www.cbr.ru/eng/press/PR/?file=639318345979440968ENG_BOR.htm",
+      "status": "scheduled_repo_announcement_no_cross_market_contagion_established"
     },
     {
       "channel": "composite",
@@ -112,11 +112,10 @@
     "OFR FSI value",
     "MOVE",
     "VIX index tenor structure",
-    "BGCR/TGCR independent values",
+    "BGCR/TGCR",
     "broader dollar funding",
-    "DGS30 independent value",
     "Treasury liquidity",
-    "equity peak drawdowns",
+    "NASDAQCOM and equity peak drawdowns",
     "global institutional and sovereign event coverage",
     "private credit and CRE",
     "energy disruption",
