@@ -2,82 +2,98 @@
   "schema": "fcews.chatgpt.watchdog.v1",
   "origin": "automation_unverified_schedule",
   "scheduled_for_utc": null,
-  "checked_at_utc": "2026-12-07T16:00:57Z",
+  "checked_at_utc": "2026-12-07T17:08:06Z",
   "operational_only": true,
   "authorizes_notification": false,
-  "github": {
-    "last_successful_scheduled_poll_utc": "2026-12-07T11:35:17.015747+00:00",
-    "run_id": "47811560971",
-    "heartbeat_age_minutes": 265.7,
-    "natural_run_intervals_minutes": null,
-    "full_poll_completed": true,
-    "candidate_count": 0
-  },
-  "official_evidence": [
-    {
-      "channel": "credit",
-      "series": "BAMLH0A0HYM2",
-      "observation_date": "2026-12-04",
-      "value": 3.55,
-      "source_url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
-      "status": "verified_observation"
-    },
-    {
-      "channel": "funding",
-      "series": "SOFR",
-      "observation_date": "2026-12-04",
-      "value": 3.91,
-      "source_url": "https://fred.stlouisfed.org/series/SOFR",
-      "status": "verified_observation"
-    },
-    {
-      "channel": "composite",
-      "series": "NFCI",
-      "observation_date": "2026-11-27",
-      "value": -0.407,
-      "source_url": "https://fred.stlouisfed.org/series/NFCI",
-      "status": "verified_observation"
-    },
-    {
-      "channel": "volatility",
-      "series": "VIXCLS",
-      "observation_date": "2026-12-04",
-      "value": 21.67,
-      "source_url": "https://fred.stlouisfed.org/series/VIXCLS",
-      "status": "verified_observation"
-    },
-    {
-      "channel": "funding",
-      "publication_date": "2026-12-02",
-      "source_url": "https://www.cbr.ru/eng/press/PR/?file=639318345979440968ENG_BOR.htm",
-      "status": "scheduled_repo_announcement_no_cross_market_contagion_established"
-    },
-    {
-      "channel": "institutional",
-      "publication_date": "2026-12-02",
-      "source_url": "https://eba.europa.eu/publications-and-media/press-releases/latest-eba-mrel-dashboard-shows-stable-requirements-and-continued-preference-bail-resolution",
-      "status": "stable_requirements_as_of_June_not_current_event"
-    }
-  ],
+  "last_successful_scheduled_poll_utc": "2026-12-07T11:35:17.015747Z",
+  "run_id": "47811560971",
+  "heartbeat_age_minutes": 332.82,
+  "natural_run_intervals_minutes": null,
   "coverage": "partial",
   "four_gate_review": "partial",
-  "missing": [
-    "OFR FSI",
-    "STLFSI4",
-    "ANFCI",
-    "MOVE",
-    "volatility term structures",
-    "BGCR/TGCR",
-    "broader dollar funding",
-    "Treasury yields and liquidity",
-    "equity drawdowns",
-    "global institutional and sovereign events",
-    "private credit and CRE",
-    "energy disruption",
-    "global emergency central bank actions",
-    "historical threshold alignment",
-    "24h natural run history"
-  ],
   "decision": "unknown",
-  "delivery_status": "unknown"
+  "delivery_status": "unknown",
+  "evidence": {
+    "credit": {
+      "source_url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
+      "observation_date": "2026-12-04",
+      "value": 3.55,
+      "status": "read"
+    },
+    "volatility": {
+      "source_url": "https://fred.stlouisfed.org/series/VIXCLS",
+      "observation_date": "2026-12-04",
+      "value": 21.67,
+      "status": "read"
+    },
+    "funding": {
+      "source_url": "https://fred.stlouisfed.org/series/SOFR",
+      "observation_date": "2026-12-04",
+      "value": 3.91,
+      "status": "read"
+    },
+    "sovereign": [
+      {
+        "source_url": "https://fred.stlouisfed.org/series/DGS10",
+        "observation_date": "2026-12-03",
+        "value": 5.08,
+        "status": "read"
+      },
+      {
+        "source_url": "https://fred.stlouisfed.org/series/DGS30",
+        "observation_date": "2026-12-03",
+        "value": 5.42,
+        "status": "read"
+      }
+    ],
+    "composite": [
+      {
+        "source_url": "https://fred.stlouisfed.org/series/NFCI",
+        "observation_date": "2026-11-27",
+        "value": -0.407,
+        "status": "read"
+      },
+      {
+        "source_url": "https://fred.stlouisfed.org/series/ANFCI",
+        "observation_date": "2026-11-27",
+        "value": -0.428,
+        "status": "read"
+      },
+      {
+        "source_url": "https://fred.stlouisfed.org/graph/?graph_id=1122882",
+        "observation_date": "2026-11-27",
+        "value": -0.143,
+        "status": "read"
+      },
+      {
+        "source_url": "https://www.financialresearch.gov/financial-stress-index/",
+        "status": "methodology_read_value_unavailable"
+      }
+    ],
+    "vx": {
+      "source_url": "https://www.cboe.com/markets/us/futures/market-statistics/settlement/futures/daily/",
+      "observation_date": "2026-12-04",
+      "front": 20.6876,
+      "second": 21.207,
+      "status": "read"
+    },
+    "institutional": {
+      "source_url": "https://www.cbr.ru/eng/press/pr/?file=639318345979440968ENG_BOR.htm",
+      "publication_date": "2026-12-02",
+      "status": "scheduled_repo_auction_announcement_read_no_confirmed_contagion"
+    }
+  },
+  "missing": [
+    "MOVE",
+    "VIX9D/VIX3M",
+    "BGCR/TGCR",
+    "OFR current value",
+    "dollar funding breadth",
+    "Treasury liquidity",
+    "equity drawdowns",
+    "global institution/payment/CRE/private credit/energy event coverage",
+    "natural run intervals",
+    "historical alert deduplication"
+  ],
+  "candidate_count": 0
 }
