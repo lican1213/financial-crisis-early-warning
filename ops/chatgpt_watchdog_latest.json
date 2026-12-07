@@ -2,93 +2,106 @@
   "schema": "fcews.chatgpt.watchdog.v1",
   "origin": "automation_unverified_schedule",
   "scheduled_for_utc": null,
-  "checked_at_utc": "2026-12-07T08:47:02Z",
+  "checked_at_utc": "2026-12-07T11:20:34Z",
   "operational_only": true,
   "authorizes_notification": false,
-  "last_successful_scheduled_poll_utc": "2026-12-07T01:52:24.895449Z",
-  "run_id": "47731800374",
-  "heartbeat_age_minutes": 414.62,
-  "natural_run_intervals": null,
-  "coverage": "partial",
-  "four_gate_review": "partial",
-  "decision": "unknown",
-  "delivery_status": "unknown",
+  "github": {
+    "last_successful_scheduled_poll_utc": "2026-12-07T08:57:39.894245Z",
+    "run_id": "47785169377",
+    "heartbeat_age_minutes": 142.9,
+    "natural_run_intervals_minutes": null,
+    "full_poll_completed": true,
+    "candidate_count": 0
+  },
   "official_evidence": [
     {
-      "source_url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
+      "channel": "credit",
+      "series": "BAMLH0A0HYM2",
       "observation_date": "2026-12-03",
       "value": 3.48,
-      "status": "read"
+      "source_url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
+      "status": "verified_observation"
     },
     {
-      "source_url": "https://fred.stlouisfed.org/series/NFCI",
+      "channel": "volatility",
+      "series": "VIXCLS",
+      "observation_date": "2026-12-03",
+      "value": 18.46,
+      "source_url": "https://fred.stlouisfed.org/series/VIXCLS",
+      "status": "verified_observation"
+    },
+    {
+      "channel": "funding",
+      "series": "SOFR",
+      "observation_date": "2026-12-03",
+      "value": 3.93,
+      "source_url": "https://fred.stlouisfed.org/series/SOFR",
+      "status": "verified_observation"
+    },
+    {
+      "channel": "composite",
+      "series": "NFCI",
       "observation_date": "2026-11-27",
       "value": -0.407,
-      "status": "read"
+      "source_url": "https://fred.stlouisfed.org/series/NFCI",
+      "status": "verified_observation"
     },
     {
-      "source_url": "https://fred.stlouisfed.org/series/ANFCI",
+      "channel": "composite",
+      "series": "ANFCI",
       "observation_date": "2026-11-27",
       "value": -0.428,
-      "status": "read"
+      "source_url": "https://fred.stlouisfed.org/series/ANFCI",
+      "status": "verified_observation"
     },
     {
-      "source_url": "https://fred.stlouisfed.org/graph/?graph_id=1291976",
+      "channel": "composite",
+      "series": "STLFSI4",
       "observation_date": "2026-11-27",
       "value": -0.143,
-      "status": "read"
+      "source_url": "https://fred.stlouisfed.org/series/STLFSI4",
+      "status": "verified_observation"
     },
     {
-      "source_url": "https://fred.stlouisfed.org/series/DGS10",
+      "channel": "sovereign",
+      "series": "DGS10",
       "observation_date": "2026-12-03",
       "value": 5.08,
-      "status": "read"
+      "source_url": "https://fred.stlouisfed.org/series/DGS10",
+      "status": "verified_observation"
     },
     {
-      "source_url": "https://fred.stlouisfed.org/series/DGS30",
+      "channel": "sovereign",
+      "series": "DGS30",
       "observation_date": "2026-12-03",
       "value": 5.42,
-      "status": "read"
+      "source_url": "https://fred.stlouisfed.org/series/DGS30",
+      "status": "verified_observation"
     },
     {
-      "source_url": "https://www.cboe.com/data/quotes/vix/metrics",
-      "observation_date": "2026-12-04",
-      "value": 21.67,
-      "status": "read"
-    },
-    {
-      "source_url": "https://www.cboe.com/markets/us/futures/market-statistics/settlement/futures/daily/",
-      "observation_date": "2026-12-04",
-      "value": {
-        "front": 20.6876,
-        "second": 21.207
-      },
-      "status": "read; contango"
-    },
-    {
-      "source_url": "https://www.financialresearch.gov/financial-stress-index/",
-      "status": "page read; current numerical observation not extracted"
-    },
-    {
-      "source_url": "https://www.newyorkfed.org/markets/reference-rates/sofr",
-      "status": "page read; current numerical observation not extracted"
-    },
-    {
-      "source_url": "https://www.newyorkfed.org/markets/reference-rates/tgcr",
-      "status": "page read; current numerical observation not extracted"
-    },
-    {
-      "source_url": "https://www.newyorkfed.org/markets/reference-rates/bgcr",
-      "status": "page read; current numerical observation not extracted"
+      "channel": "institutional",
+      "source_url": "https://www.financialresearch.gov/press-releases/2026/12/04/ofr-releases-2026-annual-report-to-congress/",
+      "status": "verified_background_only",
+      "publication_date": "2026-12-04"
     }
   ],
+  "coverage": "partial",
+  "four_gate_review": "partial",
   "missing": [
-    "OFR FSI current value",
-    "SOFR/TGCR/BGCR numerical independent confirmation and dollar funding",
-    "MOVE and implied volatility index tenor series",
+    "OFR FSI latest value",
+    "MOVE",
+    "VIX term structure",
+    "BGCR/TGCR",
+    "broader dollar funding",
     "Treasury liquidity",
     "equity drawdowns",
-    "current institutional contagion, private credit, CRE, energy and emergency central bank review",
-    "natural run intervals; workflow API rejected"
-  ]
+    "current global institutional and sovereign events",
+    "private credit and CRE",
+    "energy disruptions",
+    "central bank emergency actions",
+    "historical direct-channel threshold alignment",
+    "24h natural run history"
+  ],
+  "decision": "unknown",
+  "delivery_status": "unknown"
 }
