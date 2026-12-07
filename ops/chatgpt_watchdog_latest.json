@@ -2,17 +2,19 @@
   "schema": "fcews.chatgpt.watchdog.v1",
   "origin": "automation_unverified_schedule",
   "scheduled_for_utc": null,
-  "checked_at_utc": "2026-12-07T18:48:10Z",
+  "checked_at_utc": "2026-12-07T21:16:00Z",
+  "checked_at_basis": "runtime supplied current local datetime converted to UTC",
   "operational_only": true,
   "authorizes_notification": false,
   "last_successful_scheduled_poll_utc": "2026-12-07T11:35:17.015747Z",
   "run_id": "47811560971",
-  "heartbeat_age_minutes": 432.88,
+  "heartbeat_age_minutes": 580.7164166666666,
   "natural_run_intervals_minutes": [
     157.71666666666667,
     425.1666666666667,
     73.15,
-    322.56666666666666
+    322.56666666666666,
+    61.56666666666667
   ],
   "coverage": "partial",
   "four_gate_review": "partial",
@@ -21,16 +23,16 @@
   "candidate_count": 0,
   "evidence": {
     "credit": {
-      "source_url": "https://fred.stlouisfed.org/graph/?graph_id=1177453",
-      "observation_date": "2026-12-03",
-      "value": 3.48,
+      "source_url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
+      "observation_date": "2026-12-04",
+      "value": 3.55,
       "status": "read"
     },
     "volatility": [
       {
-        "source_url": "https://fred.stlouisfed.org/graph/?g=i3X1",
-        "observation_date": "2026-12-03",
-        "value": 18.46,
+        "source_url": "https://fred.stlouisfed.org/series/VIXCLS",
+        "observation_date": "2026-12-04",
+        "value": 21.67,
         "status": "read"
       },
       {
@@ -100,18 +102,31 @@
         "value": 24186.78,
         "status": "read"
       }
+    ],
+    "institutional": [
+      {
+        "source_url": "https://www.cbr.ru/eng/press/pr/?file=639318345979440968ENG_BOR.htm",
+        "observation_date": "2026-12-02",
+        "status": "read_scheduled_year_end_liquidity_operation_not_confirmed_contagion"
+      },
+      {
+        "source_url": "https://www.eba.europa.eu/publications-and-media/press-releases/eba-publishes-roadmap-delivery-its-mandates-under-revised-bank-recovery-and-resolution-directive",
+        "observation_date": "2026-12-07",
+        "status": "read_regulatory_roadmap_not_failure_event"
+      }
     ]
   },
   "missing": [
-    "latest credit and VIX observations beyond Dec 3",
     "MOVE",
     "VIX9D/VIX3M",
+    "dated latest VX settlement beyond Dec 4",
     "BGCR/TGCR",
     "dollar funding breadth",
     "OFR current value",
-    "Treasury liquidity",
+    "Treasury liquidity and latest yields",
     "full equity drawdowns",
-    "current primary bank/fund/sovereign/payment/CRE/private credit/energy and central bank event coverage",
+    "complete bank/fund/sovereign/payment/private credit/CRE/energy/central bank event coverage",
     "historical alert deduplication"
-  ]
+  ],
+  "assessment": "Dec 4 credit and volatility increased but no verified dual historical pressure breach; funding eased; no confirmed new contagion from reviewed notices. Overall comparable grade unavailable."
 }
