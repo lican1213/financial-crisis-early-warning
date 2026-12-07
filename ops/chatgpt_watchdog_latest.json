@@ -2,12 +2,12 @@
   "schema": "fcews.chatgpt.watchdog.v1",
   "origin": "automation_unverified_schedule",
   "scheduled_for_utc": null,
-  "checked_at_utc": "2026-12-07T07:25:46Z",
+  "checked_at_utc": "2026-12-07T08:27:30Z",
   "operational_only": true,
   "authorizes_notification": false,
   "last_successful_scheduled_poll_utc": "2026-12-07T01:52:24.895449Z",
   "run_id": "47731800374",
-  "heartbeat_age_minutes": 333.35,
+  "heartbeat_age_minutes": 395.085,
   "natural_run_intervals": null,
   "coverage": "partial",
   "four_gate_review": "partial",
@@ -57,30 +57,24 @@
       "status": "read"
     },
     {
-      "source_url": "https://www.financialresearch.gov/financial-stress-index/",
-      "status": "page read; numeric observation unavailable"
-    },
-    {
-      "source_url": "https://www.banking.senate.gov/imo/media/doc/20261202_letter_to_treasury_oig_reunitedfidelitybank.pdf",
-      "publication_date": "2026-12-02",
-      "status": "read; November 27 bank failure confirmed in oversight letter; cross-market contagion not established"
-    },
-    {
-      "source_url": "https://www.cbr.ru/eng/press/PR/?file=639318345979440968ENG_BOR.htm",
-      "publication_date": "2026-12-02",
-      "status": "read; scheduled year-end repo liquidity provision"
+      "source_url": "https://www.bankofengland.co.uk/financial-stability-report/2026/november-2026",
+      "status": "read; limited cross-market spillovers, vulnerabilities remain"
     },
     {
       "source_url": "https://www.federalreserve.gov/recentpostings.htm",
       "status": "read; partial institutional review"
+    },
+    {
+      "source_url": "https://www.cbr.ru/eng/press/pr/?file=639318345979440968ENG_BOR.htm",
+      "publication_date": "2026-12-02",
+      "status": "read; scheduled repo auctions, year-end liquidity imbalances"
     }
   ],
   "missing": [
-    "OFR numeric observation",
-    "MOVE",
-    "Cboe term structure",
-    "repo spreads and facility primary data",
-    "Treasury liquidity and 30-year yield",
+    "OFR FSI",
+    "MOVE and Cboe term structure",
+    "repo spreads and dollar funding",
+    "30-year yield and Treasury liquidity",
     "equity drawdowns",
     "comprehensive institutional contagion, private credit, CRE and energy review",
     "natural run intervals"
