@@ -2,12 +2,12 @@
   "schema": "fcews.chatgpt.watchdog.v1",
   "origin": "automation_unverified_schedule",
   "scheduled_for_utc": null,
-  "checked_at_utc": "2026-12-07T05:22:46Z",
+  "checked_at_utc": "2026-12-07T07:25:46Z",
   "operational_only": true,
   "authorizes_notification": false,
   "last_successful_scheduled_poll_utc": "2026-12-07T01:52:24.895449Z",
   "run_id": "47731800374",
-  "heartbeat_age_minutes": 210.35,
+  "heartbeat_age_minutes": 333.35,
   "natural_run_intervals": null,
   "coverage": "partial",
   "four_gate_review": "partial",
@@ -15,21 +15,9 @@
   "delivery_status": "unknown",
   "official_evidence": [
     {
-      "source_url": "https://fred.stlouisfed.org/series/STLFSI4",
-      "observation_date": "2026-11-27",
-      "value": -0.143,
-      "status": "read"
-    },
-    {
-      "source_url": "https://fred.stlouisfed.org/series/NFCI",
-      "observation_date": "2026-11-27",
-      "value": -0.407,
-      "status": "read"
-    },
-    {
-      "source_url": "https://fred.stlouisfed.org/series/ANFCI",
-      "observation_date": "2026-11-27",
-      "value": -0.428,
+      "source_url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
+      "observation_date": "2026-12-03",
+      "value": 3.48,
       "status": "read"
     },
     {
@@ -51,14 +39,36 @@
       "status": "read"
     },
     {
-      "source_url": "https://www.cbr.ru/eng/press/PR/?file=639318345979440968ENG_BOR.htm",
-      "publication_date": "2026-12-02",
-      "status": "read; year-end liquidity repo announcement, cross-market contagion not established"
+      "source_url": "https://fred.stlouisfed.org/series/STLFSI4",
+      "observation_date": "2026-11-27",
+      "value": -0.143,
+      "status": "read"
     },
     {
-      "source_url": "https://rbi.org.in/scripts/FS_PressRelease.aspx?fn=6&prid=64129",
-      "publication_date": "2026-12-04",
-      "status": "read; overnight repo auction announced"
+      "source_url": "https://fred.stlouisfed.org/series/NFCI",
+      "observation_date": "2026-11-27",
+      "value": -0.407,
+      "status": "read"
+    },
+    {
+      "source_url": "https://fred.stlouisfed.org/series/ANFCI",
+      "observation_date": "2026-11-27",
+      "value": -0.428,
+      "status": "read"
+    },
+    {
+      "source_url": "https://www.financialresearch.gov/financial-stress-index/",
+      "status": "page read; numeric observation unavailable"
+    },
+    {
+      "source_url": "https://www.banking.senate.gov/imo/media/doc/20261202_letter_to_treasury_oig_reunitedfidelitybank.pdf",
+      "publication_date": "2026-12-02",
+      "status": "read; November 27 bank failure confirmed in oversight letter; cross-market contagion not established"
+    },
+    {
+      "source_url": "https://www.cbr.ru/eng/press/PR/?file=639318345979440968ENG_BOR.htm",
+      "publication_date": "2026-12-02",
+      "status": "read; scheduled year-end repo liquidity provision"
     },
     {
       "source_url": "https://www.federalreserve.gov/recentpostings.htm",
@@ -66,11 +76,10 @@
     }
   ],
   "missing": [
-    "high yield OAS numeric observation",
-    "OFR FSI numeric observation",
+    "OFR numeric observation",
     "MOVE",
     "Cboe term structure",
-    "repo spreads and dollar funding",
+    "repo spreads and facility primary data",
     "Treasury liquidity and 30-year yield",
     "equity drawdowns",
     "comprehensive institutional contagion, private credit, CRE and energy review",
