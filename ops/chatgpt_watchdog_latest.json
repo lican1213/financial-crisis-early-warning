@@ -2,13 +2,13 @@
   "schema": "fcews.chatgpt.watchdog.v1",
   "origin": "automation_unverified_schedule",
   "scheduled_for_utc": null,
-  "checked_at_utc": "2026-12-08T00:50:54Z",
+  "checked_at_utc": "2026-12-08T01:35:54Z",
   "checked_at_basis": "runtime supplied current datetime",
   "operational_only": true,
   "authorizes_notification": false,
   "last_successful_scheduled_poll_utc": "2026-12-07T23:18:01.489359Z",
   "run_id": "47942955724",
-  "heartbeat_age_minutes": 92.875,
+  "heartbeat_age_minutes": 137.875,
   "natural_run_intervals_minutes": null,
   "coverage": "partial",
   "four_gate_review": "partial",
@@ -40,12 +40,6 @@
       "value": 5.01,
       "status": "read_elevated"
     },
-    "DGS30": {
-      "source_url": "https://fred.stlouisfed.org/series/DGS30",
-      "observation_date": "2026-12-04",
-      "value": 5.37,
-      "status": "read_elevated"
-    },
     "STLFSI4": {
       "source_url": "https://fred.stlouisfed.org/series/STLFSI4",
       "observation_date": "2026-11-27",
@@ -64,35 +58,30 @@
       "value": -0.428,
       "status": "read"
     },
-    "SP500": {
-      "source_url": "https://fred.stlouisfed.org/series/SP500",
-      "observation_date": "2026-12-03",
-      "value": 7405.98,
-      "status": "read_stale_for_current_drawdown"
-    },
     "OFR": {
       "source_url": "https://www.financialresearch.gov/financial-stress-index/",
       "status": "page_read_value_unavailable"
     },
-    "institutional": {
-      "source_url": "https://www.federalreserve.gov/publications/files/financial-stability-report-20261113.pdf",
-      "observation_date": "2026-10-28",
-      "status": "historical_background_not_current_event_review"
+    "Russia_repo": {
+      "source_url": "https://www.cbr.ru/eng/press/PR/?file=639318345979440968ENG_BOR.htm",
+      "observation_date": "2026-12-07",
+      "status": "scheduled_year_end_liquidity_operation_no_confirmed_cross_market_contagion"
     },
-    "term_structure": {
-      "source_url": "https://www.cboe.com/tradable-products/vix/vix-historical-data",
-      "status": "page_read_values_unavailable"
+    "RBI": {
+      "source_url": "https://www.rbi.org.in/SCRIPTs/BS_PressreleaseDisplay.aspx",
+      "observation_date": "2026-12-07",
+      "status": "announcement_index_read_not_full_event_review"
     }
   },
   "missing": [
     "OFR FSI value",
     "MOVE and current volatility term structure",
     "BGCR/TGCR and dollar funding",
-    "Treasury liquidity",
+    "DGS30 and Treasury liquidity",
     "current major equity drawdowns",
-    "complete institutional contagion, energy and emergency central bank event review",
+    "complete institutional contagion and energy review",
     "historical alert deduplication",
-    "Actions run history (endpoint rejected)"
+    "natural Actions run history"
   ],
-  "assessment": "No new qualifying event established by independently read evidence; incomplete coverage prevents negative four-gate conclusion."
+  "assessment": "No qualifying event established from independently read evidence; incomplete review prevents definitive negative conclusion."
 }
