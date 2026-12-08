@@ -2,13 +2,13 @@
   "schema": "fcews.chatgpt.watchdog.v1",
   "origin": "automation_unverified_schedule",
   "scheduled_for_utc": null,
-  "checked_at_utc": "2026-12-08T01:35:54Z",
+  "checked_at_utc": "2026-12-08T03:26:12Z",
   "checked_at_basis": "runtime supplied current datetime",
   "operational_only": true,
   "authorizes_notification": false,
-  "last_successful_scheduled_poll_utc": "2026-12-07T23:18:01.489359Z",
-  "run_id": "47942955724",
-  "heartbeat_age_minutes": 137.875,
+  "last_successful_scheduled_poll_utc": "2026-12-08T02:01:49.584675Z",
+  "run_id": "47967437024",
+  "heartbeat_age_minutes": 84.37,
   "natural_run_intervals_minutes": null,
   "coverage": "partial",
   "four_gate_review": "partial",
@@ -63,23 +63,23 @@
       "status": "page_read_value_unavailable"
     },
     "Russia_repo": {
-      "source_url": "https://www.cbr.ru/eng/press/PR/?file=639318345979440968ENG_BOR.htm",
+      "source_url": "https://www.cbr.ru/eng/press/pr/?file=639318345979440968ENG_BOR.htm",
       "observation_date": "2026-12-07",
       "status": "scheduled_year_end_liquidity_operation_no_confirmed_cross_market_contagion"
     },
     "RBI": {
-      "source_url": "https://www.rbi.org.in/SCRIPTs/BS_PressreleaseDisplay.aspx",
+      "source_url": "https://www.rbi.org.in/scripts/bs_pressreleasedisplay.aspx",
       "observation_date": "2026-12-07",
       "status": "announcement_index_read_not_full_event_review"
     }
   },
   "missing": [
     "OFR FSI value",
-    "MOVE and current volatility term structure",
+    "MOVE and volatility term structure",
     "BGCR/TGCR and dollar funding",
     "DGS30 and Treasury liquidity",
-    "current major equity drawdowns",
-    "complete institutional contagion and energy review",
+    "major equity drawdowns",
+    "complete institutional contagion, private credit, CRE and energy review",
     "historical alert deduplication",
     "natural Actions run history"
   ],
