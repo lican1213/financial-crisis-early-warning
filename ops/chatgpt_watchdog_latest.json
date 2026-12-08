@@ -2,13 +2,13 @@
   "schema": "fcews.chatgpt.watchdog.v1",
   "origin": "automation_unverified_schedule",
   "scheduled_for_utc": null,
-  "checked_at_utc": "2026-12-08T03:57:46Z",
-  "checked_at_basis": "runtime supplied current datetime",
+  "checked_at_utc": "2026-12-08T05:00:05Z",
+  "checked_at_basis": "runtime supplied current datetime at start",
   "operational_only": true,
   "authorizes_notification": false,
   "last_successful_scheduled_poll_utc": "2026-12-08T02:01:49.584675Z",
   "run_id": "47967437024",
-  "heartbeat_age_minutes": 115.94,
+  "heartbeat_age_minutes": 178.26,
   "natural_run_intervals_minutes": null,
   "coverage": "partial",
   "four_gate_review": "partial",
@@ -80,33 +80,42 @@
       "source_url": "https://www.financialresearch.gov/financial-stress-index/",
       "status": "page_read_value_unavailable"
     },
+    "Cboe": {
+      "source_url": "https://www.cboe.com/tradable-products/vix/vix-historical-data",
+      "status": "page_read_term_values_unavailable"
+    },
     "Russia_repo": {
       "source_url": "https://www.cbr.ru/eng/press/pr/?file=639318345979440968ENG_BOR.htm",
       "observation_date": "2026-12-07",
-      "status": "scheduled_year_end_liquidity_operation_no_confirmed_cross_market_contagion"
+      "status": "scheduled_year_end_liquidity_operation_no_confirmed_contagion"
     },
     "Fed": {
       "source_url": "https://www.federalreserve.gov/recentpostings.htm",
       "status": "announcement_index_read"
     },
-    "RBI": {
-      "source_url": "https://www.rbi.org.in/scripts/bs_pressreleasedisplay.aspx",
-      "status": "announcement_index_read"
+    "EBA": {
+      "source_url": "https://www.eba.europa.eu/publications-and-media/press-releases/eba-publishes-roadmap-delivery-its-mandates-under-revised-bank-recovery-and-resolution-directive",
+      "observation_date": "2026-12-07",
+      "status": "regulatory_roadmap_not_crisis_event"
     },
-    "Cboe": {
-      "source_url": "https://www.cboe.com/tradable-products/vix/vix-historical-data",
-      "status": "page_read_term_values_unavailable"
+    "BoE": {
+      "source_url": "https://www.bankofengland.co.uk/financial-stability-report/2026/november-2026",
+      "status": "energy_and_sovereign_vulnerabilities_reported_cross_market_spillovers_limited"
+    },
+    "ECB": {
+      "source_url": "https://www.ecb.europa.eu/press/financial-stability-publications/fsr/html/ecb.fsr202611~e03b919d36.bg.html",
+      "status": "vulnerabilities_reviewed_banks_resilient"
     }
   },
   "missing": [
-    "OFR value",
+    "OFR current value",
     "MOVE and volatility term structure",
     "BGCR/TGCR and dollar funding",
     "Treasury liquidity",
     "full equity drawdowns",
-    "complete institutional contagion, private credit, CRE and energy review",
-    "historical alert deduplication",
-    "natural Actions run history"
+    "complete institution/payment/private credit/CRE/energy event review",
+    "historical user alert deduplication",
+    "natural Actions run history (endpoint rejected)"
   ],
-  "assessment": "No qualifying event established from independently read evidence; incomplete review prevents definitive negative conclusion."
+  "assessment": "No qualifying new event established from read evidence; incomplete coverage prevents definitive negative conclusion."
 }
