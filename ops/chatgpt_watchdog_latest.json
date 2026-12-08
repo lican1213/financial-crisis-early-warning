@@ -2,12 +2,12 @@
   "schema": "fcews.chatgpt.watchdog.v1",
   "origin": "automation_unverified_schedule",
   "scheduled_for_utc": null,
-  "checked_at_utc": "2026-12-08T21:39:15Z",
+  "checked_at_utc": "2026-12-08T23:26:04Z",
   "operational_only": true,
   "authorizes_notification": false,
   "last_successful_scheduled_poll_utc": "2026-12-08T20:52:13.980365+00:00",
   "run_id": "48158646740",
-  "heartbeat_age_minutes": 47,
+  "heartbeat_age_minutes": 154,
   "natural_run_intervals_minutes": null,
   "coverage": "partial",
   "four_gate_review": "partial",
@@ -61,8 +61,13 @@
       "status": "page_read_value_unavailable"
     },
     "institutions": {
-      "source_url": "https://www.federalreserve.gov/newsevents/pressreleases.htm",
-      "status": "index_only"
+      "source_url": "https://www.federalreserve.gov/publications/2026-november-financial-stability-report-funding-risks.htm",
+      "status": "read_background_not_current_event_clearance"
+    },
+    "central_bank": {
+      "source_url": "https://www.cbr.ru/eng/press/PR/?file=639318345979440968ENG_BOR.htm",
+      "observation_date": "2026-12-02",
+      "status": "read_scheduled_repo_year_end_liquidity_not_confirmed_contagion"
     }
   },
   "missing": [
@@ -73,10 +78,10 @@
     "repo spreads and dollar funding",
     "30-year yield and Treasury liquidity",
     "equity drawdowns",
-    "institutional contagion comprehensive review",
+    "comprehensive institutional contagion review",
     "private credit and CRE",
     "energy disruptions",
-    "central bank emergency announcements comprehensive review",
+    "comprehensive central bank emergency review",
     "historical threshold and delivery dedup verification"
   ]
 }
