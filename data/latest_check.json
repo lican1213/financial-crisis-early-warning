@@ -5,8 +5,8 @@
   "confirmation_matches": {},
   "confirming_families": [],
   "critical_families": [],
-  "evidence_sha256": "09a7e84f1ab61ff6ccead5e0e3972864fa7181f8f6ec8a29500697ad714ce2c8",
-  "first_recorded_utc": "2026-12-07T23:17:57.907705+00:00",
+  "evidence_sha256": "9f90e19577aea7a97259854a890d9f854ec65a307a499da0dded6a15800eb720",
+  "first_recorded_utc": "2026-12-08T13:14:56.619643+00:00",
   "observations": {
     "ANFCI": {
       "date": "2026-11-27",
@@ -19,9 +19,9 @@
       "value": 3.55
     },
     "BGCR": {
-      "date": "2026-12-04",
+      "date": "2026-12-07",
       "source": "https://www.newyorkfed.org/markets/reference-rates/bgcr",
-      "value": 3.88
+      "value": 3.89
     },
     "DGS10": {
       "date": "2026-12-04",
@@ -44,7 +44,7 @@
       "value": -2.227
     },
     "SOFR": {
-      "date": "2026-12-04",
+      "date": "2026-12-07",
       "source": "https://www.newyorkfed.org/markets/reference-rates/sofr",
       "value": 3.91
     },
@@ -54,9 +54,9 @@
       "value": -0.143
     },
     "TGCR": {
-      "date": "2026-12-04",
+      "date": "2026-12-07",
       "source": "https://www.newyorkfed.org/markets/reference-rates/tgcr",
-      "value": 3.88
+      "value": 3.89
     },
     "VIXCLS": {
       "date": "2026-12-04",
