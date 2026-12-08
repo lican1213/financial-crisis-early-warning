@@ -2,95 +2,114 @@
   "schema": "fcews.chatgpt.watchdog.v1",
   "origin": "automation_unverified_schedule",
   "scheduled_for_utc": null,
-  "checked_at_utc": "2026-12-08T13:32:27Z",
-  "checked_at_basis": "runtime supplied start time",
+  "checked_at_utc": "2026-12-08T16:10:05Z",
   "operational_only": true,
   "authorizes_notification": false,
-  "last_successful_scheduled_poll_utc": "2026-12-08T13:15:00.224026Z",
+  "github_last_natural_success_utc": "2026-12-08T13:15:00.224026Z",
   "run_id": "48068058430",
-  "heartbeat_age_minutes": 17.45,
+  "heartbeat_age_minutes": 175.08,
   "natural_run_intervals_minutes": null,
+  "continuous_24h": null,
   "coverage": "partial",
   "four_gate_review": "partial",
   "decision": "unknown",
   "delivery_status": "unknown",
   "candidate_count": 0,
-  "evidence": {
-    "BAMLH0A0HYM2": {
+  "evidence": [
+    {
+      "id": "BAMLH0A0HYM2",
       "source_url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
       "observation_date": "2026-12-04",
       "value": 3.55,
-      "status": "read"
+      "status": "observed"
     },
-    "VIXCLS": {
-      "source_url": "https://fred.stlouisfed.org/series/VIXCLS",
-      "observation_date": "2026-12-04",
-      "value": 21.67,
-      "status": "read"
-    },
-    "SOFR": {
-      "source_url": "https://fred.stlouisfed.org/series/SOFR",
-      "observation_date": "2026-12-07",
-      "value": 3.91,
-      "status": "read"
-    },
-    "STLFSI4": {
+    {
+      "id": "STLFSI4",
       "source_url": "https://fred.stlouisfed.org/series/STLFSI4",
       "observation_date": "2026-11-27",
       "value": -0.143,
-      "status": "read"
+      "status": "observed"
     },
-    "NFCI": {
+    {
+      "id": "NFCI",
       "source_url": "https://fred.stlouisfed.org/series/NFCI",
       "observation_date": "2026-11-27",
       "value": -0.407,
-      "status": "read"
+      "status": "observed"
     },
-    "ANFCI": {
+    {
+      "id": "ANFCI",
       "source_url": "https://fred.stlouisfed.org/series/ANFCI",
       "observation_date": "2026-11-27",
       "value": -0.428,
-      "status": "read"
+      "status": "observed"
     },
-    "DGS10": {
+    {
+      "id": "VIXCLS",
+      "source_url": "https://fred.stlouisfed.org/series/VIXCLS",
+      "observation_date": "2026-12-07",
+      "value": 23.26,
+      "status": "observed"
+    },
+    {
+      "id": "SOFR",
+      "source_url": "https://fred.stlouisfed.org/series/SOFR",
+      "observation_date": "2026-12-07",
+      "value": 3.91,
+      "status": "observed"
+    },
+    {
+      "id": "DGS10",
       "source_url": "https://fred.stlouisfed.org/series/DGS10",
       "observation_date": "2026-12-04",
       "value": 5.01,
-      "status": "read"
+      "status": "observed"
     },
-    "DGS30": {
+    {
+      "id": "DGS30",
       "source_url": "https://fred.stlouisfed.org/series/DGS30",
       "observation_date": "2026-12-04",
       "value": 5.37,
-      "status": "read"
+      "status": "observed"
     },
-    "OFR": {
+    {
+      "id": "SP500",
+      "source_url": "https://fred.stlouisfed.org/series/SP500",
+      "observation_date": "2026-12-07",
+      "value": 7222.54,
+      "status": "observed"
+    },
+    {
+      "id": "NASDAQCOM",
+      "source_url": "https://fred.stlouisfed.org/series/NASDAQCOM",
+      "observation_date": "2026-12-07",
+      "value": 23826.04,
+      "status": "observed"
+    },
+    {
+      "id": "OFR_FSI",
       "source_url": "https://www.financialresearch.gov/financial-stress-index/",
       "status": "page_read_value_unavailable"
     },
-    "OFR_report": {
-      "source_url": "https://www.financialresearch.gov/reports/",
-      "status": "release_listing_read",
-      "published_date": "2026-12-04"
+    {
+      "id": "Fed_recent",
+      "source_url": "https://www.federalreserve.gov/recentpostings.htm",
+      "status": "reviewed_through_2026-12-07"
     },
-    "BGCR": {
-      "source_url": "https://fred.stlouisfed.org/series/BGCR",
-      "status": "unavailable"
-    },
-    "TGCR": {
-      "source_url": "https://fred.stlouisfed.org/series/TGCR",
-      "status": "unavailable"
+    {
+      "id": "Fed_funding",
+      "source_url": "https://www.federalreserve.gov/publications/2026-november-financial-stability-report-funding-risks.htm",
+      "status": "reviewed_background"
     }
-  },
-  "missing": [
-    "MOVE and term structure",
-    "OFR current value",
-    "BGCR/TGCR and dollar funding",
-    "Treasury liquidity",
-    "equity drawdowns",
-    "institutional contagion, private credit, CRE, energy and emergency measures comprehensive review",
-    "historical alert deduplication",
-    "natural run intervals"
   ],
-  "assessment": "Retrieved credit, VIX and SOFR observations do not establish synchronous qualifying pressure; elevated Treasury yields alone insufficient. Incomplete coverage prevents definitive negative decision."
+  "missing": [
+    "natural run history API rejected",
+    "OFR numeric observation",
+    "MOVE",
+    "VIX term structure",
+    "BGCR/TGCR",
+    "dollar funding and Treasury liquidity",
+    "global institutional contagion, private credit, CRE and energy comprehensive review",
+    "full historical threshold alignment"
+  ]
 }
