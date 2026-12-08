@@ -2,13 +2,13 @@
   "schema": "fcews.chatgpt.watchdog.v1",
   "origin": "automation_unverified_schedule",
   "scheduled_for_utc": null,
-  "checked_at_utc": "2026-12-08T09:30:56Z",
+  "checked_at_utc": "2026-12-08T11:43:31Z",
   "checked_at_basis": "runtime supplied current datetime at start",
   "operational_only": true,
   "authorizes_notification": false,
   "last_successful_scheduled_poll_utc": "2026-12-08T08:35:42.755267Z",
   "run_id": "48021026605",
-  "heartbeat_age_minutes": 55.22,
+  "heartbeat_age_minutes": 187.8,
   "natural_run_intervals_minutes": null,
   "coverage": "partial",
   "four_gate_review": "partial",
@@ -16,40 +16,10 @@
   "delivery_status": "unknown",
   "candidate_count": 0,
   "evidence": {
-    "BAMLH0A0HYM2": {
-      "source_url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
-      "observation_date": "2026-12-04",
-      "value": 3.55,
-      "status": "read"
-    },
-    "VIXCLS": {
-      "source_url": "https://fred.stlouisfed.org/series/VIXCLS",
-      "observation_date": "2026-12-04",
-      "value": 21.67,
-      "status": "read"
-    },
     "SOFR": {
       "source_url": "https://fred.stlouisfed.org/series/SOFR",
       "observation_date": "2026-12-04",
       "value": 3.91,
-      "status": "read"
-    },
-    "DGS10": {
-      "source_url": "https://fred.stlouisfed.org/series/DGS10",
-      "observation_date": "2026-12-04",
-      "value": 5.01,
-      "status": "read_elevated"
-    },
-    "DGS30": {
-      "source_url": "https://fred.stlouisfed.org/series/DGS30",
-      "observation_date": "2026-12-04",
-      "value": 5.37,
-      "status": "read_elevated"
-    },
-    "STLFSI4": {
-      "source_url": "https://fred.stlouisfed.org/series/STLFSI4",
-      "observation_date": "2026-11-27",
-      "value": -0.143,
       "status": "read"
     },
     "NFCI": {
@@ -58,50 +28,69 @@
       "value": -0.407,
       "status": "read"
     },
+    "BAMLH0A0HYM2": {
+      "source_url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
+      "status": "page_read_value_unavailable"
+    },
+    "VIXCLS": {
+      "source_url": "https://fred.stlouisfed.org/series/VIXCLS",
+      "status": "page_read_value_unavailable"
+    },
+    "DGS10": {
+      "source_url": "https://fred.stlouisfed.org/series/DGS10",
+      "status": "page_read_value_unavailable"
+    },
+    "DGS30": {
+      "source_url": "https://fred.stlouisfed.org/series/DGS30",
+      "status": "page_read_value_unavailable"
+    },
+    "STLFSI4": {
+      "source_url": "https://fred.stlouisfed.org/series/STLFSI4",
+      "status": "page_read_value_unavailable"
+    },
     "ANFCI": {
       "source_url": "https://fred.stlouisfed.org/series/ANFCI",
-      "observation_date": "2026-11-27",
-      "value": -0.428,
-      "status": "read"
-    },
-    "SP500": {
-      "source_url": "https://fred.stlouisfed.org/series/SP500",
-      "observation_date": "2026-12-07",
-      "value": 7222.54,
-      "status": "read"
-    },
-    "NASDAQCOM": {
-      "source_url": "https://fred.stlouisfed.org/series/NASDAQCOM",
-      "observation_date": "2026-12-07",
-      "value": 23826.04,
-      "status": "read"
+      "status": "page_read_value_unavailable"
     },
     "OFR": {
       "source_url": "https://www.financialresearch.gov/financial-stress-index/",
-      "status": "page_read_value_unavailable"
+      "status": "page_read"
+    },
+    "Cboe": {
+      "source_url": "https://www.cboe.com/tradable-products/vix/vix-historical-data",
+      "status": "page_read"
     },
     "TGCR": {
       "source_url": "https://www.newyorkfed.org/markets/reference-rates/tgcr",
-      "status": "page_read_value_unavailable"
+      "status": "page_read"
     },
     "BGCR": {
       "source_url": "https://www.newyorkfed.org/markets/reference-rates/bgcr",
-      "status": "page_read_value_unavailable"
+      "status": "page_read"
     },
-    "Cboe": {
-      "source_url": "https://www.cboe.com/en/tradable-products/vix/vix-historical-data/",
-      "status": "page_read_value_unavailable"
+    "Fed": {
+      "source_url": "https://www.federalreserve.gov/recentpostings.htm",
+      "status": "page_read"
+    },
+    "BoE": {
+      "source_url": "https://www.bankofengland.co.uk/financial-stability-report/2026/november-2026",
+      "status": "page_read"
+    },
+    "ECB": {
+      "source_url": "https://www.ecb.europa.eu/press/financial-stability-publications/fsr/html/ecb.fsr202611~e03b919d36.bg.html",
+      "status": "page_read"
     }
   },
   "missing": [
-    "OFR current value",
-    "MOVE and volatility term structure",
-    "BGCR/TGCR values and dollar funding",
-    "Treasury liquidity",
-    "full peak drawdowns and non-US equities",
+    "current credit and volatility numerical observations",
+    "MOVE and term structure",
+    "OFR value and other composite values",
+    "repo rates and dollar funding",
+    "Treasury yields and liquidity",
+    "equity drawdowns",
     "complete institution/payment/private credit/CRE/energy event review",
     "historical user alert deduplication",
-    "natural Actions run history endpoint rejected"
+    "natural run intervals"
   ],
-  "assessment": "No qualifying new event established by independently read evidence; incomplete coverage prevents definitive negative conclusion."
+  "assessment": "No new qualifying event established in available evidence; incomplete review cannot establish negative conclusion."
 }
