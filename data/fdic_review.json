@@ -1,10 +1,36 @@
 {
-  "checked_utc": "2026-12-07T08:48:11.753576+00:00",
-  "known_event_ids": [],
+  "checked_utc": "2026-12-08T11:09:42.724365+00:00",
+  "known_event_ids": [
+    "29566-2026-11-27",
+    "58590-2026-09-25"
+  ],
   "new_review_queue": [],
   "pending_review": [],
   "posted_review_event_ids": [],
-  "recent_cases": [],
-  "recent_count": 0,
+  "recent_cases": [
+    {
+      "assets_usd_m": 5915.45,
+      "cert": "29566",
+      "date": "2026-11-27",
+      "event_id": "29566-2026-11-27",
+      "is_crisis_alert": false,
+      "name": "UNITED FIDELITY BANK FSB",
+      "publisher": "FDIC",
+      "review_status": "pending_primary_document",
+      "source_url": "https://api.fdic.gov/banks/docs/"
+    },
+    {
+      "assets_usd_m": 736.17,
+      "cert": "58590",
+      "date": "2026-09-25",
+      "event_id": "58590-2026-09-25",
+      "is_crisis_alert": false,
+      "name": "NANO BANC",
+      "publisher": "FDIC",
+      "review_status": "pending_primary_document",
+      "source_url": "https://api.fdic.gov/banks/docs/"
+    }
+  ],
+  "recent_count": 2,
   "status": "ok"
 }
