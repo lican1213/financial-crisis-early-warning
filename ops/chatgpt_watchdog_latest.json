@@ -2,13 +2,13 @@
   "schema": "fcews.chatgpt.watchdog.v1",
   "origin": "automation_unverified_schedule",
   "scheduled_for_utc": null,
-  "checked_at_utc": "2026-12-08T13:08:13Z",
+  "checked_at_utc": "2026-12-08T13:32:27Z",
   "checked_at_basis": "runtime supplied start time",
   "operational_only": true,
   "authorizes_notification": false,
-  "last_successful_scheduled_poll_utc": "2026-12-08T08:35:42.755267Z",
-  "run_id": "48021026605",
-  "heartbeat_age_minutes": 272.5,
+  "last_successful_scheduled_poll_utc": "2026-12-08T13:15:00.224026Z",
+  "run_id": "48068058430",
+  "heartbeat_age_minutes": 17.45,
   "natural_run_intervals_minutes": null,
   "coverage": "partial",
   "four_gate_review": "partial",
@@ -18,79 +18,79 @@
   "evidence": {
     "BAMLH0A0HYM2": {
       "source_url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
-      "status": "page_read_value_unavailable"
+      "observation_date": "2026-12-04",
+      "value": 3.55,
+      "status": "read"
     },
     "VIXCLS": {
       "source_url": "https://fred.stlouisfed.org/series/VIXCLS",
-      "status": "page_read_value_unavailable"
+      "observation_date": "2026-12-04",
+      "value": 21.67,
+      "status": "read"
     },
     "SOFR": {
       "source_url": "https://fred.stlouisfed.org/series/SOFR",
-      "status": "read",
-      "observation_date": "2026-12-04",
-      "value": 3.91
+      "observation_date": "2026-12-07",
+      "value": 3.91,
+      "status": "read"
     },
     "STLFSI4": {
       "source_url": "https://fred.stlouisfed.org/series/STLFSI4",
-      "status": "page_read_value_unavailable"
+      "observation_date": "2026-11-27",
+      "value": -0.143,
+      "status": "read"
     },
     "NFCI": {
       "source_url": "https://fred.stlouisfed.org/series/NFCI",
-      "status": "read",
       "observation_date": "2026-11-27",
-      "value": -0.407
+      "value": -0.407,
+      "status": "read"
     },
     "ANFCI": {
       "source_url": "https://fred.stlouisfed.org/series/ANFCI",
-      "status": "page_read_value_unavailable"
+      "observation_date": "2026-11-27",
+      "value": -0.428,
+      "status": "read"
     },
     "DGS10": {
       "source_url": "https://fred.stlouisfed.org/series/DGS10",
-      "status": "page_read_value_unavailable"
+      "observation_date": "2026-12-04",
+      "value": 5.01,
+      "status": "read"
     },
     "DGS30": {
       "source_url": "https://fred.stlouisfed.org/series/DGS30",
-      "status": "page_read_value_unavailable"
+      "observation_date": "2026-12-04",
+      "value": 5.37,
+      "status": "read"
     },
     "OFR": {
       "source_url": "https://www.financialresearch.gov/financial-stress-index/",
-      "status": "page_read"
+      "status": "page_read_value_unavailable"
     },
-    "Cboe": {
-      "source_url": "https://www.cboe.com/tradable-products/vix/vix-historical-data",
-      "status": "page_read"
+    "OFR_report": {
+      "source_url": "https://www.financialresearch.gov/reports/",
+      "status": "release_listing_read",
+      "published_date": "2026-12-04"
     },
     "BGCR": {
-      "source_url": "https://www.newyorkfed.org/markets/reference-rates/bgcr",
-      "status": "page_read"
+      "source_url": "https://fred.stlouisfed.org/series/BGCR",
+      "status": "unavailable"
     },
     "TGCR": {
-      "source_url": "https://www.newyorkfed.org/markets/reference-rates/tgcr",
-      "status": "page_read"
-    },
-    "Fed": {
-      "source_url": "https://www.federalreserve.gov/recentpostings.htm",
-      "status": "page_read"
-    },
-    "RBI": {
-      "source_url": "https://www.rbi.org.in/scripts/bs_pressreleasedisplay.aspx",
-      "status": "page_read"
-    },
-    "CBR": {
-      "source_url": "https://www.cbr.ru/eng/press/pr/?file=639318345979440968ENG_BOR.htm",
-      "status": "page_read"
+      "source_url": "https://fred.stlouisfed.org/series/TGCR",
+      "status": "unavailable"
     }
   },
   "missing": [
-    "current credit and volatility values",
     "MOVE and term structure",
-    "OFR and remaining composite values",
-    "repo and dollar funding values",
-    "Treasury yields and liquidity",
+    "OFR current value",
+    "BGCR/TGCR and dollar funding",
+    "Treasury liquidity",
     "equity drawdowns",
-    "complete institutional contagion, private credit, CRE and energy review",
+    "institutional contagion, private credit, CRE, energy and emergency measures comprehensive review",
     "historical alert deduplication",
-    "natural run intervals (workflow endpoint rejected)"
+    "natural run intervals"
   ],
-  "assessment": "No independently established qualifying event in retrieved evidence; incomplete coverage prevents a definitive negative finding. CBR announced year-end liquidity smoothing and RBI repo auction; no verified cross-market contagion from those announcements."
+  "assessment": "Retrieved credit, VIX and SOFR observations do not establish synchronous qualifying pressure; elevated Treasury yields alone insufficient. Incomplete coverage prevents definitive negative decision."
 }
