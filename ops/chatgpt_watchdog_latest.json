@@ -2,143 +2,81 @@
   "schema": "fcews.chatgpt.watchdog.v1",
   "origin": "automation_unverified_schedule",
   "scheduled_for_utc": null,
-  "checked_at_utc": "2026-12-08T21:15:30Z",
+  "checked_at_utc": "2026-12-08T21:39:15Z",
   "operational_only": true,
   "authorizes_notification": false,
-  "github_last_natural_success_utc": "2026-12-08T20:52:13.980365Z",
+  "last_successful_scheduled_poll_utc": "2026-12-08T20:52:13.980365+00:00",
   "run_id": "48158646740",
-  "heartbeat_age_minutes": 23.267,
-  "natural_run_intervals_minutes": [
-    457.2,
-    279.4166666666667,
-    393.78333333333336,
-    163.78333333333333
-  ],
-  "continuous_24h": false,
+  "heartbeat_age_minutes": 47,
+  "natural_run_intervals_minutes": null,
   "coverage": "partial",
   "four_gate_review": "partial",
   "decision": "unknown",
   "delivery_status": "unknown",
-  "candidate_count": 0,
-  "evidence": [
-    {
-      "id": "BAMLH0A0HYM2",
+  "official_evidence": {
+    "credit": {
+      "source_url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
       "observation_date": "2026-12-07",
       "value": 3.63,
-      "source_url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
-      "status": "observed"
+      "status": "read"
     },
-    {
-      "id": "VIXCLS",
+    "volatility": {
+      "source_url": "https://fred.stlouisfed.org/series/VIXCLS",
       "observation_date": "2026-12-07",
       "value": 23.26,
-      "source_url": "https://fred.stlouisfed.org/series/VIXCLS",
-      "status": "observed"
+      "status": "read"
     },
-    {
-      "id": "SOFR",
+    "funding": {
+      "source_url": "https://fred.stlouisfed.org/series/SOFR",
       "observation_date": "2026-12-07",
       "value": 3.91,
-      "source_url": "https://fred.stlouisfed.org/series/SOFR",
-      "status": "observed"
+      "status": "read"
     },
-    {
-      "id": "NFCI",
-      "observation_date": "2026-11-27",
-      "value": -0.407,
-      "source_url": "https://fred.stlouisfed.org/series/NFCI",
-      "status": "observed"
+    "sovereign": {
+      "source_url": "https://fred.stlouisfed.org/series/DGS10",
+      "observation_date": "2026-12-07",
+      "value": 5.01,
+      "status": "read"
     },
-    {
-      "id": "ANFCI",
-      "observation_date": "2026-11-27",
-      "value": -0.428,
-      "source_url": "https://fred.stlouisfed.org/series/ANFCI",
-      "status": "observed"
-    },
-    {
-      "id": "STLFSI4",
+    "STLFSI4": {
+      "source_url": "https://fred.stlouisfed.org/series/STLFSI4",
       "observation_date": "2026-11-27",
       "value": -0.143,
-      "source_url": "https://fred.stlouisfed.org/series/STLFSI4",
-      "status": "observed"
+      "status": "read"
     },
-    {
-      "id": "DGS10",
-      "observation_date": "2026-12-04",
-      "value": 5.01,
-      "source_url": "https://fred.stlouisfed.org/series/DGS10",
-      "status": "observed"
+    "NFCI": {
+      "source_url": "https://fred.stlouisfed.org/series/NFCI",
+      "observation_date": "2026-11-27",
+      "value": -0.407,
+      "status": "read"
     },
-    {
-      "id": "DGS30",
-      "observation_date": "2026-12-04",
-      "value": 5.37,
-      "source_url": "https://fred.stlouisfed.org/series/DGS30",
-      "status": "observed"
+    "ANFCI": {
+      "source_url": "https://fred.stlouisfed.org/series/ANFCI",
+      "observation_date": "2026-11-27",
+      "value": -0.428,
+      "status": "read"
     },
-    {
-      "id": "SP500",
-      "observation_date": "2026-12-07",
-      "value": 7222.54,
-      "source_url": "https://fred.stlouisfed.org/series/SP500",
-      "status": "observed"
-    },
-    {
-      "id": "NASDAQCOM",
-      "observation_date": "2026-12-07",
-      "value": 23826.04,
-      "source_url": "https://fred.stlouisfed.org/series/NASDAQCOM",
-      "status": "observed"
-    },
-    {
-      "id": "OFR_FSI",
+    "OFR": {
       "source_url": "https://www.financialresearch.gov/financial-stress-index/",
       "status": "page_read_value_unavailable"
     },
-    {
-      "id": "BGCR",
-      "source_url": "https://fred.stlouisfed.org/series/BGCR",
-      "status": "unavailable"
-    },
-    {
-      "id": "TGCR",
-      "source_url": "https://fred.stlouisfed.org/series/TGCR",
-      "status": "unavailable"
-    },
-    {
-      "id": "Cboe_term",
-      "source_url": "https://www.cboe.com/tradable-products/vix/term-structure",
-      "status": "page_read_values_unavailable"
-    },
-    {
-      "id": "Fed_recent",
-      "source_url": "https://www.federalreserve.gov/recentpostings.htm",
-      "status": "reviewed_excerpt"
-    },
-    {
-      "id": "Fed_funding",
-      "source_url": "https://www.federalreserve.gov/publications/2026-november-financial-stability-report-funding-risks.htm",
-      "status": "reviewed_excerpt_moderate_bank_funding_risk"
-    },
-    {
-      "id": "Fed_calendar",
-      "source_url": "https://www.federalreserve.gov/newsevents/2026-december.htm",
-      "status": "reviewed_scheduled_FOMC"
-    },
-    {
-      "id": "ECB_FSR",
-      "source_url": "https://www.ecb.europa.eu/press/financial-stability-publications/fsr/html/ecb.fsr202611~e03b919d36.en.html",
-      "status": "excerpt_only"
+    "institutions": {
+      "source_url": "https://www.federalreserve.gov/newsevents/pressreleases.htm",
+      "status": "index_only"
     }
-  ],
+  },
   "missing": [
-    "OFR numeric value",
-    "MOVE and numeric volatility term structure",
-    "BGCR/TGCR and broader dollar funding",
-    "Treasury liquidity",
-    "full equity drawdowns",
-    "comprehensive institution contagion, private credit, CRE, energy and emergency review",
-    "historical threshold alignment and delivery deduplication"
+    "natural run intervals API rejected",
+    "OFR latest value",
+    "MOVE",
+    "volatility term structure",
+    "repo spreads and dollar funding",
+    "30-year yield and Treasury liquidity",
+    "equity drawdowns",
+    "institutional contagion comprehensive review",
+    "private credit and CRE",
+    "energy disruptions",
+    "central bank emergency announcements comprehensive review",
+    "historical threshold and delivery dedup verification"
   ]
 }
