@@ -2,13 +2,13 @@
   "schema": "fcews.chatgpt.watchdog.v1",
   "origin": "automation_unverified_schedule",
   "scheduled_for_utc": null,
-  "checked_at_utc": "2026-12-07T21:42:35Z",
+  "checked_at_utc": "2026-12-08T00:50:54Z",
   "checked_at_basis": "runtime supplied current datetime",
   "operational_only": true,
   "authorizes_notification": false,
-  "last_successful_scheduled_poll_utc": "2026-12-07T11:35:17.015747Z",
-  "run_id": "47811560971",
-  "heartbeat_age_minutes": 607.3,
+  "last_successful_scheduled_poll_utc": "2026-12-07T23:18:01.489359Z",
+  "run_id": "47942955724",
+  "heartbeat_age_minutes": 92.875,
   "natural_run_intervals_minutes": null,
   "coverage": "partial",
   "four_gate_review": "partial",
@@ -16,51 +16,83 @@
   "delivery_status": "unknown",
   "candidate_count": 0,
   "evidence": {
-    "volatility": {
-      "source_url": "https://fred.stlouisfed.org/graph/?graph_id=865517",
-      "observation_date": "2026-12-03",
-      "value": 18.46,
-      "status": "read_stale_relative_to_prior_receipt"
-    },
-    "sovereign": {
-      "source_url": "https://fred.stlouisfed.org/series/DGS10/downloads",
-      "observation_date": "2026-12-03",
-      "value": 5.08,
+    "BAMLH0A0HYM2": {
+      "source_url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
+      "observation_date": "2026-12-04",
+      "value": 3.55,
       "status": "read"
     },
-    "composite": [
-      {
-        "source_url": "https://www.financialresearch.gov/financial-stress-index/",
-        "status": "page_read_value_unavailable"
-      },
-      {
-        "source_url": "https://fred.stlouisfed.org/data/NFCI",
-        "observation_date": "2026-11-27",
-        "status": "date_read_value_unavailable"
-      }
-    ],
-    "funding": {
-      "source_url": "https://www.financialresearch.gov/short-term-funding-monitor/",
+    "VIXCLS": {
+      "source_url": "https://fred.stlouisfed.org/series/VIXCLS",
+      "observation_date": "2026-12-04",
+      "value": 21.67,
+      "status": "read"
+    },
+    "SOFR": {
+      "source_url": "https://fred.stlouisfed.org/series/SOFR",
+      "observation_date": "2026-12-04",
+      "value": 3.91,
+      "status": "read"
+    },
+    "DGS10": {
+      "source_url": "https://fred.stlouisfed.org/series/DGS10",
+      "observation_date": "2026-12-04",
+      "value": 5.01,
+      "status": "read_elevated"
+    },
+    "DGS30": {
+      "source_url": "https://fred.stlouisfed.org/series/DGS30",
+      "observation_date": "2026-12-04",
+      "value": 5.37,
+      "status": "read_elevated"
+    },
+    "STLFSI4": {
+      "source_url": "https://fred.stlouisfed.org/series/STLFSI4",
+      "observation_date": "2026-11-27",
+      "value": -0.143,
+      "status": "read"
+    },
+    "NFCI": {
+      "source_url": "https://fred.stlouisfed.org/series/NFCI",
+      "observation_date": "2026-11-27",
+      "value": -0.407,
+      "status": "read"
+    },
+    "ANFCI": {
+      "source_url": "https://fred.stlouisfed.org/series/ANFCI",
+      "observation_date": "2026-11-27",
+      "value": -0.428,
+      "status": "read"
+    },
+    "SP500": {
+      "source_url": "https://fred.stlouisfed.org/series/SP500",
+      "observation_date": "2026-12-03",
+      "value": 7405.98,
+      "status": "read_stale_for_current_drawdown"
+    },
+    "OFR": {
+      "source_url": "https://www.financialresearch.gov/financial-stress-index/",
       "status": "page_read_value_unavailable"
     },
     "institutional": {
-      "source_url": "https://www.financialresearch.gov/reports/",
-      "status": "annual_report_listing_read_not_event_verification",
-      "publication_date": "2026-12-04"
+      "source_url": "https://www.federalreserve.gov/publications/files/financial-stability-report-20261113.pdf",
+      "observation_date": "2026-10-28",
+      "status": "historical_background_not_current_event_review"
+    },
+    "term_structure": {
+      "source_url": "https://www.cboe.com/tradable-products/vix/vix-historical-data",
+      "status": "page_read_values_unavailable"
     }
   },
   "missing": [
-    "current credit OAS",
-    "current VIX and term structure",
-    "MOVE",
-    "SOFR/BGCR/TGCR and dollar funding",
-    "OFR value",
-    "STLFSI4/ANFCI/NFCI values",
-    "current Treasury yields and liquidity",
-    "equity drawdowns",
-    "complete institutional and energy event review",
+    "OFR FSI value",
+    "MOVE and current volatility term structure",
+    "BGCR/TGCR and dollar funding",
+    "Treasury liquidity",
+    "current major equity drawdowns",
+    "complete institutional contagion, energy and emergency central bank event review",
     "historical alert deduplication",
-    "current Actions run history"
+    "Actions run history (endpoint rejected)"
   ],
-  "assessment": "No independently established new qualifying event in partial evidence; cannot conclude four gates negative."
+  "assessment": "No new qualifying event established by independently read evidence; incomplete coverage prevents negative four-gate conclusion."
 }
