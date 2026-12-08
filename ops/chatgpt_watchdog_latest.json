@@ -2,13 +2,13 @@
   "schema": "fcews.chatgpt.watchdog.v1",
   "origin": "automation_unverified_schedule",
   "scheduled_for_utc": null,
-  "checked_at_utc": "2026-12-08T06:40:26Z",
+  "checked_at_utc": "2026-12-08T07:46:59Z",
   "checked_at_basis": "runtime supplied current datetime at start",
   "operational_only": true,
   "authorizes_notification": false,
   "last_successful_scheduled_poll_utc": "2026-12-08T02:01:49.584675Z",
   "run_id": "47967437024",
-  "heartbeat_age_minutes": 278.61,
+  "heartbeat_age_minutes": 345.16,
   "natural_run_intervals_minutes": null,
   "coverage": "partial",
   "four_gate_review": "partial",
@@ -81,28 +81,20 @@
       "status": "page_read_value_unavailable"
     },
     "Cboe": {
-      "source_url": "https://www.cboe.com/tradable-products/vix/vix-historical-data/",
+      "source_url": "https://www.cboe.com/tradable-products/vix/vix-historical-data",
       "status": "page_read_term_values_unavailable"
     },
     "NYFed": {
       "source_url": "https://www.newyorkfed.org/markets/reference-rates",
       "status": "page_read_repo_values_unavailable"
     },
-    "Fed": {
-      "source_url": "https://www.federalreserve.gov/publications/2026-november-financial-stability-report-funding-risks.htm",
-      "status": "funding_vulnerabilities_roughly_historical_norms"
-    },
     "RBI": {
       "source_url": "https://rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64145",
-      "status": "December_7_announced_14_day_repo_no_confirmed_contagion"
+      "status": "December 7 announced 14-day repo, contagion not established"
     },
     "CBR": {
-      "source_url": "https://www.cbr.ru/eng/press/pr/?file=639318345979440968ENG_BOR.htm",
-      "status": "scheduled_year_end_repo_no_confirmed_contagion"
-    },
-    "CBR_nonbank": {
-      "source_url": "https://www.cbr.ru/eng/press/pr/?file=639322606110388215eng_pp.htm",
-      "status": "December_7_extension_of_sanctions_related_disclosure_relief_no_confirmed_contagion"
+      "source_url": "https://www.cbr.ru/eng/press/PR/?file=639318345979440968ENG_BOR.htm",
+      "status": "December 2 announcement of scheduled year-end repo, contagion not established"
     }
   },
   "missing": [
@@ -113,7 +105,7 @@
     "full equity drawdowns",
     "complete institution/payment/private credit/CRE/energy event review",
     "historical user alert deduplication",
-    "natural Actions run history (endpoint rejected)"
+    "natural Actions run history endpoint rejected"
   ],
-  "assessment": "No qualifying new event established from available independent evidence; incomplete coverage prevents definitive negative conclusion."
+  "assessment": "No qualifying new event established by independently read evidence; incomplete coverage prevents definitive negative conclusion."
 }
