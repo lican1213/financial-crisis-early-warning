@@ -2,14 +2,18 @@
   "schema": "fcews.chatgpt.watchdog.v1",
   "origin": "automation_unverified_schedule",
   "scheduled_for_utc": null,
-  "checked_at_utc": "2026-12-08T19:17:01Z",
+  "checked_at_utc": "2026-12-08T20:22:31Z",
   "operational_only": true,
   "authorizes_notification": false,
   "github_last_natural_success_utc": "2026-12-08T13:15:00.224026Z",
   "run_id": "48068058430",
-  "heartbeat_age_minutes": 362.01,
-  "natural_run_intervals_minutes": null,
-  "continuous_24h": null,
+  "heartbeat_age_minutes": 427.5129333333333,
+  "natural_run_intervals_minutes": [
+    163.78333333333333,
+    393.78333333333336,
+    279.4166666666667
+  ],
+  "continuous_24h": false,
   "coverage": "partial",
   "four_gate_review": "partial",
   "decision": "unknown",
@@ -76,18 +80,48 @@
       "status": "reviewed_scheduled_FOMC"
     },
     {
-      "id": "BIS_credit",
-      "source_url": "https://www.bis.org/publications/qr-202612.pdf#page=15",
-      "status": "reviewed_excerpt_credit_deterioration_background"
+      "id": "DGS30",
+      "observation_date": "2026-12-04",
+      "value": 5.37,
+      "source_url": "https://fred.stlouisfed.org/series/DGS30",
+      "status": "observed"
+    },
+    {
+      "id": "SP500",
+      "observation_date": "2026-12-07",
+      "value": 7222.54,
+      "source_url": "https://fred.stlouisfed.org/series/SP500",
+      "status": "observed"
+    },
+    {
+      "id": "NASDAQCOM",
+      "observation_date": "2026-12-07",
+      "value": 23826.04,
+      "source_url": "https://fred.stlouisfed.org/series/NASDAQCOM",
+      "status": "observed"
+    },
+    {
+      "id": "BOE_FSR",
+      "source_url": "https://www.bankofengland.co.uk/financial-stability-report/2026/november-2026",
+      "status": "reviewed_excerpt_limited_cross_market_spillovers_energy_and_credit_vulnerabilities"
+    },
+    {
+      "id": "Fed_recent",
+      "source_url": "https://www.federalreserve.gov/recentpostings.htm",
+      "status": "reviewed_postings_through_December_7"
+    },
+    {
+      "id": "BIS_review",
+      "source_url": "https://www.bis.org/publications/qr-202612.pdf",
+      "status": "reviewed_contents_only"
     }
   ],
   "missing": [
-    "natural run history",
     "OFR numeric observation",
     "MOVE and official VIX term structure",
-    "BGCR/TGCR and dollar funding",
-    "Treasury liquidity and 30-year yield",
-    "official equity drawdowns",
+    "BGCR/TGCR and broader dollar funding",
+    "Treasury liquidity",
+    "full peak-to-current equity drawdowns",
     "comprehensive institutional contagion, private credit, CRE, energy and emergency measures review",
     "historical threshold alignment and delivery deduplication"
   ]
