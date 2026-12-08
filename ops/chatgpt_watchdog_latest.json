@@ -2,16 +2,17 @@
   "schema": "fcews.chatgpt.watchdog.v1",
   "origin": "automation_unverified_schedule",
   "scheduled_for_utc": null,
-  "checked_at_utc": "2026-12-08T20:22:31Z",
+  "checked_at_utc": "2026-12-08T21:15:30Z",
   "operational_only": true,
   "authorizes_notification": false,
-  "github_last_natural_success_utc": "2026-12-08T13:15:00.224026Z",
-  "run_id": "48068058430",
-  "heartbeat_age_minutes": 427.5129333333333,
+  "github_last_natural_success_utc": "2026-12-08T20:52:13.980365Z",
+  "run_id": "48158646740",
+  "heartbeat_age_minutes": 23.267,
   "natural_run_intervals_minutes": [
-    163.78333333333333,
+    457.2,
+    279.4166666666667,
     393.78333333333336,
-    279.4166666666667
+    163.78333333333333
   ],
   "continuous_24h": false,
   "coverage": "partial",
@@ -70,16 +71,6 @@
       "status": "observed"
     },
     {
-      "id": "OFR_FSI",
-      "source_url": "https://www.financialresearch.gov/financial-stress-index/",
-      "status": "page_read_value_unavailable"
-    },
-    {
-      "id": "Fed_calendar",
-      "source_url": "https://www.federalreserve.gov/newsevents/2026-december.htm",
-      "status": "reviewed_scheduled_FOMC"
-    },
-    {
       "id": "DGS30",
       "observation_date": "2026-12-04",
       "value": 5.37,
@@ -101,28 +92,53 @@
       "status": "observed"
     },
     {
-      "id": "BOE_FSR",
-      "source_url": "https://www.bankofengland.co.uk/financial-stability-report/2026/november-2026",
-      "status": "reviewed_excerpt_limited_cross_market_spillovers_energy_and_credit_vulnerabilities"
+      "id": "OFR_FSI",
+      "source_url": "https://www.financialresearch.gov/financial-stress-index/",
+      "status": "page_read_value_unavailable"
+    },
+    {
+      "id": "BGCR",
+      "source_url": "https://fred.stlouisfed.org/series/BGCR",
+      "status": "unavailable"
+    },
+    {
+      "id": "TGCR",
+      "source_url": "https://fred.stlouisfed.org/series/TGCR",
+      "status": "unavailable"
+    },
+    {
+      "id": "Cboe_term",
+      "source_url": "https://www.cboe.com/tradable-products/vix/term-structure",
+      "status": "page_read_values_unavailable"
     },
     {
       "id": "Fed_recent",
       "source_url": "https://www.federalreserve.gov/recentpostings.htm",
-      "status": "reviewed_postings_through_December_7"
+      "status": "reviewed_excerpt"
     },
     {
-      "id": "BIS_review",
-      "source_url": "https://www.bis.org/publications/qr-202612.pdf",
-      "status": "reviewed_contents_only"
+      "id": "Fed_funding",
+      "source_url": "https://www.federalreserve.gov/publications/2026-november-financial-stability-report-funding-risks.htm",
+      "status": "reviewed_excerpt_moderate_bank_funding_risk"
+    },
+    {
+      "id": "Fed_calendar",
+      "source_url": "https://www.federalreserve.gov/newsevents/2026-december.htm",
+      "status": "reviewed_scheduled_FOMC"
+    },
+    {
+      "id": "ECB_FSR",
+      "source_url": "https://www.ecb.europa.eu/press/financial-stability-publications/fsr/html/ecb.fsr202611~e03b919d36.en.html",
+      "status": "excerpt_only"
     }
   ],
   "missing": [
-    "OFR numeric observation",
-    "MOVE and official VIX term structure",
+    "OFR numeric value",
+    "MOVE and numeric volatility term structure",
     "BGCR/TGCR and broader dollar funding",
     "Treasury liquidity",
-    "full peak-to-current equity drawdowns",
-    "comprehensive institutional contagion, private credit, CRE, energy and emergency measures review",
+    "full equity drawdowns",
+    "comprehensive institution contagion, private credit, CRE, energy and emergency review",
     "historical threshold alignment and delivery deduplication"
   ]
 }
