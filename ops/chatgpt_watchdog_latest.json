@@ -2,107 +2,92 @@
   "schema": "fcews.chatgpt.watchdog.v1",
   "origin": "automation_unverified_schedule",
   "scheduled_for_utc": null,
-  "checked_at_utc": "2026-12-09T02:28:12Z",
+  "checked_at_utc": "2026-12-09T03:28:51Z",
   "operational_only": true,
   "authorizes_notification": false,
-  "last_successful_scheduled_poll_utc": "2026-12-09T00:42:31.892156+00:00",
+  "last_successful_scheduled_poll_utc": "2026-12-09T00:42:31.892156Z",
   "run_id": "48198395052",
-  "heartbeat_age_minutes": 105.67,
+  "heartbeat_age_minutes": 166.32,
   "natural_run_intervals_minutes": null,
+  "past_24h_continuity": null,
   "coverage": "partial",
   "four_gate_review": "partial",
   "decision": "unknown",
   "delivery_status": "unknown",
-  "official_evidence": {
+  "evidence": {
     "credit": {
       "source_url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
       "observation_date": "2026-12-07",
       "value": 3.63,
-      "status": "read"
-    },
-    "volatility": {
-      "source_url": "https://fred.stlouisfed.org/series/VIXCLS",
-      "observation_date": "2026-12-07",
-      "value": 23.26,
-      "status": "read"
+      "status": "observed"
     },
     "funding": {
       "source_url": "https://fred.stlouisfed.org/series/SOFR",
       "observation_date": "2026-12-07",
       "value": 3.91,
-      "status": "read"
-    },
-    "sovereign": {
-      "source_url": "https://fred.stlouisfed.org/series/DGS10",
-      "observation_date": "2026-12-07",
-      "value": 5.01,
-      "status": "read"
-    },
-    "DGS30": {
-      "source_url": "https://fred.stlouisfed.org/series/DGS30",
-      "observation_date": "2026-12-07",
-      "value": 5.37,
-      "status": "read"
-    },
-    "STLFSI4": {
-      "source_url": "https://fred.stlouisfed.org/series/STLFSI4",
-      "observation_date": "2026-11-27",
-      "value": -0.143,
-      "status": "read"
+      "status": "observed"
     },
     "NFCI": {
       "source_url": "https://fred.stlouisfed.org/series/NFCI",
       "observation_date": "2026-11-27",
       "value": -0.407,
-      "status": "read"
+      "status": "observed"
     },
     "ANFCI": {
       "source_url": "https://fred.stlouisfed.org/series/ANFCI",
       "observation_date": "2026-11-27",
       "value": -0.428,
-      "status": "read"
+      "status": "observed"
     },
-    "SP500": {
-      "source_url": "https://fred.stlouisfed.org/series/SP500",
-      "observation_date": "2026-12-07",
-      "value": 7222.54,
-      "status": "read"
+    "STLFSI4": {
+      "source_url": "https://fred.stlouisfed.org/series/STLFSI4",
+      "observation_date": "2026-11-20",
+      "value": -0.0697,
+      "status": "stale"
     },
-    "NASDAQCOM": {
-      "source_url": "https://fred.stlouisfed.org/series/NASDAQCOM",
+    "DGS10": {
+      "source_url": "https://fred.stlouisfed.org/series/DGS10",
       "observation_date": "2026-12-07",
-      "value": 23826.04,
-      "status": "read"
+      "value": 5.01,
+      "status": "observed"
+    },
+    "DGS30": {
+      "source_url": "https://fred.stlouisfed.org/series/DGS30",
+      "observation_date": "2026-12-07",
+      "value": 5.37,
+      "status": "observed"
+    },
+    "VX": {
+      "source_url": "https://www.cboe.com/markets/us/futures/market-statistics/settlement/futures/daily/",
+      "observation_date": "2026-12-08",
+      "front": 20.9049,
+      "second": 21.3035,
+      "status": "observed_contango"
+    },
+    "VIX": {
+      "source_url": "https://www.cboe.com/data/quotes/vix/metrics",
+      "observation_date": "2026-12-08",
+      "value": 21.59,
+      "status": "delayed_intraday_not_close"
     },
     "OFR": {
       "source_url": "https://www.financialresearch.gov/financial-stress-index/",
-      "status": "page_read_value_unavailable"
-    },
-    "institutions": {
-      "source_url": "https://www.federalreserve.gov/publications/2026-november-financial-stability-report-funding-risks.htm",
-      "status": "historical_funding_review_read_current_contagion_not_cleared"
-    },
-    "central_bank": {
-      "source_url": "https://www.federalreserve.gov/newsevents/2026-december.htm",
-      "status": "calendar_read_FOMC_Dec_8_9_not_emergency_confirmation"
-    },
-    "term_structure": {
-      "source_url": "https://www.cboe.com/tradable-products/vix/vix-historical-data",
-      "status": "page_read_values_unavailable"
+      "status": "current_value_unavailable"
     }
   },
   "missing": [
-    "natural run list API rejected",
-    "OFR value",
+    "OFR current value",
+    "STLFSI4 current observation",
     "MOVE",
-    "official volatility term values",
-    "BGCR/TGCR and broader dollar funding",
+    "VIX9D/VIX3M",
+    "BGCR/TGCR and dollar funding",
     "Treasury liquidity",
-    "full equity drawdowns",
-    "current institutional contagion clearance",
-    "private credit and CRE comprehensive review",
-    "energy disruption review",
-    "global emergency central bank review",
-    "historical threshold and delivery dedup verification"
+    "equity drawdowns",
+    "institutional contagion official event coverage",
+    "private credit/CRE",
+    "energy disruption",
+    "central bank emergency actions",
+    "natural run intervals",
+    "full historical gate comparison"
   ]
 }
