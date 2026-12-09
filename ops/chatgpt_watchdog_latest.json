@@ -2,12 +2,12 @@
   "schema": "fcews.chatgpt.watchdog.v1",
   "origin": "automation_unverified_schedule",
   "scheduled_for_utc": null,
-  "checked_at_utc": "2026-12-09T07:28:12Z",
+  "checked_at_utc": "2026-12-09T08:28:13Z",
   "operational_only": true,
   "authorizes_notification": false,
   "last_successful_scheduled_poll_utc": "2026-12-09T06:08:49.250106Z",
   "run_id": "48241401743",
-  "heartbeat_age_minutes": 79.38,
+  "heartbeat_age_minutes": 139.4,
   "natural_run_intervals_minutes": null,
   "past_24h_continuity": null,
   "coverage": "partial",
@@ -57,36 +57,18 @@
       "value": 5.01,
       "status": "observed"
     },
-    "SP500": {
-      "source_url": "https://fred.stlouisfed.org/series/SP500",
-      "observation_date": "2026-12-07",
-      "value": 7222.54,
-      "status": "observed"
-    },
-    "NASDAQCOM": {
-      "source_url": "https://fred.stlouisfed.org/series/NASDAQCOM",
-      "observation_date": "2026-12-08",
-      "value": 24026.1,
-      "status": "observed"
-    },
-    "DGS30": {
-      "source_url": "https://www.federalreserve.gov/releases/h15/",
-      "observation_date": "2026-12-07",
-      "value": 5.37,
-      "status": "observed"
-    },
     "OFR": {
       "source_url": "https://www.financialresearch.gov/financial-stress-index/",
       "status": "value_unavailable"
     },
-    "VX": {
-      "source_url": "https://www.cboe.com/markets/us/futures/market-statistics/daily/futures/",
-      "observation_date": "2026-12-08",
-      "status": "volume_only_not_settlement"
+    "Fed": {
+      "source_url": "https://www.federalreserve.gov/recentpostings.htm",
+      "status": "announcements_reviewed_partial"
     },
-    "institutional": {
-      "source_url": "https://www.federalreserve.gov/publications/2026-november-financial-stability-report-funding-risks.htm",
-      "status": "background_review_only"
+    "CBR": {
+      "source_url": "https://www.cbr.ru/eng/press/PR/?file=639318345979440968ENG_BOR.htm",
+      "status": "scheduled_repo_resumption_temporary_year_end_imbalance",
+      "publication_date": "2026-12-02"
     }
   },
   "missing": [
@@ -95,10 +77,9 @@
     "VX settlements and index term structure",
     "BGCR/TGCR",
     "dollar funding",
-    "Treasury liquidity",
-    "full equity drawdowns",
-    "global institutional contagion events",
-    "current private credit/CRE events",
+    "Treasury liquidity and DGS30",
+    "equity drawdowns",
+    "global institutional contagion and private credit/CRE events",
     "energy disruption",
     "global emergency actions",
     "natural run intervals",
