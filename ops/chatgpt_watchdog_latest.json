@@ -2,13 +2,13 @@
   "schema": "fcews.chatgpt.watchdog.v1",
   "origin": "automation_unverified_schedule",
   "scheduled_for_utc": null,
-  "checked_at_utc": "2026-12-09T12:28:11Z",
+  "checked_at_utc": "2026-12-09T13:28:14Z",
   "operational_only": true,
   "authorizes_notification": false,
   "github": {
-    "last_successful_scheduled_poll_utc": "2026-12-09T06:08:49.250106Z",
-    "run_id": "48241401743",
-    "heartbeat_age_minutes": 379.36,
+    "last_successful_scheduled_poll_utc": "2026-12-09T12:47:56.831011Z",
+    "run_id": "48305318752",
+    "heartbeat_age_minutes": 40.29,
     "natural_run_intervals_minutes": null,
     "continuous_24h": null,
     "full_poll_completed": true,
@@ -44,6 +44,13 @@
       "status": "verified_observation"
     },
     {
+      "id": "DGS30",
+      "observation_date": "2026-12-07",
+      "value": 5.37,
+      "source_url": "https://fred.stlouisfed.org/series/DGS30",
+      "status": "verified_observation"
+    },
+    {
       "id": "STLFSI4",
       "observation_date": "2026-11-27",
       "value": -0.143,
@@ -65,17 +72,39 @@
       "status": "verified_observation"
     },
     {
-      "id": "VX",
+      "id": "SP500",
+      "observation_date": "2026-12-07",
+      "value": 7222.54,
+      "source_url": "https://fred.stlouisfed.org/series/SP500",
+      "status": "verified_observation"
+    },
+    {
+      "id": "NASDAQCOM",
       "observation_date": "2026-12-08",
-      "front": 20.9049,
-      "second": 21.3035,
-      "source_url": "https://www.cboe.com/markets/us/futures/market-statistics/settlement/futures/daily/",
-      "status": "verified_contango"
+      "value": 24026.1,
+      "source_url": "https://fred.stlouisfed.org/series/NASDAQCOM",
+      "status": "verified_observation"
     },
     {
       "id": "OFR_FSI",
       "source_url": "https://www.financialresearch.gov/financial-stress-index/",
       "status": "value_unavailable"
+    },
+    {
+      "id": "CBOE_TERM",
+      "source_url": "https://www.cboe.com/tradable_products/vix/term_structure/",
+      "status": "value_unavailable"
+    },
+    {
+      "id": "ICELAND_FSC",
+      "observation_date": "2026-12-09",
+      "source_url": "https://cb.is/news-and-publications/article/statement-of-the-financial-stability-committee-9-december-2026",
+      "status": "verified_statement_buffers_unchanged"
+    },
+    {
+      "id": "FED_CALENDAR",
+      "source_url": "https://www.federalreserve.gov/newsevents/2026-december.htm",
+      "status": "verified_calendar_not_emergency_decision"
     }
   ],
   "coverage": "partial",
@@ -83,14 +112,14 @@
   "missing": [
     "OFR FSI numeric",
     "MOVE",
-    "VIX9D/VIX3M",
-    "repo spreads and dollar funding",
-    "Treasury liquidity and 30Y",
-    "equity drawdowns",
-    "current primary institutional contagion announcements",
+    "VIX term structure and VX settlements",
+    "BGCR/TGCR and dollar funding",
+    "Treasury liquidity",
+    "full equity drawdowns",
+    "comprehensive institutional contagion and sovereign events",
     "private credit/CRE",
     "energy disruptions",
-    "central bank emergency measures",
+    "global emergency measures",
     "historical alert deduplication",
     "natural run history"
   ],
