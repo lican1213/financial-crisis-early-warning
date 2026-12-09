@@ -3,17 +3,17 @@
   "freshness_basis": "business-day grace heuristic; no holiday or publisher release-time attestation",
   "lagging_live_observations_business_days": {},
   "last_observation_dates": {
-    "ANFCI": "2026-11-27",
-    "BAMLH0A0HYM2": "2026-12-07",
-    "BGCR": "2026-12-07",
-    "DGS10": "2026-12-07",
-    "DGS30": "2026-12-07",
-    "NFCI": "2026-11-27",
-    "OFR_FSI": "2026-12-04",
-    "SOFR": "2026-12-07",
-    "STLFSI4": "2026-11-27",
-    "TGCR": "2026-12-07",
-    "VIXCLS": "2026-12-07"
+    "ANFCI": "2026-12-04",
+    "BAMLH0A0HYM2": "2026-12-08",
+    "BGCR": "2026-12-08",
+    "DGS10": "2026-12-08",
+    "DGS30": "2026-12-08",
+    "NFCI": "2026-12-04",
+    "OFR_FSI": "2026-12-07",
+    "SOFR": "2026-12-08",
+    "STLFSI4": "2026-12-04",
+    "TGCR": "2026-12-08",
+    "VIXCLS": "2026-12-08"
   },
   "last_successful_data": true,
   "live_families": [
