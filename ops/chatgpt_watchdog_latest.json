@@ -2,13 +2,13 @@
   "schema": "fcews.chatgpt.watchdog.v1",
   "origin": "automation_unverified_schedule",
   "scheduled_for_utc": null,
-  "checked_at_utc": "2026-12-09T22:28:11Z",
+  "checked_at_utc": "2026-12-09T23:28:12Z",
   "operational_only": true,
   "authorizes_notification": false,
   "github": {
     "last_natural_success_utc": "2026-12-09T21:43:07.965360Z",
     "run_id": "48412234021",
-    "heartbeat_age_minutes": 45.05,
+    "heartbeat_age_minutes": 105.07,
     "natural_run_intervals_minutes": null,
     "continuous_24h": null,
     "full_poll_completed": true,
@@ -27,13 +27,6 @@
       "status": "checked"
     },
     {
-      "name": "VIXCLS",
-      "observation_date": "2026-12-08",
-      "value": 21.83,
-      "url": "https://fred.stlouisfed.org/series/VIXCLS",
-      "status": "checked"
-    },
-    {
       "name": "SOFR",
       "observation_date": "2026-12-08",
       "value": 3.91,
@@ -48,13 +41,6 @@
       "status": "checked"
     },
     {
-      "name": "STLFSI4",
-      "observation_date": "2026-12-04",
-      "value": -0.4519,
-      "url": "https://fred.stlouisfed.org/series/STLFSI4",
-      "status": "checked"
-    },
-    {
       "name": "NFCI",
       "observation_date": "2026-12-04",
       "value": -0.422,
@@ -62,35 +48,56 @@
       "status": "checked"
     },
     {
+      "name": "ANFCI",
+      "observation_date": "2026-12-04",
+      "value": -0.455,
+      "url": "https://fred.stlouisfed.org/series/ANFCI",
+      "status": "checked"
+    },
+    {
+      "name": "STLFSI4",
+      "observation_date": "2026-12-04",
+      "value": -0.4519,
+      "url": "https://fred.stlouisfed.org/series/STLFSI4",
+      "status": "checked"
+    },
+    {
+      "name": "VX monthly spread",
+      "observation_date": "2026-12-08",
+      "value": 0.3986,
+      "url": "https://www.cboe.com/markets/us/futures/market-statistics/settlement/futures/daily/",
+      "status": "checked"
+    },
+    {
+      "name": "VIX",
+      "observation_date": "2026-12-09",
+      "value": 21.43,
+      "url": "https://www.cboe.com/data/quotes/vix/metrics/",
+      "status": "intraday_checked"
+    },
+    {
       "name": "OFR FSI",
       "url": "https://www.financialresearch.gov/financial-stress-index/",
       "status": "methodology_only"
     },
     {
-      "name": "FOMC implementation",
-      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a1.htm",
+      "name": "FOMC",
       "observation_date": "2026-12-09",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a1.htm",
       "status": "checked",
-      "detail": "25bp increase, target 4–4.25%, effective Dec 10; scheduled policy decision, not verified emergency"
-    },
-    {
-      "name": "ECB supervisory risks",
-      "url": "https://www.bankingsupervision.europa.eu/press/speeches/date/2026/html/ssm.sp261119~e75c4ff195.en.html",
-      "observation_date": "2026-11-19",
-      "status": "background_only"
+      "detail": "scheduled policy decision, target 4–4.25% effective Dec 10"
     }
   ],
   "missing": [
     "OFR current value",
-    "ANFCI",
-    "MOVE and volatility term structure",
+    "MOVE and official equity volatility index curve",
     "BGCR/TGCR and dollar funding",
     "DGS30 and Treasury liquidity",
     "equity drawdowns",
     "current global institutional and sovereign event coverage",
-    "private credit and CRE current events",
+    "private credit and CRE",
     "energy disruptions",
-    "same-date threshold and historical alert comparison",
+    "historical threshold and alert comparison",
     "independent Actions run history"
   ]
 }
