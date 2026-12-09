@@ -2,12 +2,12 @@
   "schema": "fcews.chatgpt.watchdog.v1",
   "origin": "automation_unverified_schedule",
   "scheduled_for_utc": null,
-  "checked_at_utc": "2026-12-09T05:28:12Z",
+  "checked_at_utc": "2026-12-09T07:28:12Z",
   "operational_only": true,
   "authorizes_notification": false,
-  "last_successful_scheduled_poll_utc": "2026-12-09T00:42:31.892156Z",
-  "run_id": "48198395052",
-  "heartbeat_age_minutes": 285.67,
+  "last_successful_scheduled_poll_utc": "2026-12-09T06:08:49.250106Z",
+  "run_id": "48241401743",
+  "heartbeat_age_minutes": 79.38,
   "natural_run_intervals_minutes": null,
   "past_24h_continuity": null,
   "coverage": "partial",
@@ -15,22 +15,22 @@
   "decision": "unknown",
   "delivery_status": "unknown",
   "evidence": {
-    "credit": {
+    "BAMLH0A0HYM2": {
       "source_url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
       "observation_date": "2026-12-07",
       "value": 3.63,
       "status": "observed"
     },
-    "funding": {
-      "source_url": "https://fred.stlouisfed.org/series/SOFR",
-      "observation_date": "2026-12-07",
-      "value": 3.91,
-      "status": "observed"
-    },
-    "VIX": {
+    "VIXCLS": {
       "source_url": "https://fred.stlouisfed.org/series/VIXCLS",
       "observation_date": "2026-12-07",
       "value": 23.26,
+      "status": "observed"
+    },
+    "SOFR": {
+      "source_url": "https://fred.stlouisfed.org/series/SOFR",
+      "observation_date": "2026-12-07",
+      "value": 3.91,
       "status": "observed"
     },
     "NFCI": {
@@ -57,12 +57,6 @@
       "value": 5.01,
       "status": "observed"
     },
-    "DGS30": {
-      "source_url": "https://fred.stlouisfed.org/series/DGS30",
-      "observation_date": "2026-12-07",
-      "value": 5.37,
-      "status": "observed"
-    },
     "SP500": {
       "source_url": "https://fred.stlouisfed.org/series/SP500",
       "observation_date": "2026-12-07",
@@ -75,33 +69,36 @@
       "value": 24026.1,
       "status": "observed"
     },
+    "DGS30": {
+      "source_url": "https://www.federalreserve.gov/releases/h15/",
+      "observation_date": "2026-12-07",
+      "value": 5.37,
+      "status": "observed"
+    },
     "OFR": {
       "source_url": "https://www.financialresearch.gov/financial-stress-index/",
-      "status": "current_value_unavailable"
+      "status": "value_unavailable"
     },
     "VX": {
-      "source_url": "https://www.cboe.com/markets/us/futures/market-statistics/settlement/futures/daily",
-      "status": "settlements_unavailable"
+      "source_url": "https://www.cboe.com/markets/us/futures/market-statistics/daily/futures/",
+      "observation_date": "2026-12-08",
+      "status": "volume_only_not_settlement"
     },
     "institutional": {
       "source_url": "https://www.federalreserve.gov/publications/2026-november-financial-stability-report-funding-risks.htm",
       "status": "background_review_only"
-    },
-    "central_bank": {
-      "source_url": "https://www.federalreserve.gov/aboutthefed/boardmeetings/20261208closed.htm",
-      "status": "scheduled_meeting_not_emergency"
     }
   },
   "missing": [
     "OFR value",
     "MOVE",
-    "VX and VIX index term structure",
+    "VX settlements and index term structure",
     "BGCR/TGCR",
     "dollar funding",
     "Treasury liquidity",
     "full equity drawdowns",
-    "global institutional contagion event coverage",
-    "private credit/CRE current events",
+    "global institutional contagion events",
+    "current private credit/CRE events",
     "energy disruption",
     "global emergency actions",
     "natural run intervals",
