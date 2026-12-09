@@ -2,12 +2,12 @@
   "schema": "fcews.chatgpt.watchdog.v1",
   "origin": "automation_unverified_schedule",
   "scheduled_for_utc": null,
-  "checked_at_utc": "2026-12-08T23:26:04Z",
+  "checked_at_utc": "2026-12-09T01:13:52Z",
   "operational_only": true,
   "authorizes_notification": false,
-  "last_successful_scheduled_poll_utc": "2026-12-08T20:52:13.980365+00:00",
-  "run_id": "48158646740",
-  "heartbeat_age_minutes": 154,
+  "last_successful_scheduled_poll_utc": "2026-12-09T00:42:31.892156+00:00",
+  "run_id": "48198395052",
+  "heartbeat_age_minutes": 31.3,
   "natural_run_intervals_minutes": null,
   "coverage": "partial",
   "four_gate_review": "partial",
@@ -38,6 +38,12 @@
       "value": 5.01,
       "status": "read"
     },
+    "DGS30": {
+      "source_url": "https://fred.stlouisfed.org/series/DGS30",
+      "observation_date": "2026-12-07",
+      "value": 5.37,
+      "status": "read"
+    },
     "STLFSI4": {
       "source_url": "https://fred.stlouisfed.org/series/STLFSI4",
       "observation_date": "2026-11-27",
@@ -56,32 +62,43 @@
       "value": -0.428,
       "status": "read"
     },
+    "SP500": {
+      "source_url": "https://fred.stlouisfed.org/series/SP500",
+      "observation_date": "2026-12-07",
+      "value": 7222.54,
+      "status": "read"
+    },
+    "NASDAQCOM": {
+      "source_url": "https://fred.stlouisfed.org/series/NASDAQCOM",
+      "observation_date": "2026-12-07",
+      "value": 23826.04,
+      "status": "read"
+    },
     "OFR": {
       "source_url": "https://www.financialresearch.gov/financial-stress-index/",
       "status": "page_read_value_unavailable"
     },
-    "institutions": {
-      "source_url": "https://www.federalreserve.gov/publications/2026-november-financial-stability-report-funding-risks.htm",
-      "status": "read_background_not_current_event_clearance"
+    "term_structure": {
+      "source_url": "https://www.cboe.com/tradable-products/vix/term-structure",
+      "status": "page_read_values_unavailable"
     },
-    "central_bank": {
-      "source_url": "https://www.cbr.ru/eng/press/PR/?file=639318345979440968ENG_BOR.htm",
-      "observation_date": "2026-12-02",
-      "status": "read_scheduled_repo_year_end_liquidity_not_confirmed_contagion"
+    "institutions": {
+      "source_url": "https://www.occ.ustreas.gov/news-issuances/news-releases/2026/nr-occ-2026-106.html",
+      "observation_date": "2026-11-27",
+      "status": "prior_bank_failure_confirmed_no_new_contagion_established"
     }
   },
   "missing": [
-    "natural run intervals API rejected",
-    "OFR latest value",
+    "natural run list API rejected",
+    "OFR value",
     "MOVE",
-    "volatility term structure",
-    "repo spreads and dollar funding",
-    "30-year yield and Treasury liquidity",
-    "equity drawdowns",
-    "comprehensive institutional contagion review",
-    "private credit and CRE",
-    "energy disruptions",
-    "comprehensive central bank emergency review",
+    "official volatility term values",
+    "BGCR/TGCR and broader dollar funding",
+    "Treasury liquidity",
+    "full equity drawdowns",
+    "current institutional contagion clearance",
+    "private credit and CRE comprehensive review",
+    "energy and emergency central bank review",
     "historical threshold and delivery dedup verification"
   ]
 }
