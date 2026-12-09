@@ -2,14 +2,18 @@
   "schema": "fcews.chatgpt.watchdog.v1",
   "origin": "automation_unverified_schedule",
   "scheduled_for_utc": null,
-  "checked_at_utc": "2026-12-09T08:28:13Z",
+  "checked_at_utc": "2026-12-09T10:28:12Z",
   "operational_only": true,
   "authorizes_notification": false,
   "last_successful_scheduled_poll_utc": "2026-12-09T06:08:49.250106Z",
   "run_id": "48241401743",
-  "heartbeat_age_minutes": 139.4,
-  "natural_run_intervals_minutes": null,
-  "past_24h_continuity": null,
+  "heartbeat_age_minutes": 259.4,
+  "natural_run_intervals_minutes": [
+    457.2,
+    230.3,
+    326.3
+  ],
+  "past_24h_continuity": false,
   "coverage": "partial",
   "four_gate_review": "partial",
   "decision": "unknown",
@@ -57,6 +61,24 @@
       "value": 5.01,
       "status": "observed"
     },
+    "DGS30": {
+      "source_url": "https://fred.stlouisfed.org/series/DGS30",
+      "observation_date": "2026-12-07",
+      "value": 5.37,
+      "status": "observed"
+    },
+    "SP500": {
+      "source_url": "https://fred.stlouisfed.org/series/SP500",
+      "observation_date": "2026-12-07",
+      "value": 7222.54,
+      "status": "observed"
+    },
+    "NASDAQCOM": {
+      "source_url": "https://fred.stlouisfed.org/series/NASDAQCOM",
+      "observation_date": "2026-12-08",
+      "value": 24026.1,
+      "status": "observed"
+    },
     "OFR": {
       "source_url": "https://www.financialresearch.gov/financial-stress-index/",
       "status": "value_unavailable"
@@ -65,24 +87,30 @@
       "source_url": "https://www.federalreserve.gov/recentpostings.htm",
       "status": "announcements_reviewed_partial"
     },
+    "FedFunding": {
+      "source_url": "https://www.federalreserve.gov/publications/2026-november-financial-stability-report-funding-risks.htm",
+      "status": "historical_context_moderate_bank_funding_risk"
+    },
     "CBR": {
-      "source_url": "https://www.cbr.ru/eng/press/PR/?file=639318345979440968ENG_BOR.htm",
-      "status": "scheduled_repo_resumption_temporary_year_end_imbalance",
-      "publication_date": "2026-12-02"
+      "source_url": "https://www.cbr.ru/eng/press/pr/?file=639318345979440968ENG_BOR.htm",
+      "status": "scheduled_repo_resumption_temporary_year_end_imbalance"
+    },
+    "Cboe": {
+      "source_url": "https://www.cboe.com/tradable-products/vix/vix-historical-data",
+      "status": "index_page_read_values_unavailable"
     }
   },
   "missing": [
     "OFR value",
     "MOVE",
     "VX settlements and index term structure",
-    "BGCR/TGCR",
+    "BGCR/TGCR independent values",
     "dollar funding",
-    "Treasury liquidity and DGS30",
-    "equity drawdowns",
+    "Treasury liquidity",
+    "full peak drawdowns and non-US equity indices",
     "global institutional contagion and private credit/CRE events",
     "energy disruption",
     "global emergency actions",
-    "natural run intervals",
     "full historical gate comparison"
   ]
 }
