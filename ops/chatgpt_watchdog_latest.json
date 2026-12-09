@@ -2,82 +2,114 @@
   "schema": "fcews.chatgpt.watchdog.v1",
   "origin": "automation_unverified_schedule",
   "scheduled_for_utc": null,
-  "checked_at_utc": "2026-12-09T17:28:13Z",
+  "checked_at_utc": "2026-12-09T18:28:12Z",
   "operational_only": true,
   "authorizes_notification": false,
-  "github_last_natural_success_utc": "2026-12-09T12:47:56.831011Z",
-  "run_id": "48305318752",
-  "heartbeat_age_minutes": 280.2694833333333,
-  "natural_run_intervals_minutes": null,
+  "github": {
+    "last_natural_success_utc": "2026-12-09T12:47:56.831011Z",
+    "run_id": "48305318752",
+    "heartbeat_age_minutes": 340.25,
+    "natural_run_intervals_minutes": [
+      399.1,
+      326.33,
+      230.3
+    ],
+    "continuous_24h": false,
+    "full_poll_completed": true,
+    "candidate_count": 0
+  },
   "coverage": "partial",
   "four_gate_review": "partial",
   "decision": "unknown",
   "delivery_status": "unknown",
-  "official_evidence": {
-    "BAMLH0A0HYM2": {
-      "source_url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
+  "official_evidence": [
+    {
+      "name": "HY OAS",
+      "url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
       "observation_date": "2026-12-08",
       "value": 3.6,
       "status": "checked"
     },
-    "SOFR": {
-      "source_url": "https://fred.stlouisfed.org/series/SOFR",
-      "observation_date": "2026-12-08",
+    {
+      "name": "VIX",
+      "url": "https://fred.stlouisfed.org/graph/?graph_id=865517",
+      "observation_date": "2026-12-07",
+      "value": 23.26,
+      "status": "checked"
+    },
+    {
+      "name": "SOFR",
+      "url": "https://fred.stlouisfed.org/graph/?graph_id=665677",
+      "observation_date": "2026-12-07",
       "value": 3.91,
       "status": "checked"
     },
-    "VIXCLS": {
-      "source_url": "https://fred.stlouisfed.org/series/VIXCLS",
-      "observation_date": "2026-12-08",
-      "value": 21.83,
-      "status": "checked"
-    },
-    "DGS10": {
-      "source_url": "https://fred.stlouisfed.org/series/DGS10",
-      "observation_date": "2026-12-07",
-      "value": 5.01,
-      "status": "checked"
-    },
-    "NFCI": {
-      "source_url": "https://fred.stlouisfed.org/series/NFCI",
-      "observation_date": "2026-12-04",
-      "value": -0.422,
-      "status": "checked"
-    },
-    "ANFCI": {
-      "source_url": "https://fred.stlouisfed.org/series/ANFCI",
-      "observation_date": "2026-12-04",
-      "value": -0.455,
-      "status": "checked"
-    },
-    "STLFSI4": {
-      "source_url": "https://fred.stlouisfed.org/series/STLFSI4",
+    {
+      "name": "STLFSI4",
+      "url": "https://fred.stlouisfed.org/graph/?graph_id=1291976",
       "observation_date": "2026-11-27",
       "value": -0.143,
       "status": "checked"
     },
-    "VX": {
-      "source_url": "https://www.cboe.com/markets/us/futures/market-statistics/settlement/futures/daily/",
-      "observation_date": "2026-12-08",
-      "front": 20.9049,
-      "second": 21.3035,
-      "status": "checked",
-      "backwardation": false
+    {
+      "name": "NFCI",
+      "url": "https://alfred.stlouisfed.org/release?rd=2026-12-09&rid=221",
+      "observation_date": "2026-11-27",
+      "value": -0.407,
+      "status": "checked"
     },
-    "OFR": {
-      "source_url": "https://www.financialresearch.gov/financial-stress-index/",
-      "status": "value_unavailable"
+    {
+      "name": "ANFCI",
+      "url": "https://alfred.stlouisfed.org/release?rd=2026-12-09&rid=221",
+      "observation_date": "2026-11-27",
+      "value": -0.428,
+      "status": "checked"
+    },
+    {
+      "name": "DGS10",
+      "url": "https://fred.stlouisfed.org/series/DGS10",
+      "observation_date": "2026-12-07",
+      "value": 5.01,
+      "status": "checked"
+    },
+    {
+      "name": "DGS30",
+      "url": "https://fred.stlouisfed.org/series/DGS30",
+      "observation_date": "2026-12-07",
+      "value": 5.37,
+      "status": "checked"
+    },
+    {
+      "name": "SP500",
+      "url": "https://fred.stlouisfed.org/graph/?g=ctH",
+      "observation_date": "2026-12-07",
+      "value": 7222.54,
+      "status": "checked"
+    },
+    {
+      "name": "OFR FSI",
+      "url": "https://www.financialresearch.gov/financial-stress-index/",
+      "status": "methodology_only"
+    },
+    {
+      "name": "Iceland financial stability committee",
+      "url": "https://cb.is/news-and-publications/article/statement-of-the-financial-stability-committee-9-december-2026",
+      "observation_date": "2026-12-09",
+      "status": "checked",
+      "note": "buffers unchanged; not global event coverage"
     }
-  },
-  "missing": [
-    "OFR numerical value",
-    "MOVE and implied index term structure",
-    "repo dispersion and dollar funding",
-    "DGS30 and Treasury liquidity",
-    "equity drawdowns",
-    "current institution and sovereign contagion announcements",
-    "private credit CRE energy and emergency measures",
-    "full threshold comparison and natural run history"
   ],
-  "notes": "Run context timestamp; feed zero candidates, natural heartbeat stale; workflow run list request rejected. No sufficient positive trigger in reviewed evidence; incomplete review not a negative finding."
+  "missing": [
+    "OFR current official value",
+    "MOVE",
+    "VIX and VX term structure",
+    "BGCR/TGCR and dollar funding",
+    "Treasury liquidity",
+    "current global equity drawdowns",
+    "global bank/fund/sovereign/payment contagion coverage",
+    "private credit/CRE",
+    "energy disruption",
+    "global central bank emergency actions",
+    "complete current same-date threshold and historical alert comparison"
+  ]
 }
