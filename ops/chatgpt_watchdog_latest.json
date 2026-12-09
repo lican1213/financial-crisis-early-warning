@@ -2,82 +2,98 @@
   "schema": "fcews.chatgpt.watchdog.v1",
   "origin": "automation_unverified_schedule",
   "scheduled_for_utc": null,
-  "checked_at_utc": "2026-12-09T11:28:12Z",
+  "checked_at_utc": "2026-12-09T12:28:11Z",
   "operational_only": true,
   "authorizes_notification": false,
-  "last_successful_scheduled_poll_utc": "2026-12-09T06:08:49.250106Z",
-  "run_id": "48241401743",
-  "heartbeat_age_minutes": 319.4,
-  "natural_run_intervals_minutes": null,
-  "past_24h_continuity": false,
-  "coverage": "partial",
-  "four_gate_review": "partial",
-  "decision": "unknown",
-  "delivery_status": "unknown",
-  "evidence": {
-    "BAMLH0A0HYM2": {
-      "source_url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
+  "github": {
+    "last_successful_scheduled_poll_utc": "2026-12-09T06:08:49.250106Z",
+    "run_id": "48241401743",
+    "heartbeat_age_minutes": 379.36,
+    "natural_run_intervals_minutes": null,
+    "continuous_24h": null,
+    "full_poll_completed": true,
+    "candidate_count": 0
+  },
+  "official_evidence": [
+    {
+      "id": "BAMLH0A0HYM2",
       "observation_date": "2026-12-07",
       "value": 3.63,
-      "status": "observed"
+      "source_url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
+      "status": "verified_observation"
     },
-    "VIXCLS": {
-      "source_url": "https://fred.stlouisfed.org/series/VIXCLS",
+    {
+      "id": "VIXCLS",
       "observation_date": "2026-12-07",
       "value": 23.26,
-      "status": "observed"
+      "source_url": "https://fred.stlouisfed.org/series/VIXCLS",
+      "status": "verified_observation"
     },
-    "SOFR": {
-      "source_url": "https://fred.stlouisfed.org/series/SOFR",
+    {
+      "id": "SOFR",
       "observation_date": "2026-12-07",
       "value": 3.91,
-      "status": "observed"
+      "source_url": "https://fred.stlouisfed.org/series/SOFR",
+      "status": "verified_observation"
     },
-    "DGS10": {
-      "source_url": "https://fred.stlouisfed.org/series/DGS10",
+    {
+      "id": "DGS10",
       "observation_date": "2026-12-07",
       "value": 5.01,
-      "status": "observed"
+      "source_url": "https://fred.stlouisfed.org/series/DGS10",
+      "status": "verified_observation"
     },
-    "STLFSI4": {
-      "source_url": "https://fred.stlouisfed.org/series/STLFSI4",
+    {
+      "id": "STLFSI4",
       "observation_date": "2026-11-27",
       "value": -0.143,
-      "status": "observed"
+      "source_url": "https://fred.stlouisfed.org/series/STLFSI4",
+      "status": "verified_observation"
     },
-    "NFCI": {
-      "source_url": "https://fred.stlouisfed.org/series/NFCI",
+    {
+      "id": "NFCI",
       "observation_date": "2026-11-27",
       "value": -0.407,
-      "status": "observed"
+      "source_url": "https://fred.stlouisfed.org/series/NFCI",
+      "status": "verified_observation"
     },
-    "ANFCI": {
-      "source_url": "https://fred.stlouisfed.org/series/ANFCI",
+    {
+      "id": "ANFCI",
       "observation_date": "2026-11-27",
       "value": -0.428,
-      "status": "observed"
+      "source_url": "https://fred.stlouisfed.org/series/ANFCI",
+      "status": "verified_observation"
     },
-    "OFR": {
+    {
+      "id": "VX",
+      "observation_date": "2026-12-08",
+      "front": 20.9049,
+      "second": 21.3035,
+      "source_url": "https://www.cboe.com/markets/us/futures/market-statistics/settlement/futures/daily/",
+      "status": "verified_contango"
+    },
+    {
+      "id": "OFR_FSI",
       "source_url": "https://www.financialresearch.gov/financial-stress-index/",
       "status": "value_unavailable"
-    },
-    "Cboe": {
-      "source_url": "https://www.cboe.com/tradable-products/vix/term-structure/",
-      "status": "values_unavailable"
     }
-  },
+  ],
+  "coverage": "partial",
+  "four_gate_review": "partial",
   "missing": [
-    "OFR value",
+    "OFR FSI numeric",
     "MOVE",
-    "VX and index term structure values",
-    "BGCR/TGCR",
-    "dollar funding",
-    "DGS30 and Treasury liquidity",
+    "VIX9D/VIX3M",
+    "repo spreads and dollar funding",
+    "Treasury liquidity and 30Y",
     "equity drawdowns",
-    "current institutional and sovereign contagion",
-    "private credit and CRE",
-    "energy disruption",
+    "current primary institutional contagion announcements",
+    "private credit/CRE",
+    "energy disruptions",
     "central bank emergency measures",
-    "historical gate comparison"
-  ]
+    "historical alert deduplication",
+    "natural run history"
+  ],
+  "decision": "unknown",
+  "delivery_status": "unknown"
 }
