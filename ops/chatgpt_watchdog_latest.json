@@ -2,12 +2,12 @@
   "schema": "fcews.chatgpt.watchdog.v1",
   "origin": "automation_unverified_schedule",
   "scheduled_for_utc": null,
-  "checked_at_utc": "2026-12-09T03:28:51Z",
+  "checked_at_utc": "2026-12-09T05:28:12Z",
   "operational_only": true,
   "authorizes_notification": false,
   "last_successful_scheduled_poll_utc": "2026-12-09T00:42:31.892156Z",
   "run_id": "48198395052",
-  "heartbeat_age_minutes": 166.32,
+  "heartbeat_age_minutes": 285.67,
   "natural_run_intervals_minutes": null,
   "past_24h_continuity": null,
   "coverage": "partial",
@@ -27,6 +27,12 @@
       "value": 3.91,
       "status": "observed"
     },
+    "VIX": {
+      "source_url": "https://fred.stlouisfed.org/series/VIXCLS",
+      "observation_date": "2026-12-07",
+      "value": 23.26,
+      "status": "observed"
+    },
     "NFCI": {
       "source_url": "https://fred.stlouisfed.org/series/NFCI",
       "observation_date": "2026-11-27",
@@ -41,9 +47,9 @@
     },
     "STLFSI4": {
       "source_url": "https://fred.stlouisfed.org/series/STLFSI4",
-      "observation_date": "2026-11-20",
-      "value": -0.0697,
-      "status": "stale"
+      "observation_date": "2026-11-27",
+      "value": -0.143,
+      "status": "observed"
     },
     "DGS10": {
       "source_url": "https://fred.stlouisfed.org/series/DGS10",
@@ -57,36 +63,47 @@
       "value": 5.37,
       "status": "observed"
     },
-    "VX": {
-      "source_url": "https://www.cboe.com/markets/us/futures/market-statistics/settlement/futures/daily/",
-      "observation_date": "2026-12-08",
-      "front": 20.9049,
-      "second": 21.3035,
-      "status": "observed_contango"
+    "SP500": {
+      "source_url": "https://fred.stlouisfed.org/series/SP500",
+      "observation_date": "2026-12-07",
+      "value": 7222.54,
+      "status": "observed"
     },
-    "VIX": {
-      "source_url": "https://www.cboe.com/data/quotes/vix/metrics",
+    "NASDAQCOM": {
+      "source_url": "https://fred.stlouisfed.org/series/NASDAQCOM",
       "observation_date": "2026-12-08",
-      "value": 21.59,
-      "status": "delayed_intraday_not_close"
+      "value": 24026.1,
+      "status": "observed"
     },
     "OFR": {
       "source_url": "https://www.financialresearch.gov/financial-stress-index/",
       "status": "current_value_unavailable"
+    },
+    "VX": {
+      "source_url": "https://www.cboe.com/markets/us/futures/market-statistics/settlement/futures/daily",
+      "status": "settlements_unavailable"
+    },
+    "institutional": {
+      "source_url": "https://www.federalreserve.gov/publications/2026-november-financial-stability-report-funding-risks.htm",
+      "status": "background_review_only"
+    },
+    "central_bank": {
+      "source_url": "https://www.federalreserve.gov/aboutthefed/boardmeetings/20261208closed.htm",
+      "status": "scheduled_meeting_not_emergency"
     }
   },
   "missing": [
-    "OFR current value",
-    "STLFSI4 current observation",
+    "OFR value",
     "MOVE",
-    "VIX9D/VIX3M",
-    "BGCR/TGCR and dollar funding",
+    "VX and VIX index term structure",
+    "BGCR/TGCR",
+    "dollar funding",
     "Treasury liquidity",
-    "equity drawdowns",
-    "institutional contagion official event coverage",
-    "private credit/CRE",
+    "full equity drawdowns",
+    "global institutional contagion event coverage",
+    "private credit/CRE current events",
     "energy disruption",
-    "central bank emergency actions",
+    "global emergency actions",
     "natural run intervals",
     "full historical gate comparison"
   ]
