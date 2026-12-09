@@ -5,8 +5,8 @@
   "confirmation_matches": {},
   "confirming_families": [],
   "critical_families": [],
-  "evidence_sha256": "d496e8d47fed14f27d11caa265eec4843c0e5bc9026ec483354a7977281954d6",
-  "first_recorded_utc": "2026-12-08T20:52:10.217277+00:00",
+  "evidence_sha256": "4faf0d627fca84f00df1cc7f99cec9a195a1c502fc2f716ff2dea03ef50ce033",
+  "first_recorded_utc": "2026-12-09T00:42:27.539283+00:00",
   "observations": {
     "ANFCI": {
       "date": "2026-11-27",
@@ -24,12 +24,12 @@
       "value": 3.89
     },
     "DGS10": {
-      "date": "2026-12-04",
+      "date": "2026-12-07",
       "source": "https://fred.stlouisfed.org/series/DGS10",
       "value": 5.01
     },
     "DGS30": {
-      "date": "2026-12-04",
+      "date": "2026-12-07",
       "source": "https://fred.stlouisfed.org/series/DGS30",
       "value": 5.37
     },
