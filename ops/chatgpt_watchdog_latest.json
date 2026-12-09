@@ -2,28 +2,40 @@
   "schema": "fcews.chatgpt.watchdog.v1",
   "origin": "automation_unverified_schedule",
   "scheduled_for_utc": null,
-  "checked_at_utc": "2026-12-09T16:28:12Z",
+  "checked_at_utc": "2026-12-09T17:28:13Z",
   "operational_only": true,
   "authorizes_notification": false,
   "github_last_natural_success_utc": "2026-12-09T12:47:56.831011Z",
   "run_id": "48305318752",
-  "heartbeat_age_minutes": 220.25281666666666,
+  "heartbeat_age_minutes": 280.2694833333333,
   "natural_run_intervals_minutes": null,
   "coverage": "partial",
   "four_gate_review": "partial",
   "decision": "unknown",
   "delivery_status": "unknown",
   "official_evidence": {
-    "credit": {
+    "BAMLH0A0HYM2": {
       "source_url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
       "observation_date": "2026-12-08",
       "value": 3.6,
       "status": "checked"
     },
-    "funding": {
+    "SOFR": {
       "source_url": "https://fred.stlouisfed.org/series/SOFR",
       "observation_date": "2026-12-08",
       "value": 3.91,
+      "status": "checked"
+    },
+    "VIXCLS": {
+      "source_url": "https://fred.stlouisfed.org/series/VIXCLS",
+      "observation_date": "2026-12-08",
+      "value": 21.83,
+      "status": "checked"
+    },
+    "DGS10": {
+      "source_url": "https://fred.stlouisfed.org/series/DGS10",
+      "observation_date": "2026-12-07",
+      "value": 5.01,
       "status": "checked"
     },
     "NFCI": {
@@ -34,8 +46,8 @@
     },
     "ANFCI": {
       "source_url": "https://fred.stlouisfed.org/series/ANFCI",
-      "observation_date": "2026-11-27",
-      "value": -0.428,
+      "observation_date": "2026-12-04",
+      "value": -0.455,
       "status": "checked"
     },
     "STLFSI4": {
@@ -44,35 +56,28 @@
       "value": -0.143,
       "status": "checked"
     },
-    "DGS10": {
-      "source_url": "https://fred.stlouisfed.org/series/DGS10",
-      "observation_date": "2026-12-07",
-      "value": 5.01,
-      "status": "checked"
+    "VX": {
+      "source_url": "https://www.cboe.com/markets/us/futures/market-statistics/settlement/futures/daily/",
+      "observation_date": "2026-12-08",
+      "front": 20.9049,
+      "second": 21.3035,
+      "status": "checked",
+      "backwardation": false
     },
     "OFR": {
       "source_url": "https://www.financialresearch.gov/financial-stress-index/",
       "status": "value_unavailable"
-    },
-    "VIX": {
-      "source_url": "https://www.cboe.com/tradable-products/vix/",
-      "status": "value_unavailable"
-    },
-    "energy": {
-      "source_url": "https://www.bankofengland.co.uk/-/media/boe/files/financial-stability-report/2026/financial-stability-report-november-2026",
-      "status": "background_only"
     }
   },
   "missing": [
-    "OFR value",
-    "VIX value and term structure",
-    "MOVE",
+    "OFR numerical value",
+    "MOVE and implied index term structure",
     "repo dispersion and dollar funding",
-    "Treasury liquidity and DGS30",
+    "DGS30 and Treasury liquidity",
     "equity drawdowns",
     "current institution and sovereign contagion announcements",
-    "private credit CRE and emergency measures",
+    "private credit CRE energy and emergency measures",
     "full threshold comparison and natural run history"
   ],
-  "notes": "No sufficient positive trigger established in sources read; incomplete review is not a negative finding. Timestamp is supplied run context."
+  "notes": "Run context timestamp; feed zero candidates, natural heartbeat stale; workflow run list request rejected. No sufficient positive trigger in reviewed evidence; incomplete review not a negative finding."
 }
