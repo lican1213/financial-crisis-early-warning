@@ -2,15 +2,15 @@
   "schema": "fcews.chatgpt.watchdog.v1",
   "origin": "automation_unverified_schedule",
   "scheduled_for_utc": null,
-  "checked_at_utc": "2026-12-09T19:28:12Z",
+  "checked_at_utc": "2026-12-09T22:28:11Z",
   "operational_only": true,
   "authorizes_notification": false,
   "github": {
-    "last_natural_success_utc": "2026-12-09T12:47:56.831011Z",
-    "run_id": "48305318752",
-    "heartbeat_age_minutes": 400.25,
+    "last_natural_success_utc": "2026-12-09T21:43:07.965360Z",
+    "run_id": "48412234021",
+    "heartbeat_age_minutes": 45.05,
     "natural_run_intervals_minutes": null,
-    "continuous_24h": false,
+    "continuous_24h": null,
     "full_poll_completed": true,
     "candidate_count": 0
   },
@@ -21,69 +21,76 @@
   "official_evidence": [
     {
       "name": "BAMLH0A0HYM2",
-      "url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
       "observation_date": "2026-12-08",
       "value": 3.6,
+      "url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
       "status": "checked"
     },
     {
       "name": "VIXCLS",
-      "url": "https://fred.stlouisfed.org/series/VIXCLS",
       "observation_date": "2026-12-08",
       "value": 21.83,
+      "url": "https://fred.stlouisfed.org/series/VIXCLS",
       "status": "checked"
     },
     {
       "name": "SOFR",
-      "url": "https://fred.stlouisfed.org/series/SOFR",
       "observation_date": "2026-12-08",
       "value": 3.91,
+      "url": "https://fred.stlouisfed.org/series/SOFR",
       "status": "checked"
     },
     {
       "name": "DGS10",
-      "url": "https://fred.stlouisfed.org/series/DGS10",
-      "observation_date": "2026-12-07",
+      "observation_date": "2026-12-08",
       "value": 5.01,
+      "url": "https://fred.stlouisfed.org/series/DGS10",
       "status": "checked"
     },
     {
       "name": "STLFSI4",
-      "url": "https://fred.stlouisfed.org/series/STLFSI4",
       "observation_date": "2026-12-04",
       "value": -0.4519,
+      "url": "https://fred.stlouisfed.org/series/STLFSI4",
       "status": "checked"
     },
     {
       "name": "NFCI",
-      "url": "https://fred.stlouisfed.org/series/NFCI",
       "observation_date": "2026-12-04",
       "value": -0.422,
-      "status": "checked"
-    },
-    {
-      "name": "ANFCI",
-      "url": "https://fred.stlouisfed.org/series/ANFCI",
-      "observation_date": "2026-12-04",
-      "value": -0.455,
+      "url": "https://fred.stlouisfed.org/series/NFCI",
       "status": "checked"
     },
     {
       "name": "OFR FSI",
       "url": "https://www.financialresearch.gov/financial-stress-index/",
       "status": "methodology_only"
+    },
+    {
+      "name": "FOMC implementation",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a1.htm",
+      "observation_date": "2026-12-09",
+      "status": "checked",
+      "detail": "25bp increase, target 4–4.25%, effective Dec 10; scheduled policy decision, not verified emergency"
+    },
+    {
+      "name": "ECB supervisory risks",
+      "url": "https://www.bankingsupervision.europa.eu/press/speeches/date/2026/html/ssm.sp261119~e75c4ff195.en.html",
+      "observation_date": "2026-11-19",
+      "status": "background_only"
     }
   ],
   "missing": [
-    "current OFR value",
+    "OFR current value",
+    "ANFCI",
     "MOVE and volatility term structure",
     "BGCR/TGCR and dollar funding",
-    "Treasury liquidity and DGS30",
+    "DGS30 and Treasury liquidity",
     "equity drawdowns",
-    "global institution and sovereign contagion",
-    "private credit and CRE",
-    "energy and emergency central bank actions",
+    "current global institutional and sovereign event coverage",
+    "private credit and CRE current events",
+    "energy disruptions",
     "same-date threshold and historical alert comparison",
-    "Actions run list rejected"
+    "independent Actions run history"
   ]
 }
