@@ -2,12 +2,12 @@
   "schema": "fcews.chatgpt.watchdog.v1",
   "origin": "automation_unverified_schedule",
   "scheduled_for_utc": null,
-  "checked_at_utc": "2026-12-09T01:13:52Z",
+  "checked_at_utc": "2026-12-09T02:28:12Z",
   "operational_only": true,
   "authorizes_notification": false,
   "last_successful_scheduled_poll_utc": "2026-12-09T00:42:31.892156+00:00",
   "run_id": "48198395052",
-  "heartbeat_age_minutes": 31.3,
+  "heartbeat_age_minutes": 105.67,
   "natural_run_intervals_minutes": null,
   "coverage": "partial",
   "four_gate_review": "partial",
@@ -78,14 +78,17 @@
       "source_url": "https://www.financialresearch.gov/financial-stress-index/",
       "status": "page_read_value_unavailable"
     },
-    "term_structure": {
-      "source_url": "https://www.cboe.com/tradable-products/vix/term-structure",
-      "status": "page_read_values_unavailable"
-    },
     "institutions": {
-      "source_url": "https://www.occ.ustreas.gov/news-issuances/news-releases/2026/nr-occ-2026-106.html",
-      "observation_date": "2026-11-27",
-      "status": "prior_bank_failure_confirmed_no_new_contagion_established"
+      "source_url": "https://www.federalreserve.gov/publications/2026-november-financial-stability-report-funding-risks.htm",
+      "status": "historical_funding_review_read_current_contagion_not_cleared"
+    },
+    "central_bank": {
+      "source_url": "https://www.federalreserve.gov/newsevents/2026-december.htm",
+      "status": "calendar_read_FOMC_Dec_8_9_not_emergency_confirmation"
+    },
+    "term_structure": {
+      "source_url": "https://www.cboe.com/tradable-products/vix/vix-historical-data",
+      "status": "page_read_values_unavailable"
     }
   },
   "missing": [
@@ -98,7 +101,8 @@
     "full equity drawdowns",
     "current institutional contagion clearance",
     "private credit and CRE comprehensive review",
-    "energy and emergency central bank review",
+    "energy disruption review",
+    "global emergency central bank review",
     "historical threshold and delivery dedup verification"
   ]
 }
