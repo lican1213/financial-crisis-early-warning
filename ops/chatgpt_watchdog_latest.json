@@ -2,18 +2,14 @@
   "schema": "fcews.chatgpt.watchdog.v1",
   "origin": "automation_unverified_schedule",
   "scheduled_for_utc": null,
-  "checked_at_utc": "2026-12-09T18:28:12Z",
+  "checked_at_utc": "2026-12-09T19:28:12Z",
   "operational_only": true,
   "authorizes_notification": false,
   "github": {
     "last_natural_success_utc": "2026-12-09T12:47:56.831011Z",
     "run_id": "48305318752",
-    "heartbeat_age_minutes": 340.25,
-    "natural_run_intervals_minutes": [
-      399.1,
-      326.33,
-      230.3
-    ],
+    "heartbeat_age_minutes": 400.25,
+    "natural_run_intervals_minutes": null,
     "continuous_24h": false,
     "full_poll_completed": true,
     "candidate_count": 0
@@ -24,45 +20,24 @@
   "delivery_status": "unknown",
   "official_evidence": [
     {
-      "name": "HY OAS",
+      "name": "BAMLH0A0HYM2",
       "url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
       "observation_date": "2026-12-08",
       "value": 3.6,
       "status": "checked"
     },
     {
-      "name": "VIX",
-      "url": "https://fred.stlouisfed.org/graph/?graph_id=865517",
-      "observation_date": "2026-12-07",
-      "value": 23.26,
+      "name": "VIXCLS",
+      "url": "https://fred.stlouisfed.org/series/VIXCLS",
+      "observation_date": "2026-12-08",
+      "value": 21.83,
       "status": "checked"
     },
     {
       "name": "SOFR",
-      "url": "https://fred.stlouisfed.org/graph/?graph_id=665677",
-      "observation_date": "2026-12-07",
+      "url": "https://fred.stlouisfed.org/series/SOFR",
+      "observation_date": "2026-12-08",
       "value": 3.91,
-      "status": "checked"
-    },
-    {
-      "name": "STLFSI4",
-      "url": "https://fred.stlouisfed.org/graph/?graph_id=1291976",
-      "observation_date": "2026-11-27",
-      "value": -0.143,
-      "status": "checked"
-    },
-    {
-      "name": "NFCI",
-      "url": "https://alfred.stlouisfed.org/release?rd=2026-12-09&rid=221",
-      "observation_date": "2026-11-27",
-      "value": -0.407,
-      "status": "checked"
-    },
-    {
-      "name": "ANFCI",
-      "url": "https://alfred.stlouisfed.org/release?rd=2026-12-09&rid=221",
-      "observation_date": "2026-11-27",
-      "value": -0.428,
       "status": "checked"
     },
     {
@@ -73,43 +48,42 @@
       "status": "checked"
     },
     {
-      "name": "DGS30",
-      "url": "https://fred.stlouisfed.org/series/DGS30",
-      "observation_date": "2026-12-07",
-      "value": 5.37,
+      "name": "STLFSI4",
+      "url": "https://fred.stlouisfed.org/series/STLFSI4",
+      "observation_date": "2026-12-04",
+      "value": -0.4519,
       "status": "checked"
     },
     {
-      "name": "SP500",
-      "url": "https://fred.stlouisfed.org/graph/?g=ctH",
-      "observation_date": "2026-12-07",
-      "value": 7222.54,
+      "name": "NFCI",
+      "url": "https://fred.stlouisfed.org/series/NFCI",
+      "observation_date": "2026-12-04",
+      "value": -0.422,
+      "status": "checked"
+    },
+    {
+      "name": "ANFCI",
+      "url": "https://fred.stlouisfed.org/series/ANFCI",
+      "observation_date": "2026-12-04",
+      "value": -0.455,
       "status": "checked"
     },
     {
       "name": "OFR FSI",
       "url": "https://www.financialresearch.gov/financial-stress-index/",
       "status": "methodology_only"
-    },
-    {
-      "name": "Iceland financial stability committee",
-      "url": "https://cb.is/news-and-publications/article/statement-of-the-financial-stability-committee-9-december-2026",
-      "observation_date": "2026-12-09",
-      "status": "checked",
-      "note": "buffers unchanged; not global event coverage"
     }
   ],
   "missing": [
-    "OFR current official value",
-    "MOVE",
-    "VIX and VX term structure",
+    "current OFR value",
+    "MOVE and volatility term structure",
     "BGCR/TGCR and dollar funding",
-    "Treasury liquidity",
-    "current global equity drawdowns",
-    "global bank/fund/sovereign/payment contagion coverage",
-    "private credit/CRE",
-    "energy disruption",
-    "global central bank emergency actions",
-    "complete current same-date threshold and historical alert comparison"
+    "Treasury liquidity and DGS30",
+    "equity drawdowns",
+    "global institution and sovereign contagion",
+    "private credit and CRE",
+    "energy and emergency central bank actions",
+    "same-date threshold and historical alert comparison",
+    "Actions run list rejected"
   ]
 }
