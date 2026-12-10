@@ -2,99 +2,88 @@
   "schema": "fcews.chatgpt.watchdog.v1",
   "origin": "automation_unverified_schedule",
   "scheduled_for_utc": null,
-  "checked_at_utc": "2026-12-10T04:28:11Z",
+  "checked_at_utc": "2026-12-10T06:28:12Z",
   "operational_only": true,
   "authorizes_notification": false,
   "github": {
-    "last_successful_scheduled_poll_utc": "2026-12-10T04:10:08.955536Z",
+    "last_successful_scheduled_poll_utc": "2026-12-10T04:10:08.955536+00:00",
     "run_id": "48469874570",
-    "heartbeat_age_minutes": 18.03,
-    "natural_schedule_only": true,
-    "run_attempt": 1,
-    "full_poll_completed": true,
+    "heartbeat_age_minutes": 138.05,
     "natural_run_intervals_minutes": null,
+    "full_poll_completed": true,
     "candidate_count": 0
   },
-  "official_evidence": {
-    "credit": {
+  "official_evidence": [
+    {
+      "channel": "credit",
       "source_url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
       "observation_date": "2026-12-08",
       "value": 3.6,
-      "status": "read"
+      "status": "verified_observation"
     },
-    "stlfsi": {
+    {
+      "channel": "volatility",
+      "source_url": "https://fred.stlouisfed.org/series/VIXCLS",
+      "observation_date": "2026-12-08",
+      "value": 21.83,
+      "status": "verified_observation"
+    },
+    {
+      "channel": "composite",
       "source_url": "https://fred.stlouisfed.org/series/STLFSI4",
       "observation_date": "2026-12-04",
       "value": -0.4519,
-      "status": "read"
+      "status": "verified_observation"
     },
-    "nfci": {
+    {
+      "channel": "composite",
       "source_url": "https://fred.stlouisfed.org/series/NFCI",
       "observation_date": "2026-12-04",
       "value": -0.422,
-      "status": "read"
+      "status": "verified_observation"
     },
-    "anfci": {
+    {
+      "channel": "composite",
       "source_url": "https://fred.stlouisfed.org/series/ANFCI",
       "observation_date": "2026-12-04",
       "value": -0.455,
-      "status": "read"
+      "status": "verified_observation"
     },
-    "sofr": {
-      "source_url": "https://fred.stlouisfed.org/series/SOFR",
-      "observation_date": "2026-12-08",
-      "value": 3.91,
-      "status": "read"
-    },
-    "treasury10": {
+    {
+      "channel": "sovereign_yield",
       "source_url": "https://fred.stlouisfed.org/series/DGS10",
       "observation_date": "2026-12-08",
       "value": 5.01,
-      "status": "read"
+      "status": "verified_observation"
     },
-    "vx": {
-      "source_url": "https://www.cboe.com/markets/us/futures/market-statistics/settlement/futures/daily",
+    {
+      "channel": "monetary_policy",
+      "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
       "observation_date": "2026-12-09",
-      "value": {
-        "front": 20.5477,
-        "second": 20.7967
-      },
-      "status": "read_contango"
+      "status": "verified_regular_FOMC_hike_25bp_not_emergency"
     },
-    "vix": {
-      "source_url": "https://www.cboe.com/data/quotes/vix/metrics",
-      "observation_date": "2026-12-09",
-      "value": 21.47,
-      "status": "read_delayed_intraday_not_close"
-    },
-    "ofr": {
-      "source_url": "https://www.financialresearch.gov/financial-stress-index/",
+    {
+      "channel": "funding",
+      "source_url": "https://www.newyorkfed.org/markets/reference-rates/sofr",
       "status": "page_read_value_unavailable"
     },
-    "fed": {
-      "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a1.htm",
-      "observation_date": "2026-12-09",
-      "value": {
-        "target_range": [
-          4,
-          4.25
-        ],
-        "iorb": 4.15
-      },
-      "status": "read_regular_policy_decision"
+    {
+      "channel": "composite",
+      "source_url": "https://www.financialresearch.gov/financial-stress-index/",
+      "status": "page_read_value_unavailable"
     }
-  },
+  ],
   "coverage": "partial",
   "four_gate_review": "partial",
   "missing": [
-    "natural run interval API rejected",
+    "natural run history API rejected",
     "OFR current value",
-    "BGCR/TGCR and dollar funding",
-    "MOVE and equity implied volatility index term structure",
-    "Treasury liquidity and 30-year yield",
+    "SOFR/repo and dollar funding values",
+    "MOVE and official volatility term structure",
     "equity drawdowns",
-    "current global institution/payment/private credit/CRE/energy event coverage",
-    "historical user delivery verification"
+    "Treasury liquidity",
+    "institutional contagion, private credit, CRE and energy comprehensive review",
+    "historical user alert deduplication"
   ],
   "decision": "unknown",
   "delivery_status": "unknown"
