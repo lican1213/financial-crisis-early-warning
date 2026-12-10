@@ -2,114 +2,110 @@
   "schema": "fcews.chatgpt.watchdog.v1",
   "origin": "automation_unverified_schedule",
   "scheduled_for_utc": null,
-  "checked_at_utc": "2026-12-10T00:28:22Z",
+  "checked_at_utc": "2026-12-10T02:28:12Z",
   "operational_only": true,
   "authorizes_notification": false,
   "github": {
-    "last_natural_success_utc": "2026-12-09T21:43:07.965360Z",
+    "last_successful_scheduled_poll_utc": "2026-12-09T21:43:07.965360Z",
     "run_id": "48412234021",
-    "heartbeat_age_minutes": 165.23,
-    "natural_run_intervals_minutes": null,
-    "continuous_24h": null,
+    "heartbeat_age_minutes": 285,
+    "natural_schedule_only": true,
+    "run_attempt": 1,
     "full_poll_completed": true,
+    "natural_run_intervals_minutes": null,
     "candidate_count": 0
+  },
+  "official_evidence": {
+    "credit": {
+      "source_url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
+      "observation_date": "2026-12-08",
+      "value": 3.6,
+      "status": "read"
+    },
+    "vix": {
+      "source_url": "https://www.cboe.com/data/quotes/vix/options",
+      "observation_date": "2026-12-09",
+      "value": 20.73,
+      "status": "read"
+    },
+    "vx": {
+      "source_url": "https://www.cboe.com/markets/us/futures/market-statistics/settlement/futures/daily/",
+      "observation_date": "2026-12-08",
+      "value": {
+        "front": 20.9049,
+        "second": 21.3035
+      },
+      "status": "read"
+    },
+    "stlfsi": {
+      "source_url": "https://fred.stlouisfed.org/series/STLFSI4",
+      "observation_date": "2026-12-04",
+      "value": -0.4519,
+      "status": "read"
+    },
+    "nfci": {
+      "source_url": "https://fred.stlouisfed.org/series/NFCI",
+      "observation_date": "2026-12-04",
+      "value": -0.422,
+      "status": "read"
+    },
+    "anfci": {
+      "source_url": "https://fred.stlouisfed.org/series/ANFCI",
+      "observation_date": "2026-12-04",
+      "value": -0.455,
+      "status": "read"
+    },
+    "treasury10": {
+      "source_url": "https://fred.stlouisfed.org/series/DGS10",
+      "observation_date": "2026-12-08",
+      "value": 5.01,
+      "status": "read"
+    },
+    "treasury30": {
+      "source_url": "https://fred.stlouisfed.org/series/DGS30",
+      "observation_date": "2026-12-08",
+      "value": 5.38,
+      "status": "read"
+    },
+    "fed": {
+      "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm?v=2",
+      "observation_date": "2026-12-09",
+      "value": {
+        "target_range": [
+          4,
+          4.25
+        ],
+        "change_bp": 25
+      },
+      "status": "read"
+    },
+    "ofr": {
+      "source_url": "https://www.financialresearch.gov/financial-stress-index/",
+      "status": "page_read_value_unavailable"
+    },
+    "sofr": {
+      "source_url": "https://www.newyorkfed.org/markets/reference-rates/sofr",
+      "status": "page_read_value_unavailable"
+    },
+    "institution": {
+      "source_url": "https://www.banking.senate.gov/imo/media/doc/20261202_letter_to_treasury_oig_reunitedfidelitybank.pdf",
+      "observation_date": "2026-11-27",
+      "status": "historical_failure_not_new_contagion_evidence"
+    }
   },
   "coverage": "partial",
   "four_gate_review": "partial",
-  "decision": "unknown",
-  "delivery_status": "unknown",
-  "official_evidence": [
-    {
-      "name": "BAMLH0A0HYM2",
-      "observation_date": "2026-12-08",
-      "value": 3.6,
-      "url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
-      "status": "checked"
-    },
-    {
-      "name": "VIXCLS",
-      "observation_date": "2026-12-08",
-      "value": 21.83,
-      "url": "https://fred.stlouisfed.org/series/VIXCLS",
-      "status": "checked"
-    },
-    {
-      "name": "SOFR",
-      "observation_date": "2026-12-08",
-      "value": 3.91,
-      "url": "https://fred.stlouisfed.org/series/SOFR",
-      "status": "checked"
-    },
-    {
-      "name": "DGS10",
-      "observation_date": "2026-12-08",
-      "value": 5.01,
-      "url": "https://fred.stlouisfed.org/series/DGS10",
-      "status": "checked"
-    },
-    {
-      "name": "DGS30",
-      "observation_date": "2026-12-08",
-      "value": 5.38,
-      "url": "https://fred.stlouisfed.org/series/DGS30",
-      "status": "checked"
-    },
-    {
-      "name": "NFCI",
-      "observation_date": "2026-12-04",
-      "value": -0.422,
-      "url": "https://fred.stlouisfed.org/series/NFCI",
-      "status": "checked"
-    },
-    {
-      "name": "ANFCI",
-      "observation_date": "2026-12-04",
-      "value": -0.455,
-      "url": "https://fred.stlouisfed.org/series/ANFCI",
-      "status": "checked"
-    },
-    {
-      "name": "STLFSI4",
-      "observation_date": "2026-12-04",
-      "value": -0.4519,
-      "url": "https://fred.stlouisfed.org/series/STLFSI4",
-      "status": "checked"
-    },
-    {
-      "name": "OFR FSI",
-      "url": "https://www.financialresearch.gov/financial-stress-index/",
-      "status": "methodology_only"
-    },
-    {
-      "name": "FOMC",
-      "observation_date": "2026-12-09",
-      "url": "https://www.federalreserve.gov/monetarypolicy/files/monetary20261209a1.pdf",
-      "status": "checked",
-      "detail": "scheduled 25bp tightening; target 4–4.25% effective Dec 10"
-    },
-    {
-      "name": "United Fidelity Bank",
-      "observation_date": "2026-11-27",
-      "url": "https://www.occ.ustreas.gov/news-issuances/news-releases/2026/nr-occ-2026-106.html",
-      "status": "checked",
-      "detail": "previous closure; no new cross-market contagion established"
-    },
-    {
-      "name": "Fed funding risks",
-      "url": "https://www.federalreserve.gov/publications/2026-november-financial-stability-report-funding-risks.htm",
-      "status": "checked",
-      "detail": "private credit redemptions elevated but orderly; bank funding risks moderate, historical report"
-    }
-  ],
   "missing": [
+    "natural run interval API rejected",
     "OFR current value",
-    "MOVE and current Cboe term structure",
-    "BGCR/TGCR and dollar funding",
+    "SOFR/BGCR/TGCR and dollar funding values",
+    "MOVE",
+    "VIX9D/VIX3M",
     "Treasury liquidity",
-    "official equity drawdowns",
-    "current global institutional, sovereign and payment event coverage",
-    "current CRE and energy primary evidence",
-    "historical threshold and alert comparison",
-    "independent Actions run history"
-  ]
+    "equity drawdowns",
+    "current global institution/payment/private credit/CRE/energy event coverage",
+    "historical user delivery verification"
+  ],
+  "decision": "unknown",
+  "delivery_status": "unknown"
 }
