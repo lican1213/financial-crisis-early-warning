@@ -17,8 +17,8 @@
   },
   "BGCR": {
     "available_at_utc": null,
-    "date": "2026-12-08",
-    "retrieved_utc": "2026-12-09T21:43:03.301117+00:00",
+    "date": "2026-12-09",
+    "retrieved_utc": "2026-12-10T19:46:19.283573+00:00",
     "series": "BGCR",
     "source": "https://www.newyorkfed.org/markets/reference-rates/bgcr",
     "value": 3.89
@@ -49,16 +49,16 @@
   },
   "OFR_FSI": {
     "available_at_utc": null,
-    "date": "2026-12-07",
-    "retrieved_utc": "2026-12-09T21:43:03.440665+00:00",
+    "date": "2026-12-08",
+    "retrieved_utc": "2026-12-10T19:46:22.018329+00:00",
     "series": "OFR_FSI",
     "source": "https://www.financialresearch.gov/financial-stress-index/data/fsi.csv",
-    "value": -1.458
+    "value": -1.558
   },
   "SOFR": {
     "available_at_utc": null,
-    "date": "2026-12-08",
-    "retrieved_utc": "2026-12-09T21:43:03.163117+00:00",
+    "date": "2026-12-09",
+    "retrieved_utc": "2026-12-10T19:46:19.283335+00:00",
     "series": "SOFR",
     "source": "https://www.newyorkfed.org/markets/reference-rates/sofr",
     "value": 3.91
@@ -73,8 +73,8 @@
   },
   "TGCR": {
     "available_at_utc": null,
-    "date": "2026-12-08",
-    "retrieved_utc": "2026-12-09T21:43:03.193337+00:00",
+    "date": "2026-12-09",
+    "retrieved_utc": "2026-12-10T19:46:19.283454+00:00",
     "series": "TGCR",
     "source": "https://www.newyorkfed.org/markets/reference-rates/tgcr",
     "value": 3.89

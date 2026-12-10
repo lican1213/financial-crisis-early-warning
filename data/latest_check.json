@@ -5,8 +5,8 @@
   "confirmation_matches": {},
   "confirming_families": [],
   "critical_families": [],
-  "evidence_sha256": "af745e0c8adedb06ec47d6292a0bb249846e84921361f93683fdcff20f28cfbe",
-  "first_recorded_utc": "2026-12-09T21:43:02.198052+00:00",
+  "evidence_sha256": "01d77e606774811ae67f233b87c557af33733eb4a6b2d3f1f8cfa6f14d028227",
+  "first_recorded_utc": "2026-12-10T19:46:11.141762+00:00",
   "observations": {
     "ANFCI": {
       "date": "2026-12-04",
@@ -19,7 +19,7 @@
       "value": 3.6
     },
     "BGCR": {
-      "date": "2026-12-08",
+      "date": "2026-12-09",
       "source": "https://www.newyorkfed.org/markets/reference-rates/bgcr",
       "value": 3.89
     },
@@ -39,12 +39,12 @@
       "value": -0.422
     },
     "OFR_FSI": {
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "source": "https://www.financialresearch.gov/financial-stress-index/data/fsi.csv",
-      "value": -1.458
+      "value": -1.558
     },
     "SOFR": {
-      "date": "2026-12-08",
+      "date": "2026-12-09",
       "source": "https://www.newyorkfed.org/markets/reference-rates/sofr",
       "value": 3.91
     },
@@ -54,7 +54,7 @@
       "value": -0.4519
     },
     "TGCR": {
-      "date": "2026-12-08",
+      "date": "2026-12-09",
       "source": "https://www.newyorkfed.org/markets/reference-rates/tgcr",
       "value": 3.89
     },
@@ -72,7 +72,15 @@
   ],
   "severity": "green",
   "source_errors": {
-    "FRED:TGCR": "HTTPError"
+    "FRED:ANFCI": "TimeoutError",
+    "FRED:BAMLH0A0HYM2": "TimeoutError",
+    "FRED:DGS10": "TimeoutError",
+    "FRED:DGS30": "TimeoutError",
+    "FRED:NFCI": "TimeoutError",
+    "FRED:SOFR": "TimeoutError",
+    "FRED:STLFSI4": "TimeoutError",
+    "FRED:TGCR": "TimeoutError",
+    "FRED:VIXCLS": "TimeoutError"
   },
-  "status": "healthy"
+  "status": "degraded"
 }

@@ -5,24 +5,25 @@
   "last_observation_dates": {
     "ANFCI": "2026-12-04",
     "BAMLH0A0HYM2": "2026-12-08",
-    "BGCR": "2026-12-08",
+    "BGCR": "2026-12-09",
     "DGS10": "2026-12-08",
     "DGS30": "2026-12-08",
     "NFCI": "2026-12-04",
-    "OFR_FSI": "2026-12-07",
-    "SOFR": "2026-12-08",
+    "OFR_FSI": "2026-12-08",
+    "SOFR": "2026-12-09",
     "STLFSI4": "2026-12-04",
-    "TGCR": "2026-12-08",
+    "TGCR": "2026-12-09",
     "VIXCLS": "2026-12-08"
   },
-  "last_successful_data": true,
+  "last_successful_data": false,
   "live_families": [
-    "credit",
     "funding",
-    "system",
+    "system"
+  ],
+  "missing_required_families": [
+    "credit",
     "volatility"
   ],
-  "missing_required_families": [],
   "present_families": [
     "credit",
     "funding",
@@ -30,12 +31,29 @@
     "volatility"
   ],
   "recovered_source_errors": [
+    "FRED:SOFR",
     "FRED:TGCR"
   ],
   "reviewed_event_count": 0,
   "source_error_types": {
-    "FRED:TGCR": "HTTPError"
+    "FRED:ANFCI": "TimeoutError",
+    "FRED:BAMLH0A0HYM2": "TimeoutError",
+    "FRED:DGS10": "TimeoutError",
+    "FRED:DGS30": "TimeoutError",
+    "FRED:NFCI": "TimeoutError",
+    "FRED:SOFR": "TimeoutError",
+    "FRED:STLFSI4": "TimeoutError",
+    "FRED:TGCR": "TimeoutError",
+    "FRED:VIXCLS": "TimeoutError"
   },
-  "status": "healthy",
-  "unresolved_source_errors": []
+  "status": "degraded",
+  "unresolved_source_errors": [
+    "FRED:ANFCI",
+    "FRED:BAMLH0A0HYM2",
+    "FRED:DGS10",
+    "FRED:DGS30",
+    "FRED:NFCI",
+    "FRED:STLFSI4",
+    "FRED:VIXCLS"
+  ]
 }
