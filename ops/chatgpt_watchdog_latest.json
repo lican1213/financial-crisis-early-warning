@@ -2,12 +2,12 @@
   "schema": "fcews.chatgpt.watchdog.v1",
   "origin": "automation_unverified_schedule",
   "scheduled_for_utc": null,
-  "checked_at_utc": "2026-12-10T12:28:12Z",
+  "checked_at_utc": "2026-12-10T13:28:13Z",
   "operational_only": true,
   "authorizes_notification": false,
   "last_successful_scheduled_poll_utc": "2026-12-10T09:58:36.938579Z",
   "run_id": "48520093734",
-  "heartbeat_age_minutes": 149.58,
+  "heartbeat_age_minutes": 209.6,
   "natural_run_intervals_minutes": null,
   "continuous_24h": null,
   "coverage": "partial",
@@ -20,63 +20,95 @@
       "observation_date": "2026-12-08",
       "value": 3.6,
       "source_url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
-      "status": "verified_no_clear_new_stress"
+      "status": "verified_observation"
+    },
+    {
+      "id": "VIXCLS",
+      "observation_date": "2026-12-08",
+      "value": 21.83,
+      "source_url": "https://fred.stlouisfed.org/series/VIXCLS",
+      "status": "verified_observation"
     },
     {
       "id": "SOFR",
-      "observation_date": "2026-12-08",
+      "observation_date": "2026-12-09",
       "value": 3.91,
       "source_url": "https://fred.stlouisfed.org/series/SOFR",
-      "status": "verified_no_clear_new_stress"
+      "status": "verified_observation"
     },
     {
       "id": "DGS10",
       "observation_date": "2026-12-08",
       "value": 5.01,
       "source_url": "https://fred.stlouisfed.org/series/DGS10",
-      "status": "elevated_stable"
+      "status": "verified_observation"
+    },
+    {
+      "id": "DGS30",
+      "observation_date": "2026-12-08",
+      "value": 5.38,
+      "source_url": "https://fred.stlouisfed.org/series/DGS30",
+      "status": "verified_observation"
     },
     {
       "id": "STLFSI4",
       "observation_date": "2026-12-04",
       "value": -0.4519,
       "source_url": "https://fred.stlouisfed.org/series/STLFSI4",
-      "status": "verified_no_clear_new_stress"
+      "status": "verified_observation"
     },
     {
       "id": "NFCI",
       "observation_date": "2026-12-04",
       "value": -0.422,
       "source_url": "https://fred.stlouisfed.org/series/NFCI",
-      "status": "verified_no_clear_new_stress"
+      "status": "verified_observation"
     },
     {
       "id": "ANFCI",
       "observation_date": "2026-12-04",
       "value": -0.455,
       "source_url": "https://fred.stlouisfed.org/series/ANFCI",
-      "status": "verified_no_clear_new_stress"
+      "status": "verified_observation"
     },
     {
-      "id": "VIX",
+      "id": "SP500",
+      "observation_date": "2026-12-08",
+      "value": 7257.08,
+      "source_url": "https://fred.stlouisfed.org/series/SP500",
+      "status": "verified_observation"
+    },
+    {
+      "id": "NASDAQCOM",
       "observation_date": "2026-12-09",
-      "value": 20.73,
-      "source_url": "https://www.cboe.com/tradable-products/vix",
-      "status": "previous_close_only"
+      "value": 24063.38,
+      "source_url": "https://fred.stlouisfed.org/series/NASDAQCOM",
+      "status": "verified_observation"
+    },
+    {
+      "id": "FOMC",
+      "observation_date": "2026-12-09",
+      "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a1.htm",
+      "status": "scheduled_policy_tightening_not_emergency"
+    },
+    {
+      "id": "ECB_supervision",
+      "observation_date": "2026-12-02",
+      "source_url": "https://www.ecb.europa.eu/press/inter/date/2026/html/ecb.in261209~58445ec832.de.html",
+      "status": "published_dec10_general_resilience_and_CRE_risk_not_new_contagion_event"
     }
   ],
   "missing": [
-    "OFR FSI current value",
-    "MOVE",
-    "VX term structure",
-    "repo spreads and dollar funding",
-    "Treasury liquidity and 30-year yield",
-    "equity drawdowns",
-    "institutional contagion and regulatory announcements",
-    "private credit and CRE",
+    "OFR current value",
+    "MOVE and VX term structure",
+    "BGCR/TGCR independent values and dollar funding",
+    "Treasury liquidity",
+    "full equity drawdowns",
+    "comprehensive institutional contagion and private credit/CRE event review",
     "energy disruptions",
-    "central bank emergency measures",
-    "historical notification deduplication and exact gate thresholds"
+    "global emergency central bank measures",
+    "historical alert deduplication and exact thresholds",
+    "natural run history"
   ],
   "candidate_count": 0
 }
