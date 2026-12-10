@@ -2,13 +2,13 @@
   "schema": "fcews.chatgpt.watchdog.v1",
   "origin": "automation_unverified_schedule",
   "scheduled_for_utc": null,
-  "checked_at_utc": "2026-12-09T23:28:12Z",
+  "checked_at_utc": "2026-12-10T00:28:22Z",
   "operational_only": true,
   "authorizes_notification": false,
   "github": {
     "last_natural_success_utc": "2026-12-09T21:43:07.965360Z",
     "run_id": "48412234021",
-    "heartbeat_age_minutes": 105.07,
+    "heartbeat_age_minutes": 165.23,
     "natural_run_intervals_minutes": null,
     "continuous_24h": null,
     "full_poll_completed": true,
@@ -27,6 +27,13 @@
       "status": "checked"
     },
     {
+      "name": "VIXCLS",
+      "observation_date": "2026-12-08",
+      "value": 21.83,
+      "url": "https://fred.stlouisfed.org/series/VIXCLS",
+      "status": "checked"
+    },
+    {
       "name": "SOFR",
       "observation_date": "2026-12-08",
       "value": 3.91,
@@ -38,6 +45,13 @@
       "observation_date": "2026-12-08",
       "value": 5.01,
       "url": "https://fred.stlouisfed.org/series/DGS10",
+      "status": "checked"
+    },
+    {
+      "name": "DGS30",
+      "observation_date": "2026-12-08",
+      "value": 5.38,
+      "url": "https://fred.stlouisfed.org/series/DGS30",
       "status": "checked"
     },
     {
@@ -62,20 +76,6 @@
       "status": "checked"
     },
     {
-      "name": "VX monthly spread",
-      "observation_date": "2026-12-08",
-      "value": 0.3986,
-      "url": "https://www.cboe.com/markets/us/futures/market-statistics/settlement/futures/daily/",
-      "status": "checked"
-    },
-    {
-      "name": "VIX",
-      "observation_date": "2026-12-09",
-      "value": 21.43,
-      "url": "https://www.cboe.com/data/quotes/vix/metrics/",
-      "status": "intraday_checked"
-    },
-    {
       "name": "OFR FSI",
       "url": "https://www.financialresearch.gov/financial-stress-index/",
       "status": "methodology_only"
@@ -83,20 +83,32 @@
     {
       "name": "FOMC",
       "observation_date": "2026-12-09",
-      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a1.htm",
+      "url": "https://www.federalreserve.gov/monetarypolicy/files/monetary20261209a1.pdf",
       "status": "checked",
-      "detail": "scheduled policy decision, target 4–4.25% effective Dec 10"
+      "detail": "scheduled 25bp tightening; target 4–4.25% effective Dec 10"
+    },
+    {
+      "name": "United Fidelity Bank",
+      "observation_date": "2026-11-27",
+      "url": "https://www.occ.ustreas.gov/news-issuances/news-releases/2026/nr-occ-2026-106.html",
+      "status": "checked",
+      "detail": "previous closure; no new cross-market contagion established"
+    },
+    {
+      "name": "Fed funding risks",
+      "url": "https://www.federalreserve.gov/publications/2026-november-financial-stability-report-funding-risks.htm",
+      "status": "checked",
+      "detail": "private credit redemptions elevated but orderly; bank funding risks moderate, historical report"
     }
   ],
   "missing": [
     "OFR current value",
-    "MOVE and official equity volatility index curve",
+    "MOVE and current Cboe term structure",
     "BGCR/TGCR and dollar funding",
-    "DGS30 and Treasury liquidity",
-    "equity drawdowns",
-    "current global institutional and sovereign event coverage",
-    "private credit and CRE",
-    "energy disruptions",
+    "Treasury liquidity",
+    "official equity drawdowns",
+    "current global institutional, sovereign and payment event coverage",
+    "current CRE and energy primary evidence",
     "historical threshold and alert comparison",
     "independent Actions run history"
   ]
