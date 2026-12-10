@@ -2,13 +2,13 @@
   "schema": "fcews.chatgpt.watchdog.v1",
   "origin": "automation_unverified_schedule",
   "scheduled_for_utc": null,
-  "checked_at_utc": "2026-12-10T06:28:12Z",
+  "checked_at_utc": "2026-12-10T07:28:17Z",
   "operational_only": true,
   "authorizes_notification": false,
   "github": {
     "last_successful_scheduled_poll_utc": "2026-12-10T04:10:08.955536+00:00",
     "run_id": "48469874570",
-    "heartbeat_age_minutes": 138.05,
+    "heartbeat_age_minutes": 198.13,
     "natural_run_intervals_minutes": null,
     "full_poll_completed": true,
     "candidate_count": 0
@@ -26,6 +26,13 @@
       "source_url": "https://fred.stlouisfed.org/series/VIXCLS",
       "observation_date": "2026-12-08",
       "value": 21.83,
+      "status": "verified_observation"
+    },
+    {
+      "channel": "funding",
+      "source_url": "https://fred.stlouisfed.org/series/SOFR",
+      "observation_date": "2026-12-08",
+      "value": 3.91,
       "status": "verified_observation"
     },
     {
@@ -57,20 +64,52 @@
       "status": "verified_observation"
     },
     {
-      "channel": "monetary_policy",
-      "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
-      "observation_date": "2026-12-09",
-      "status": "verified_regular_FOMC_hike_25bp_not_emergency"
+      "channel": "sovereign_yield",
+      "source_url": "https://fred.stlouisfed.org/series/DGS30",
+      "observation_date": "2026-12-08",
+      "value": 5.38,
+      "status": "verified_observation"
     },
     {
-      "channel": "funding",
-      "source_url": "https://www.newyorkfed.org/markets/reference-rates/sofr",
-      "status": "page_read_value_unavailable"
+      "channel": "equity",
+      "source_url": "https://fred.stlouisfed.org/series/SP500",
+      "observation_date": "2026-12-08",
+      "value": 7257.08,
+      "status": "verified_observation"
+    },
+    {
+      "channel": "equity",
+      "source_url": "https://fred.stlouisfed.org/series/NASDAQCOM",
+      "observation_date": "2026-12-09",
+      "value": 24063.38,
+      "status": "verified_observation"
+    },
+    {
+      "channel": "monetary_policy",
+      "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a1.htm",
+      "observation_date": "2026-12-09",
+      "status": "verified_regular_policy_implementation"
+    },
+    {
+      "channel": "institutional_contagion",
+      "source_url": "https://www.ecb.europa.eu/press/financial-stability-publications/fsr/html/ecb.fsr202611~e03b919d36.es.html",
+      "status": "verified_background_vulnerabilities_not_new_event"
+    },
+    {
+      "channel": "private_credit",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1902649/000114036126043032/ny20084910x2_exa1ii.htm",
+      "observation_date": "2026-11-10",
+      "status": "verified_tender_offer_not_new_contagion_evidence"
     },
     {
       "channel": "composite",
       "source_url": "https://www.financialresearch.gov/financial-stress-index/",
       "status": "page_read_value_unavailable"
+    },
+    {
+      "channel": "volatility",
+      "source_url": "https://www.cboe.com/markets/us/futures/market-statistics/settlement/futures/daily",
+      "status": "page_read_settlements_unavailable"
     }
   ],
   "coverage": "partial",
@@ -78,11 +117,11 @@
   "missing": [
     "natural run history API rejected",
     "OFR current value",
-    "SOFR/repo and dollar funding values",
-    "MOVE and official volatility term structure",
-    "equity drawdowns",
+    "BGCR/TGCR and dollar funding spreads",
+    "MOVE and volatility term structure",
+    "full equity peak drawdowns",
     "Treasury liquidity",
-    "institutional contagion, private credit, CRE and energy comprehensive review",
+    "comprehensive bank/payment/sovereign contagion and energy event review",
     "historical user alert deduplication"
   ],
   "decision": "unknown",
