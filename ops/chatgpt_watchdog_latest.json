@@ -2,30 +2,29 @@
   "schema": "fcews.chatgpt.watchdog.v1",
   "origin": "automation_unverified_schedule",
   "scheduled_for_utc": null,
-  "checked_at_utc": "2026-12-10T19:28:12Z",
+  "checked_at_utc": "2026-12-10T20:28:12Z",
   "operational_only": true,
   "authorizes_notification": false,
   "github": {
     "last_successful_scheduled_poll_utc": "2026-12-10T09:58:36.938579+00:00",
-    "run_id": "48520093734",
-    "heartbeat_age_minutes": 569.6,
+    "run_id": "48632020551",
+    "heartbeat_age_minutes": 41.7,
+    "last_success_age_minutes": 629.6,
     "natural_run_intervals": null,
-    "full_poll_completed": true,
+    "full_poll_completed": false,
     "candidate_count": 0
   },
   "official_evidence": {
     "credit": {
       "source_url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
-      "observation_date": "2026-12-09",
-      "value": 3.65,
-      "status": "read_no_extreme_signal"
+      "status": "page_read_value_not_extracted"
     },
     "volatility": [
       {
         "source_url": "https://fred.stlouisfed.org/series/VIXCLS",
         "observation_date": "2026-12-09",
         "value": 20.73,
-        "status": "read_no_extreme_signal"
+        "status": "read"
       },
       {
         "source_url": "https://www.cboe.com/markets/us/futures/market-statistics/settlement/futures/daily/",
@@ -43,12 +42,6 @@
     },
     "composite": [
       {
-        "source_url": "https://fred.stlouisfed.org/series/STLFSI4",
-        "observation_date": "2026-12-04",
-        "value": -0.4519,
-        "status": "read"
-      },
-      {
         "source_url": "https://fred.stlouisfed.org/series/NFCI",
         "observation_date": "2026-12-04",
         "value": -0.422,
@@ -65,29 +58,42 @@
         "status": "page_read_value_unavailable"
       }
     ],
-    "sovereign": {
-      "source_url": "https://fred.stlouisfed.org/series/DGS10",
-      "observation_date": "2026-12-08",
-      "value": 5.01,
-      "status": "read_elevated_unchanged"
-    },
-    "equities": {
-      "source_url": "https://fred.stlouisfed.org/series/SP500",
+    "sovereign": [
+      {
+        "source_url": "https://fred.stlouisfed.org/series/DGS10",
+        "observation_date": "2026-12-08",
+        "value": 5.01,
+        "status": "read_elevated"
+      },
+      {
+        "source_url": "https://fred.stlouisfed.org/series/DGS30",
+        "observation_date": "2026-12-08",
+        "value": 5.38,
+        "status": "read_elevated"
+      }
+    ],
+    "policy": {
+      "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a1.htm",
       "observation_date": "2026-12-09",
-      "value": 7258.07,
-      "status": "read"
+      "status": "read_policy_rate_increase_not_emergency"
+    },
+    "institutional": {
+      "source_url": "https://www.federalreserve.gov/aboutthefed/boardmeetings/20261210open.htm",
+      "observation_date": "2026-12-10",
+      "status": "read_capital_rule_meeting_not_contagion_evidence"
     }
   },
   "coverage": "partial",
   "four_gate_review": "partial",
   "missing": [
     "natural run intervals",
-    "OFR current value",
+    "credit value",
+    "STLFSI4 and OFR values",
     "MOVE and implied volatility index term structure",
     "BGCR/TGCR and dollar funding breadth",
-    "Treasury liquidity and 30-year yield",
-    "full equity drawdown and other indices",
-    "current institutional contagion events",
+    "Treasury liquidity",
+    "equity drawdowns",
+    "institutional contagion full coverage",
     "private credit/CRE",
     "energy disruption",
     "global emergency measures"
