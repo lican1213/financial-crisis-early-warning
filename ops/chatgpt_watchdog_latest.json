@@ -2,89 +2,119 @@
   "schema": "fcews.chatgpt.watchdog.v1",
   "origin": "automation_unverified_schedule",
   "scheduled_for_utc": null,
-  "checked_at_utc": "2026-12-10T21:28:14Z",
+  "checked_at_utc": "2026-12-10T22:28:12Z",
   "operational_only": true,
   "authorizes_notification": false,
-  "github": {
-    "last_successful_scheduled_poll_utc": "2026-12-10T09:58:36.938579+00:00",
-    "run_id": "48632020551",
-    "heartbeat_age_minutes": 101.7,
-    "last_success_age_minutes": 689.6,
-    "natural_run_intervals": null,
-    "full_poll_completed": false,
-    "candidate_count": 0
-  },
-  "official_evidence": {
-    "credit": {
+  "last_successful_scheduled_poll_utc": "2026-12-10T09:58:36.938579Z",
+  "run_id": "48632020551",
+  "heartbeat_age_minutes": 161.66,
+  "last_success_age_minutes": 749.58,
+  "natural_run_intervals": null,
+  "full_poll_completed": false,
+  "coverage": "partial",
+  "four_gate_review": "partial",
+  "decision": "unknown",
+  "delivery_status": "unknown",
+  "evidence": [
+    {
+      "indicator": "BAMLH0A0HYM2",
       "source_url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
       "observation_date": "2026-12-09",
       "value": 3.65,
-      "status": "read"
+      "status": "verified"
     },
-    "volatility": {
+    {
+      "indicator": "VIXCLS",
       "source_url": "https://fred.stlouisfed.org/series/VIXCLS",
       "observation_date": "2026-12-09",
       "value": 20.73,
-      "status": "read"
+      "status": "verified"
     },
-    "funding": {
+    {
+      "indicator": "SOFR",
       "source_url": "https://fred.stlouisfed.org/series/SOFR",
       "observation_date": "2026-12-09",
       "value": 3.91,
-      "status": "read_unchanged"
+      "status": "verified"
     },
-    "STLFSI4": {
+    {
+      "indicator": "DGS10",
+      "source_url": "https://fred.stlouisfed.org/series/DGS10",
+      "observation_date": "2026-12-09",
+      "value": 4.92,
+      "status": "verified"
+    },
+    {
+      "indicator": "DGS30",
+      "source_url": "https://fred.stlouisfed.org/series/DGS30",
+      "observation_date": "2026-12-09",
+      "value": 5.31,
+      "status": "verified"
+    },
+    {
+      "indicator": "STLFSI4",
       "source_url": "https://fred.stlouisfed.org/series/STLFSI4",
       "observation_date": "2026-12-04",
       "value": -0.4519,
-      "status": "read"
+      "status": "verified"
     },
-    "NFCI": {
+    {
+      "indicator": "NFCI",
       "source_url": "https://fred.stlouisfed.org/series/NFCI",
       "observation_date": "2026-12-04",
       "value": -0.422,
-      "status": "read"
+      "status": "verified"
     },
-    "ANFCI": {
+    {
+      "indicator": "ANFCI",
       "source_url": "https://fred.stlouisfed.org/series/ANFCI",
       "observation_date": "2026-12-04",
       "value": -0.455,
-      "status": "read"
+      "status": "verified"
     },
-    "sovereign": {
-      "source_url": "https://fred.stlouisfed.org/series/DGS10",
-      "observation_date": "2026-12-08",
-      "value": 5.01,
-      "status": "read_elevated"
+    {
+      "indicator": "VIX delayed",
+      "source_url": "https://www.cboe.com/data/quotes/vix/options",
+      "observation_date": "2026-12-10",
+      "value": 26.34,
+      "status": "verified_elevated"
     },
-    "OFR": {
-      "source_url": "https://www.financialresearch.gov/financial-stress-index/",
-      "status": "page_read_value_unavailable"
-    },
-    "policy": {
-      "source_url": "https://www.newyorkfed.org/medialibrary/media/markets/fomc-statement-20261209.pdf",
+    {
+      "indicator": "VX monthly",
+      "source_url": "https://www.cboe.com/markets/us/futures/market-statistics/settlement/futures/daily/",
       "observation_date": "2026-12-09",
-      "status": "read_policy_rate_increase",
+      "front": 20.5477,
+      "second": 20.7967,
+      "status": "verified_contango"
+    },
+    {
+      "indicator": "OFR FSI",
+      "source_url": "https://www.financialresearch.gov/financial-stress-index/",
+      "status": "value_unavailable"
+    },
+    {
+      "indicator": "Fed policy",
+      "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a1.htm",
+      "observation_date": "2026-12-09",
+      "status": "verified_policy_tightening_not_emergency",
       "target_range": [
         4,
         4.25
       ]
     }
-  },
-  "coverage": "partial",
-  "four_gate_review": "partial",
-  "missing": [
-    "natural run intervals (API rejected)",
-    "OFR current value",
-    "MOVE and term structure",
-    "BGCR/TGCR and dollar funding breadth",
-    "Treasury liquidity and 30-year update",
-    "equity drawdowns",
-    "institutional contagion full coverage",
-    "private credit/CRE",
-    "energy disruption",
-    "global emergency measures"
   ],
-  "decision": "unknown",
-  "delivery_status": "unknown"
+  "missing": [
+    "OFR FSI value",
+    "MOVE",
+    "VIX9D/VIX3M",
+    "TGCR/BGCR",
+    "Treasury liquidity",
+    "dollar funding",
+    "official equity drawdowns",
+    "institutional contagion and payment events",
+    "private credit and CRE",
+    "energy disruption official confirmation",
+    "natural run intervals",
+    "same-day Dec 10 credit and funding observations"
+  ]
 }
