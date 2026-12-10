@@ -2,14 +2,14 @@
   "schema": "fcews.chatgpt.watchdog.v1",
   "origin": "automation_unverified_schedule",
   "scheduled_for_utc": null,
-  "checked_at_utc": "2026-12-10T20:28:12Z",
+  "checked_at_utc": "2026-12-10T21:28:14Z",
   "operational_only": true,
   "authorizes_notification": false,
   "github": {
     "last_successful_scheduled_poll_utc": "2026-12-10T09:58:36.938579+00:00",
     "run_id": "48632020551",
-    "heartbeat_age_minutes": 41.7,
-    "last_success_age_minutes": 629.6,
+    "heartbeat_age_minutes": 101.7,
+    "last_success_age_minutes": 689.6,
     "natural_run_intervals": null,
     "full_poll_completed": false,
     "candidate_count": 0
@@ -17,81 +17,68 @@
   "official_evidence": {
     "credit": {
       "source_url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
-      "status": "page_read_value_not_extracted"
+      "observation_date": "2026-12-09",
+      "value": 3.65,
+      "status": "read"
     },
-    "volatility": [
-      {
-        "source_url": "https://fred.stlouisfed.org/series/VIXCLS",
-        "observation_date": "2026-12-09",
-        "value": 20.73,
-        "status": "read"
-      },
-      {
-        "source_url": "https://www.cboe.com/markets/us/futures/market-statistics/settlement/futures/daily/",
-        "observation_date": "2026-12-09",
-        "front": 20.5477,
-        "second": 20.7967,
-        "status": "read_contango"
-      }
-    ],
+    "volatility": {
+      "source_url": "https://fred.stlouisfed.org/series/VIXCLS",
+      "observation_date": "2026-12-09",
+      "value": 20.73,
+      "status": "read"
+    },
     "funding": {
       "source_url": "https://fred.stlouisfed.org/series/SOFR",
       "observation_date": "2026-12-09",
       "value": 3.91,
       "status": "read_unchanged"
     },
-    "composite": [
-      {
-        "source_url": "https://fred.stlouisfed.org/series/NFCI",
-        "observation_date": "2026-12-04",
-        "value": -0.422,
-        "status": "read"
-      },
-      {
-        "source_url": "https://fred.stlouisfed.org/series/ANFCI",
-        "observation_date": "2026-12-04",
-        "value": -0.455,
-        "status": "read"
-      },
-      {
-        "source_url": "https://www.financialresearch.gov/financial-stress-index/",
-        "status": "page_read_value_unavailable"
-      }
-    ],
-    "sovereign": [
-      {
-        "source_url": "https://fred.stlouisfed.org/series/DGS10",
-        "observation_date": "2026-12-08",
-        "value": 5.01,
-        "status": "read_elevated"
-      },
-      {
-        "source_url": "https://fred.stlouisfed.org/series/DGS30",
-        "observation_date": "2026-12-08",
-        "value": 5.38,
-        "status": "read_elevated"
-      }
-    ],
-    "policy": {
-      "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a1.htm",
-      "observation_date": "2026-12-09",
-      "status": "read_policy_rate_increase_not_emergency"
+    "STLFSI4": {
+      "source_url": "https://fred.stlouisfed.org/series/STLFSI4",
+      "observation_date": "2026-12-04",
+      "value": -0.4519,
+      "status": "read"
     },
-    "institutional": {
-      "source_url": "https://www.federalreserve.gov/aboutthefed/boardmeetings/20261210open.htm",
-      "observation_date": "2026-12-10",
-      "status": "read_capital_rule_meeting_not_contagion_evidence"
+    "NFCI": {
+      "source_url": "https://fred.stlouisfed.org/series/NFCI",
+      "observation_date": "2026-12-04",
+      "value": -0.422,
+      "status": "read"
+    },
+    "ANFCI": {
+      "source_url": "https://fred.stlouisfed.org/series/ANFCI",
+      "observation_date": "2026-12-04",
+      "value": -0.455,
+      "status": "read"
+    },
+    "sovereign": {
+      "source_url": "https://fred.stlouisfed.org/series/DGS10",
+      "observation_date": "2026-12-08",
+      "value": 5.01,
+      "status": "read_elevated"
+    },
+    "OFR": {
+      "source_url": "https://www.financialresearch.gov/financial-stress-index/",
+      "status": "page_read_value_unavailable"
+    },
+    "policy": {
+      "source_url": "https://www.newyorkfed.org/medialibrary/media/markets/fomc-statement-20261209.pdf",
+      "observation_date": "2026-12-09",
+      "status": "read_policy_rate_increase",
+      "target_range": [
+        4,
+        4.25
+      ]
     }
   },
   "coverage": "partial",
   "four_gate_review": "partial",
   "missing": [
-    "natural run intervals",
-    "credit value",
-    "STLFSI4 and OFR values",
-    "MOVE and implied volatility index term structure",
+    "natural run intervals (API rejected)",
+    "OFR current value",
+    "MOVE and term structure",
     "BGCR/TGCR and dollar funding breadth",
-    "Treasury liquidity",
+    "Treasury liquidity and 30-year update",
     "equity drawdowns",
     "institutional contagion full coverage",
     "private credit/CRE",
