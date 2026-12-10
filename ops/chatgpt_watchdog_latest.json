@@ -2,12 +2,12 @@
   "schema": "fcews.chatgpt.watchdog.v1",
   "origin": "automation_unverified_schedule",
   "scheduled_for_utc": null,
-  "checked_at_utc": "2026-12-10T08:28:12Z",
+  "checked_at_utc": "2026-12-10T10:28:12Z",
   "operational_only": true,
   "authorizes_notification": false,
-  "last_successful_scheduled_poll_utc": "2026-12-10T04:10:08.955536Z",
-  "run_id": "48469874570",
-  "heartbeat_age_minutes": 258.05,
+  "last_successful_scheduled_poll_utc": "2026-12-10T09:58:36.938579Z",
+  "run_id": "48520093734",
+  "heartbeat_age_minutes": 29.58,
   "natural_run_intervals": null,
   "coverage": "partial",
   "four_gate_review": "partial",
@@ -69,19 +69,64 @@
       "observation_date": "2026-12-08",
       "source_url": "https://fred.stlouisfed.org/series/DGS30",
       "status": "verified_observation"
+    },
+    {
+      "id": "VX_front",
+      "value": 20.5477,
+      "observation_date": "2026-12-09",
+      "source_url": "https://www.cboe.com/markets/us/futures/market-statistics/settlement/futures/daily/",
+      "status": "verified_observation"
+    },
+    {
+      "id": "VX_second",
+      "value": 20.7967,
+      "observation_date": "2026-12-09",
+      "source_url": "https://www.cboe.com/markets/us/futures/market-statistics/settlement/futures/daily/",
+      "status": "verified_observation"
+    },
+    {
+      "id": "SP500",
+      "value": 7257.08,
+      "observation_date": "2026-12-08",
+      "source_url": "https://fred.stlouisfed.org/series/SP500",
+      "status": "verified_observation"
+    },
+    {
+      "id": "NASDAQCOM",
+      "value": 24063.38,
+      "observation_date": "2026-12-09",
+      "source_url": "https://fred.stlouisfed.org/series/NASDAQCOM",
+      "status": "verified_observation"
+    },
+    {
+      "id": "FOMC_IORB",
+      "value": 4.15,
+      "observation_date": "2026-12-09",
+      "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a1.htm",
+      "status": "verified_announcement_effective_2026-12-10"
+    },
+    {
+      "id": "OFR_FSI",
+      "source_url": "https://www.financialresearch.gov/financial-stress-index/",
+      "status": "methodology_read_value_unavailable"
+    },
+    {
+      "id": "NYFED_REPO",
+      "source_url": "https://www.newyorkfed.org/markets/data-hub/",
+      "status": "operations_page_read_amount_unavailable"
     }
   ],
   "missing": [
     "OFR FSI current value",
-    "MOVE and volatility term structure",
+    "MOVE and VIX9D/VIX3M",
     "repo spreads and dollar funding",
     "Treasury liquidity",
-    "equity drawdowns",
-    "current institutional contagion and emergency announcements",
+    "full equity peak drawdowns",
+    "institutional contagion and global emergency announcements",
     "private credit and CRE",
     "energy disruption",
     "historical threshold comparison",
     "natural run intervals"
   ],
-  "notes": "Feed candidate_count=0; natural heartbeat attempt 1, full poll completed but stale. OFR and Fed landing pages read without current event/value confirmation; FDIC page inaccessible. No independently sufficient positive gate evidence."
+  "notes": "Feed zero candidates; natural heartbeat attempt 1 all stages successful. Workflow run listing rejected; continuity unknown. Independent FRED observations unchanged; Cboe monthly futures upward sloping Dec 9. Fed Dec 9 policy implementation raises IORB to 4.15% effective Dec 10, not evidence of emergency contagion. No sufficient positive gate evidence."
 }
