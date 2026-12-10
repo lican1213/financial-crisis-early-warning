@@ -2,13 +2,13 @@
   "schema": "fcews.chatgpt.watchdog.v1",
   "origin": "automation_unverified_schedule",
   "scheduled_for_utc": null,
-  "checked_at_utc": "2026-12-10T18:28:13Z",
+  "checked_at_utc": "2026-12-10T19:28:12Z",
   "operational_only": true,
   "authorizes_notification": false,
   "github": {
     "last_successful_scheduled_poll_utc": "2026-12-10T09:58:36.938579+00:00",
     "run_id": "48520093734",
-    "heartbeat_age_minutes": 509.6,
+    "heartbeat_age_minutes": 569.6,
     "natural_run_intervals": null,
     "full_poll_completed": true,
     "candidate_count": 0
@@ -20,12 +20,21 @@
       "value": 3.65,
       "status": "read_no_extreme_signal"
     },
-    "volatility": {
-      "source_url": "https://fred.stlouisfed.org/series/VIXCLS",
-      "observation_date": "2026-12-09",
-      "value": 20.73,
-      "status": "read_no_extreme_signal"
-    },
+    "volatility": [
+      {
+        "source_url": "https://fred.stlouisfed.org/series/VIXCLS",
+        "observation_date": "2026-12-09",
+        "value": 20.73,
+        "status": "read_no_extreme_signal"
+      },
+      {
+        "source_url": "https://www.cboe.com/markets/us/futures/market-statistics/settlement/futures/daily/",
+        "observation_date": "2026-12-09",
+        "front": 20.5477,
+        "second": 20.7967,
+        "status": "read_contango"
+      }
+    ],
     "funding": {
       "source_url": "https://fred.stlouisfed.org/series/SOFR",
       "observation_date": "2026-12-09",
@@ -62,40 +71,23 @@
       "value": 5.01,
       "status": "read_elevated_unchanged"
     },
-    "equities": [
-      {
-        "source_url": "https://fred.stlouisfed.org/series/SP500",
-        "observation_date": "2026-12-09",
-        "value": 7258.07,
-        "status": "read"
-      },
-      {
-        "source_url": "https://fred.stlouisfed.org/series/NASDAQCOM",
-        "observation_date": "2026-12-09",
-        "value": 24063.38,
-        "status": "read"
-      }
-    ],
-    "policy": {
-      "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a1.htm",
-      "publication_date": "2026-12-09",
-      "status": "read_scheduled_policy_rate_increase_not_emergency"
-    },
-    "institutional": {
-      "source_url": "https://www.ecb.europa.eu/press/financial-stability-publications/fsr/html/ecb.fsr202611~e03b919d36.en.html",
-      "status": "background_only"
+    "equities": {
+      "source_url": "https://fred.stlouisfed.org/series/SP500",
+      "observation_date": "2026-12-09",
+      "value": 7258.07,
+      "status": "read"
     }
   },
   "coverage": "partial",
   "four_gate_review": "partial",
   "missing": [
-    "natural run intervals (API rejected)",
+    "natural run intervals",
     "OFR current value",
-    "MOVE and VX term structure",
+    "MOVE and implied volatility index term structure",
     "BGCR/TGCR and dollar funding breadth",
-    "Treasury liquidity",
-    "full equity drawdown",
-    "current bank/fund/payment/sovereign contagion event coverage",
+    "Treasury liquidity and 30-year yield",
+    "full equity drawdown and other indices",
+    "current institutional contagion events",
     "private credit/CRE",
     "energy disruption",
     "global emergency measures"
