@@ -2,12 +2,12 @@
   "schema": "fcews.chatgpt.watchdog.v1",
   "origin": "automation_unverified_schedule",
   "scheduled_for_utc": null,
-  "checked_at_utc": "2026-12-11T19:28:11Z",
+  "checked_at_utc": "2026-12-11T20:28:13Z",
   "operational_only": true,
   "authorizes_notification": false,
   "last_successful_scheduled_poll_utc": "2026-12-10T09:58:36.938579Z",
   "run_id": "48762035151",
-  "heartbeat_age_minutes": 2009.5677,
+  "heartbeat_age_minutes": 2069.6010333333334,
   "natural_run_intervals": null,
   "full_poll_completed": false,
   "candidate_count": 0,
@@ -31,6 +31,13 @@
       "value": 4.15,
       "observation_date": "2026-12-10",
       "source_url": "https://fred.stlouisfed.org/series/SOFR",
+      "status": "verified_observation"
+    },
+    {
+      "id": "IORB",
+      "value": 4.15,
+      "observation_date": "2026-12-10",
+      "source_url": "https://fred.stlouisfed.org/series/IORB",
       "status": "verified_observation"
     },
     {
@@ -83,40 +90,50 @@
       "status": "verified_observation"
     },
     {
-      "id": "FOMC_IORB",
-      "value": 4.15,
-      "observation_date": "2026-12-10",
-      "source_url": "https://www.federalreserve.gov/monetarypolicy/files/monetary20261209a1.pdf",
-      "status": "verified_policy_rate"
-    },
-    {
       "id": "OFR_FSI",
       "source_url": "https://www.financialresearch.gov/financial-stress-index/",
       "status": "value_unavailable"
     },
     {
       "id": "CBOE_term",
-      "source_url": "https://www.cboe.com/tradable-products/vix/vix-historical-data/",
+      "source_url": "https://www.cboe.com/tradable_products/vix/vix_historical_data/",
       "status": "values_unavailable"
     },
     {
-      "id": "Fed_announcements",
-      "source_url": "https://www.federalreserve.gov/newsevents.htm",
-      "status": "reviewed_index_only"
+      "id": "ECB_banking",
+      "source_url": "https://www.ecb.europa.eu/press/inter/date/2026/html/ecb.in261209~58445ec832.el.html",
+      "publication_date": "2026-12-10",
+      "status": "reviewed",
+      "note": "ECB describes banks as liquid and well capitalised; CRE and leveraged borrowers monitored"
+    },
+    {
+      "id": "FDIC_board",
+      "source_url": "https://content.govdelivery.com/accounts/USFDIC/bulletins/435c3bb",
+      "publication_date": "2026-12-10",
+      "status": "reviewed",
+      "note": "regulatory actions, not emergency resolution"
+    },
+    {
+      "id": "United_Fidelity",
+      "source_url": "https://www.banking.senate.gov/wp-content/uploads/2026/12/20261202_letter_to_treasury_oig_reunitedfidelitybank.pdf",
+      "observation_date": "2026-11-27",
+      "status": "historical_event_reviewed",
+      "note": "December 2 oversight letter; no new transmission established"
     }
   ],
   "coverage": "partial",
   "four_gate_review": "partial",
   "missing": [
-    "OFR value",
-    "MOVE and volatility term structure",
-    "BGCR/TGCR and dollar funding",
+    "OFR current value",
+    "MOVE and Cboe term structure",
+    "current BGCR/TGCR and dollar funding",
     "Treasury liquidity",
     "full equity drawdowns",
-    "institutional contagion, private credit, CRE and energy full review",
+    "global institutional contagion, private credit and energy comprehensive review",
     "historical thresholds and delivery deduplication",
-    "natural run intervals"
+    "natural run intervals: workflow API rejected"
   ],
   "decision": "unknown",
-  "delivery_status": "unknown"
+  "delivery_status": "unknown",
+  "assessment": "SOFR increase coincides with IORB increase; same-day spread zero. VIX and OAS increased but no independently established two-channel historical breach. No sufficient new qualifying event."
 }
