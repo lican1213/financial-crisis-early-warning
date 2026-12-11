@@ -2,12 +2,12 @@
   "schema": "fcews.chatgpt.watchdog.v1",
   "origin": "automation_unverified_schedule",
   "scheduled_for_utc": null,
-  "checked_at_utc": "2026-12-11T17:28:12Z",
+  "checked_at_utc": "2026-12-11T18:28:14Z",
   "operational_only": true,
   "authorizes_notification": false,
   "last_successful_scheduled_poll_utc": "2026-12-10T09:58:36.938579Z",
   "run_id": "48762035151",
-  "heartbeat_age_minutes": 1889.5843666666667,
+  "heartbeat_age_minutes": 1949.6177,
   "natural_run_intervals": null,
   "full_poll_completed": false,
   "candidate_count": 0,
@@ -100,10 +100,9 @@
       "status": "background_only"
     },
     {
-      "id": "Russia_repo",
-      "source_url": "https://www.cbr.ru/eng/press/PR/?file=639318345979440968ENG_BOR.htm",
-      "observation_date": "2026-12-02",
-      "status": "verified announcement of scheduled year-end liquidity operations; no new contagion established"
+      "id": "CBOE_term",
+      "source_url": "https://www.cboe.com/tradable-products/vix/vix-historical-data",
+      "status": "values_unavailable"
     }
   ],
   "coverage": "partial",
