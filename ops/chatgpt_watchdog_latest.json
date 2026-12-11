@@ -2,12 +2,12 @@
   "schema": "fcews.chatgpt.watchdog.v1",
   "origin": "automation_unverified_schedule",
   "scheduled_for_utc": null,
-  "checked_at_utc": "2026-12-11T07:28:12Z",
+  "checked_at_utc": "2026-12-11T08:28:15Z",
   "operational_only": true,
   "authorizes_notification": false,
   "last_successful_scheduled_poll_utc": "2026-12-10T09:58:36.938579Z",
   "run_id": "48708883451",
-  "heartbeat_age_minutes": 1290,
+  "heartbeat_age_minutes": 1349.63,
   "natural_run_intervals": null,
   "full_poll_completed": false,
   "candidate_count": 0,
@@ -92,7 +92,9 @@
     {
       "id": "FSOC",
       "source_url": "https://home.treasury.gov/system/files/261/FSOC_20261210_Readout.pdf",
-      "status": "partial_read"
+      "observation_date": "2026-12-10",
+      "status": "verified_statement",
+      "value": "Council describes financial system as resilient; preparedness and regulatory discussion, not confirmed crisis event"
     },
     {
       "id": "OFR_FSI",
@@ -103,6 +105,16 @@
       "id": "CBOE",
       "source_url": "https://www.cboe.com/tradable_products/vix/vix_historical_data/",
       "status": "page_read_term_values_unavailable"
+    },
+    {
+      "id": "BGCR",
+      "source_url": "https://fred.stlouisfed.org/series/BGCR",
+      "status": "unavailable"
+    },
+    {
+      "id": "TGCR",
+      "source_url": "https://fred.stlouisfed.org/series/TGCR",
+      "status": "unavailable"
     }
   ],
   "coverage": "partial",
