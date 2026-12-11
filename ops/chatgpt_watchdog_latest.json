@@ -2,12 +2,12 @@
   "schema": "fcews.chatgpt.watchdog.v1",
   "origin": "automation_unverified_schedule",
   "scheduled_for_utc": null,
-  "checked_at_utc": "2026-12-11T11:28:13Z",
+  "checked_at_utc": "2026-12-11T13:28:12Z",
   "operational_only": true,
   "authorizes_notification": false,
   "last_successful_scheduled_poll_utc": "2026-12-10T09:58:36.938579Z",
   "run_id": "48762035151",
-  "heartbeat_age_minutes": 1529.601,
+  "heartbeat_age_minutes": 1649.5843666666667,
   "natural_run_intervals": null,
   "full_poll_completed": false,
   "candidate_count": 0,
@@ -24,20 +24,6 @@
       "value": 20.73,
       "observation_date": "2026-12-09",
       "source_url": "https://fred.stlouisfed.org/series/VIXCLS",
-      "status": "verified_observation"
-    },
-    {
-      "id": "SOFR",
-      "value": 3.91,
-      "observation_date": "2026-12-09",
-      "source_url": "https://fred.stlouisfed.org/series/SOFR",
-      "status": "verified_observation"
-    },
-    {
-      "id": "DGS10",
-      "value": 4.92,
-      "observation_date": "2026-12-09",
-      "source_url": "https://fred.stlouisfed.org/series/DGS10",
       "status": "verified_observation"
     },
     {
@@ -62,28 +48,76 @@
       "status": "verified_observation"
     },
     {
+      "id": "DGS10",
+      "value": 4.92,
+      "observation_date": "2026-12-09",
+      "source_url": "https://fred.stlouisfed.org/series/DGS10",
+      "status": "verified_observation"
+    },
+    {
+      "id": "DGS30",
+      "value": 5.31,
+      "observation_date": "2026-12-09",
+      "source_url": "https://fred.stlouisfed.org/series/DGS30",
+      "status": "verified_observation"
+    },
+    {
+      "id": "SP500",
+      "value": 7258.07,
+      "observation_date": "2026-12-09",
+      "source_url": "https://fred.stlouisfed.org/series/SP500",
+      "status": "verified_observation"
+    },
+    {
+      "id": "NASDAQCOM",
+      "value": 23334.34,
+      "observation_date": "2026-12-10",
+      "source_url": "https://fred.stlouisfed.org/series/NASDAQCOM",
+      "status": "verified_observation"
+    },
+    {
+      "id": "secured_repo",
+      "value": {
+        "SOFR": 4.15,
+        "BGCR": 4.13,
+        "TGCR": 4.13,
+        "SOFR_volume_billions": 3303
+      },
+      "observation_date": "2026-12-10",
+      "source_url": "https://markets.newyorkfed.org/api/rates/secured/all/latest.json",
+      "status": "verified_observation_policy_range_4_to_4.25"
+    },
+    {
+      "id": "VX",
+      "value": {
+        "front": 20.5477,
+        "second": 20.7967
+      },
+      "observation_date": "2026-12-09",
+      "source_url": "https://www.cboe.com/markets/us/futures/market-statistics/settlement/futures/daily/",
+      "status": "verified_observation"
+    },
+    {
+      "id": "FOMC",
+      "value": {
+        "target_range": [
+          4,
+          4.25
+        ]
+      },
+      "observation_date": "2026-12-09",
+      "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+      "status": "verified_scheduled_policy_change"
+    },
+    {
       "id": "OFR_FSI",
       "source_url": "https://www.financialresearch.gov/financial-stress-index/",
       "status": "value_unavailable"
     },
     {
-      "id": "FOMC",
-      "observation_date": "2026-12-09",
-      "value": {
-        "target_range": [
-          4,
-          4.25
-        ],
-        "effective_date": "2026-12-10"
-      },
-      "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a1.htm",
-      "status": "verified_policy_change_not_emergency_evidence"
-    },
-    {
-      "id": "RBI_bank_directions",
-      "observation_date": "2026-12-11",
-      "source_url": "https://www.rbi.org.in/scriptS/BS_PressReleaseDisplay.aspx",
-      "status": "announcement_index_read_contagion_unverified"
+      "id": "ECB_FSR",
+      "source_url": "https://www.ecb.europa.eu/press/financial-stability-publications/fsr/html/ecb.fsr202611~e03b919d36.en.html",
+      "status": "background_review_not_current_event_confirmation"
     }
   ],
   "coverage": "partial",
@@ -91,13 +125,12 @@
   "missing": [
     "OFR FSI value",
     "MOVE",
-    "VIX and VX term structures",
-    "post-policy SOFR and repo/dollar funding",
-    "Treasury liquidity and DGS30",
-    "equity drawdowns",
+    "latest VIX and equity volatility index term structure",
+    "dollar funding and Treasury liquidity",
+    "full peak drawdowns",
     "natural run intervals and independent run verification",
     "historical thresholds and delivery deduplication",
-    "comprehensive institutional contagion, private credit, CRE and energy review"
+    "comprehensive current institutional contagion, private credit, CRE and energy review"
   ],
   "decision": "unknown",
   "delivery_status": "unknown"
