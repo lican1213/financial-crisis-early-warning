@@ -2,12 +2,12 @@
   "schema": "fcews.chatgpt.watchdog.v1",
   "origin": "automation_unverified_schedule",
   "scheduled_for_utc": null,
-  "checked_at_utc": "2026-12-11T15:28:12Z",
+  "checked_at_utc": "2026-12-11T17:28:12Z",
   "operational_only": true,
   "authorizes_notification": false,
   "last_successful_scheduled_poll_utc": "2026-12-10T09:58:36.938579Z",
   "run_id": "48762035151",
-  "heartbeat_age_minutes": 1769.5844,
+  "heartbeat_age_minutes": 1889.5843666666667,
   "natural_run_intervals": null,
   "full_poll_completed": false,
   "candidate_count": 0,
@@ -20,17 +20,24 @@
       "status": "verified_observation"
     },
     {
-      "id": "VIX",
+      "id": "VIXCLS",
       "value": 26.23,
       "observation_date": "2026-12-10",
-      "source_url": "https://www.cboe.com/tradable-products/vix",
+      "source_url": "https://fred.stlouisfed.org/series/VIXCLS",
       "status": "verified_observation"
     },
     {
-      "id": "VX_F2_minus_F1",
-      "value": -1.3851,
+      "id": "SOFR",
+      "value": 4.15,
       "observation_date": "2026-12-10",
-      "source_url": "https://www.cboe.com/markets/us/futures/market-statistics/settlement/futures/daily",
+      "source_url": "https://fred.stlouisfed.org/series/SOFR",
+      "status": "verified_observation"
+    },
+    {
+      "id": "STLFSI4",
+      "value": -0.4519,
+      "observation_date": "2026-12-04",
+      "source_url": "https://fred.stlouisfed.org/series/STLFSI4",
       "status": "verified_observation"
     },
     {
@@ -48,13 +55,6 @@
       "status": "verified_observation"
     },
     {
-      "id": "STLFSI4",
-      "value": -0.4519,
-      "observation_date": "2026-12-04",
-      "source_url": "https://fred.stlouisfed.org/series/STLFSI4",
-      "status": "verified_observation"
-    },
-    {
       "id": "DGS10",
       "value": 4.92,
       "observation_date": "2026-12-09",
@@ -69,11 +69,25 @@
       "status": "verified_observation"
     },
     {
+      "id": "SP500",
+      "value": 7046.57,
+      "observation_date": "2026-12-10",
+      "source_url": "https://fred.stlouisfed.org/series/SP500",
+      "status": "verified_observation"
+    },
+    {
+      "id": "NASDAQCOM",
+      "value": 23334.34,
+      "observation_date": "2026-12-10",
+      "source_url": "https://fred.stlouisfed.org/series/NASDAQCOM",
+      "status": "verified_observation"
+    },
+    {
       "id": "FOMC_IORB",
       "value": 4.15,
       "observation_date": "2026-12-10",
-      "source_url": "https://www.newyorkfed.org/medialibrary/media/markets/fomc-statement-20261209.pdf",
-      "status": "verified_observation"
+      "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a1.htm",
+      "status": "verified_policy_rate; SOFR rise consistent with policy hike"
     },
     {
       "id": "OFR_FSI",
@@ -81,37 +95,28 @@
       "status": "value_unavailable"
     },
     {
-      "id": "sofr",
-      "source_url": "https://www.newyorkfed.org/markets/reference-rates/sofr",
-      "status": "value_unavailable"
-    },
-    {
-      "id": "bgcr",
-      "source_url": "https://www.newyorkfed.org/markets/reference-rates/bgcr",
-      "status": "value_unavailable"
-    },
-    {
-      "id": "tgcr",
-      "source_url": "https://www.newyorkfed.org/markets/reference-rates/tgcr",
-      "status": "value_unavailable"
-    },
-    {
       "id": "ECB_FSR",
       "source_url": "https://www.ecb.europa.eu/press/financial-stability-publications/fsr/html/ecb.fsr202611~e03b919d36.en.html",
       "status": "background_only"
+    },
+    {
+      "id": "Russia_repo",
+      "source_url": "https://www.cbr.ru/eng/press/PR/?file=639318345979440968ENG_BOR.htm",
+      "observation_date": "2026-12-02",
+      "status": "verified announcement of scheduled year-end liquidity operations; no new contagion established"
     }
   ],
   "coverage": "partial",
   "four_gate_review": "partial",
   "missing": [
-    "OFR FSI current value",
-    "MOVE and official VIX9D/VIX3M",
-    "SOFR/BGCR/TGCR numeric observations and dollar funding",
+    "OFR current value",
+    "MOVE, VX and VIX index term structure",
+    "BGCR/TGCR and dollar funding",
     "Treasury liquidity",
-    "official equity drawdowns",
-    "current institutional contagion, private credit, CRE, energy review",
-    "historical threshold and delivery deduplication",
-    "natural run intervals"
+    "full equity peak drawdowns",
+    "current institutional contagion, private credit, CRE and energy review",
+    "historical thresholds and delivery deduplication",
+    "natural run intervals: workflow endpoint rejected"
   ],
   "decision": "unknown",
   "delivery_status": "unknown"
