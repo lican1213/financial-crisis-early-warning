@@ -2,13 +2,13 @@
   "schema": "fcews.chatgpt.watchdog.v1",
   "origin": "automation_unverified_schedule",
   "scheduled_for_utc": null,
-  "checked_at_utc": "2026-12-11T04:28:12Z",
+  "checked_at_utc": "2026-12-11T05:28:12Z",
   "operational_only": true,
   "authorizes_notification": false,
   "last_successful_scheduled_poll_utc": "2026-12-10T09:58:36.938579+00:00",
   "run_id": "48708883451",
-  "run_id_basis": "latest heartbeat failed collect, not last successful run",
-  "heartbeat_age_minutes": 1109.5843666666667,
+  "run_id_basis": "latest failed collection heartbeat",
+  "heartbeat_age_minutes": 1169.5844,
   "natural_run_intervals": null,
   "coverage": "partial",
   "four_gate_review": "partial",
@@ -31,24 +31,10 @@
       "status": "verified"
     },
     {
-      "series": "SOFR",
-      "value": 3.91,
-      "observation_date": "2026-12-09",
-      "source_url": "https://fred.stlouisfed.org/series/SOFR",
-      "status": "verified"
-    },
-    {
       "series": "DGS10",
       "value": 4.92,
       "observation_date": "2026-12-09",
       "source_url": "https://fred.stlouisfed.org/series/DGS10",
-      "status": "verified"
-    },
-    {
-      "series": "DGS30",
-      "value": 5.31,
-      "observation_date": "2026-12-09",
-      "source_url": "https://fred.stlouisfed.org/series/DGS30",
       "status": "verified"
     },
     {
@@ -77,19 +63,27 @@
       "status": "value_not_verified"
     },
     {
+      "source_url": "https://www.newyorkfed.org/markets/reference-rates/sofr",
+      "status": "value_not_verified"
+    },
+    {
       "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a1.htm",
       "observation_date": "2026-12-09",
       "status": "verified_policy_rate_change_not_emergency"
+    },
+    {
+      "source_url": "https://home.treasury.gov/news/press-releases/sb0710",
+      "observation_date": "2026-12-10",
+      "status": "verified_FSOC_annual_report_summary_not_new_contagion_event"
     }
   ],
   "missing": [
     "natural run intervals and successful run ID",
     "OFR value",
-    "MOVE",
-    "December 10 VIX and term structure",
-    "BGCR/TGCR and post-hike funding",
-    "Treasury liquidity",
-    "official equity drawdowns",
-    "institutional contagion, private credit, CRE, energy and global emergency policy review"
+    "MOVE and volatility term structure",
+    "SOFR/BGCR/TGCR latest values",
+    "DGS30 and Treasury liquidity",
+    "equity drawdowns",
+    "global institutional contagion, private credit, CRE, energy and emergency policy comprehensive review"
   ]
 }
