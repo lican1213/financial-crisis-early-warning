@@ -247,3 +247,7 @@
 {"first_seen_utc": "2026-12-10T19:46:11.141762+00:00", "observation_date": "2026-12-09", "previous_value": null, "series": "SOFR", "source": "https://www.newyorkfed.org/markets/reference-rates/sofr", "value": 3.91}
 {"first_seen_utc": "2026-12-10T19:46:11.141762+00:00", "observation_date": "2026-12-09", "previous_value": null, "series": "TGCR", "source": "https://www.newyorkfed.org/markets/reference-rates/tgcr", "value": 3.89}
 {"first_seen_utc": "2026-12-10T19:46:11.141762+00:00", "observation_date": "2026-12-09", "previous_value": null, "series": "BGCR", "source": "https://www.newyorkfed.org/markets/reference-rates/bgcr", "value": 3.89}
+{"first_seen_utc": "2026-12-11T21:25:14.917532+00:00", "observation_date": "2026-12-09", "previous_value": null, "series": "OFR_FSI", "source": "https://www.financialresearch.gov/financial-stress-index/data/fsi.csv", "value": -1.728}
+{"first_seen_utc": "2026-12-11T21:25:14.917532+00:00", "observation_date": "2026-12-10", "previous_value": null, "series": "SOFR", "source": "https://www.newyorkfed.org/markets/reference-rates/sofr", "value": 4.15}
+{"first_seen_utc": "2026-12-11T21:25:14.917532+00:00", "observation_date": "2026-12-10", "previous_value": null, "series": "TGCR", "source": "https://www.newyorkfed.org/markets/reference-rates/tgcr", "value": 4.13}
+{"first_seen_utc": "2026-12-11T21:25:14.917532+00:00", "observation_date": "2026-12-10", "previous_value": null, "series": "BGCR", "source": "https://www.newyorkfed.org/markets/reference-rates/bgcr", "value": 4.13}
