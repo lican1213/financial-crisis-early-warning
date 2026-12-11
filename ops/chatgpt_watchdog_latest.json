@@ -2,12 +2,12 @@
   "schema": "fcews.chatgpt.watchdog.v1",
   "origin": "automation_unverified_schedule",
   "scheduled_for_utc": null,
-  "checked_at_utc": "2026-12-11T08:28:15Z",
+  "checked_at_utc": "2026-12-11T09:28:13Z",
   "operational_only": true,
   "authorizes_notification": false,
   "last_successful_scheduled_poll_utc": "2026-12-10T09:58:36.938579Z",
   "run_id": "48708883451",
-  "heartbeat_age_minutes": 1349.63,
+  "heartbeat_age_minutes": 1409.6010333333334,
   "natural_run_intervals": null,
   "full_poll_completed": false,
   "candidate_count": 0,
@@ -126,9 +126,9 @@
     "BGCR/TGCR and dollar funding",
     "Treasury liquidity",
     "full equity drawdowns",
-    "FDIC access and comprehensive institutional contagion/private credit/CRE/energy/global central bank review",
     "natural run intervals",
-    "historical thresholds and delivery deduplication"
+    "historical thresholds and delivery deduplication",
+    "comprehensive FDIC and global institutional contagion/private credit/CRE/energy/central bank review"
   ],
   "decision": "unknown",
   "delivery_status": "unknown"
