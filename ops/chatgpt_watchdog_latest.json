@@ -2,12 +2,12 @@
   "schema": "fcews.chatgpt.watchdog.v1",
   "origin": "automation_unverified_schedule",
   "scheduled_for_utc": null,
-  "checked_at_utc": "2026-12-11T21:28:13Z",
+  "checked_at_utc": "2026-12-11T22:28:12Z",
   "operational_only": true,
   "authorizes_notification": false,
   "last_successful_scheduled_poll_utc": "2026-12-10T09:58:36.938579Z",
   "run_id": "48878981740",
-  "heartbeat_age_minutes": 2129.6010333333334,
+  "heartbeat_age_minutes": 2189.5843666666665,
   "natural_run_intervals": null,
   "natural_runs_observed": null,
   "full_poll_completed": false,
@@ -35,6 +35,13 @@
       "status": "verified_observation"
     },
     {
+      "id": "IORB",
+      "value": 4.15,
+      "observation_date": "2026-12-10",
+      "source_url": "https://fred.stlouisfed.org/series/IORB",
+      "status": "verified_observation"
+    },
+    {
       "id": "STLFSI4",
       "value": -0.4519,
       "observation_date": "2026-12-04",
@@ -57,20 +64,41 @@
     },
     {
       "id": "DGS10",
-      "value": 4.92,
-      "observation_date": "2026-12-09",
+      "value": 4.93,
+      "observation_date": "2026-12-10",
       "source_url": "https://fred.stlouisfed.org/series/DGS10",
       "status": "verified_observation"
     },
     {
+      "id": "DGS30",
+      "value": 5.3,
+      "observation_date": "2026-12-10",
+      "source_url": "https://fred.stlouisfed.org/series/DGS30",
+      "status": "verified_observation"
+    },
+    {
+      "id": "SP500",
+      "value": 7046.57,
+      "observation_date": "2026-12-10",
+      "source_url": "https://fred.stlouisfed.org/series/SP500",
+      "status": "verified_observation"
+    },
+    {
+      "id": "NASDAQCOM",
+      "value": 23334.34,
+      "observation_date": "2026-12-10",
+      "source_url": "https://fred.stlouisfed.org/series/NASDAQCOM",
+      "status": "verified_observation"
+    },
+    {
       "id": "VX_monthly",
-      "observation_date": "2026-12-09",
       "value": {
-        "front": 20.5477,
-        "second": 20.7967
+        "front": 23.2551,
+        "second": 22.6516
       },
+      "observation_date": "2026-12-11",
       "source_url": "https://www.cboe.com/markets/us/futures/market-statistics/settlement/futures/daily/",
-      "status": "verified_older_observation"
+      "status": "verified_observation"
     },
     {
       "id": "OFR_FSI",
@@ -81,16 +109,16 @@
   "coverage": "partial",
   "four_gate_review": "partial",
   "missing": [
-    "OFR current value",
-    "MOVE and current VIX term structure",
-    "BGCR/TGCR and IORB current independent check",
-    "Treasury liquidity and 30-year yield",
-    "equity drawdowns",
-    "global institutional contagion, private credit, CRE, energy and central bank emergency review",
-    "historical thresholds and delivery deduplication",
-    "verified natural run intervals"
+    "OFR value",
+    "MOVE and VIX index term structure",
+    "BGCR/TGCR unavailable",
+    "Treasury liquidity and dollar funding breadth",
+    "current equity drawdowns",
+    "institutional contagion, private credit, CRE, energy and central bank emergency comprehensive primary review",
+    "historical threshold verification and delivery deduplication",
+    "natural run history endpoint rejected"
   ],
   "decision": "unknown",
   "delivery_status": "unknown",
-  "assessment": "OAS, VIX and SOFR increased on Dec 10; historical independent dual-channel breach not established. No sufficient new qualifying event verified; incomplete coverage."
+  "assessment": "Dec 11 VX monthly inversion 0.6035 points; Dec 10 HY OAS 3.76%, SOFR equals IORB, equity decline. No independently established new qualifying dual-channel breach or contagion event; incomplete review."
 }
