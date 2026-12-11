@@ -2,12 +2,13 @@
   "schema": "fcews.chatgpt.watchdog.v1",
   "origin": "automation_unverified_schedule",
   "scheduled_for_utc": null,
-  "checked_at_utc": "2026-12-11T03:28:14Z",
+  "checked_at_utc": "2026-12-11T04:28:12Z",
   "operational_only": true,
   "authorizes_notification": false,
   "last_successful_scheduled_poll_utc": "2026-12-10T09:58:36.938579+00:00",
-  "run_id": "48632020551",
-  "heartbeat_age_minutes": 1049.6177,
+  "run_id": "48708883451",
+  "run_id_basis": "latest heartbeat failed collect, not last successful run",
+  "heartbeat_age_minutes": 1109.5843666666667,
   "natural_run_intervals": null,
   "coverage": "partial",
   "four_gate_review": "partial",
@@ -20,6 +21,13 @@
       "value": 3.65,
       "observation_date": "2026-12-09",
       "source_url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
+      "status": "verified"
+    },
+    {
+      "series": "VIXCLS",
+      "value": 20.73,
+      "observation_date": "2026-12-09",
+      "source_url": "https://fred.stlouisfed.org/series/VIXCLS",
       "status": "verified"
     },
     {
@@ -65,30 +73,6 @@
       "status": "verified"
     },
     {
-      "series": "VX monthly F1/F2",
-      "value": [
-        24.7949,
-        23.4098
-      ],
-      "observation_date": "2026-12-10",
-      "source_url": "https://www.cboe.com/markets/us/futures/market-statistics/settlement/futures/daily",
-      "status": "verified_backwardation"
-    },
-    {
-      "series": "VIX",
-      "value": 26.23,
-      "observation_date": "2026-12-10",
-      "source_url": "https://www.cboe.com/data/quotes/vix/multiple",
-      "status": "verified_delayed_16:15_ET"
-    },
-    {
-      "series": "VIX9D",
-      "value": 26.01,
-      "observation_date": "2026-12-10",
-      "source_url": "https://www.cboe.com/data/quotes/VIX9D/metrics",
-      "status": "verified_intraday_12:27_ET"
-    },
-    {
       "source_url": "https://www.financialresearch.gov/financial-stress-index/",
       "status": "value_not_verified"
     },
@@ -96,21 +80,16 @@
       "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a1.htm",
       "observation_date": "2026-12-09",
       "status": "verified_policy_rate_change_not_emergency"
-    },
-    {
-      "source_url": "https://www.federalreserve.gov/aboutthefed/boardmeetings/20261210open.htm",
-      "observation_date": "2026-12-10",
-      "status": "verified_regulatory_meeting"
     }
   ],
   "missing": [
-    "natural run intervals",
+    "natural run intervals and successful run ID",
     "OFR value",
     "MOVE",
-    "VIX3M",
-    "repo spreads and dollar funding after policy change",
+    "December 10 VIX and term structure",
+    "BGCR/TGCR and post-hike funding",
     "Treasury liquidity",
-    "equity drawdowns",
-    "comprehensive institutional contagion, private credit, CRE and energy review"
+    "official equity drawdowns",
+    "institutional contagion, private credit, CRE, energy and global emergency policy review"
   ]
 }
