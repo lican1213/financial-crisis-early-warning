@@ -2,12 +2,12 @@
   "schema": "fcews.chatgpt.watchdog.v1",
   "origin": "automation_unverified_schedule",
   "scheduled_for_utc": null,
-  "checked_at_utc": "2026-12-11T18:28:14Z",
+  "checked_at_utc": "2026-12-11T19:28:11Z",
   "operational_only": true,
   "authorizes_notification": false,
   "last_successful_scheduled_poll_utc": "2026-12-10T09:58:36.938579Z",
   "run_id": "48762035151",
-  "heartbeat_age_minutes": 1949.6177,
+  "heartbeat_age_minutes": 2009.5677,
   "natural_run_intervals": null,
   "full_poll_completed": false,
   "candidate_count": 0,
@@ -34,13 +34,6 @@
       "status": "verified_observation"
     },
     {
-      "id": "STLFSI4",
-      "value": -0.4519,
-      "observation_date": "2026-12-04",
-      "source_url": "https://fred.stlouisfed.org/series/STLFSI4",
-      "status": "verified_observation"
-    },
-    {
       "id": "NFCI",
       "value": -0.422,
       "observation_date": "2026-12-04",
@@ -52,6 +45,13 @@
       "value": -0.455,
       "observation_date": "2026-12-04",
       "source_url": "https://fred.stlouisfed.org/series/ANFCI",
+      "status": "verified_observation"
+    },
+    {
+      "id": "STLFSI4",
+      "value": -0.4519,
+      "observation_date": "2026-12-04",
+      "source_url": "https://fred.stlouisfed.org/series/STLFSI4",
       "status": "verified_observation"
     },
     {
@@ -86,8 +86,8 @@
       "id": "FOMC_IORB",
       "value": 4.15,
       "observation_date": "2026-12-10",
-      "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a1.htm",
-      "status": "verified_policy_rate; SOFR rise consistent with policy hike"
+      "source_url": "https://www.federalreserve.gov/monetarypolicy/files/monetary20261209a1.pdf",
+      "status": "verified_policy_rate"
     },
     {
       "id": "OFR_FSI",
@@ -95,27 +95,27 @@
       "status": "value_unavailable"
     },
     {
-      "id": "ECB_FSR",
-      "source_url": "https://www.ecb.europa.eu/press/financial-stability-publications/fsr/html/ecb.fsr202611~e03b919d36.en.html",
-      "status": "background_only"
+      "id": "CBOE_term",
+      "source_url": "https://www.cboe.com/tradable-products/vix/vix-historical-data/",
+      "status": "values_unavailable"
     },
     {
-      "id": "CBOE_term",
-      "source_url": "https://www.cboe.com/tradable-products/vix/vix-historical-data",
-      "status": "values_unavailable"
+      "id": "Fed_announcements",
+      "source_url": "https://www.federalreserve.gov/newsevents.htm",
+      "status": "reviewed_index_only"
     }
   ],
   "coverage": "partial",
   "four_gate_review": "partial",
   "missing": [
-    "OFR current value",
-    "MOVE, VX and VIX index term structure",
+    "OFR value",
+    "MOVE and volatility term structure",
     "BGCR/TGCR and dollar funding",
     "Treasury liquidity",
-    "full equity peak drawdowns",
-    "current institutional contagion, private credit, CRE and energy review",
+    "full equity drawdowns",
+    "institutional contagion, private credit, CRE and energy full review",
     "historical thresholds and delivery deduplication",
-    "natural run intervals: workflow endpoint rejected"
+    "natural run intervals"
   ],
   "decision": "unknown",
   "delivery_status": "unknown"
