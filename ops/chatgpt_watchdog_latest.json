@@ -2,12 +2,12 @@
   "schema": "fcews.chatgpt.watchdog.v1",
   "origin": "automation_unverified_schedule",
   "scheduled_for_utc": null,
-  "checked_at_utc": "2026-12-11T06:28:12Z",
+  "checked_at_utc": "2026-12-11T07:28:12Z",
   "operational_only": true,
   "authorizes_notification": false,
   "last_successful_scheduled_poll_utc": "2026-12-10T09:58:36.938579Z",
   "run_id": "48708883451",
-  "heartbeat_age_minutes": 1230,
+  "heartbeat_age_minutes": 1290,
   "natural_run_intervals": null,
   "full_poll_completed": false,
   "candidate_count": 0,
@@ -41,6 +41,20 @@
       "status": "verified_observation"
     },
     {
+      "id": "DGS30",
+      "value": 5.31,
+      "observation_date": "2026-12-09",
+      "source_url": "https://fred.stlouisfed.org/series/DGS30",
+      "status": "verified_observation"
+    },
+    {
+      "id": "SP500",
+      "value": 7258.07,
+      "observation_date": "2026-12-09",
+      "source_url": "https://fred.stlouisfed.org/series/SP500",
+      "status": "verified_observation"
+    },
+    {
       "id": "STLFSI4",
       "value": -0.4519,
       "observation_date": "2026-12-04",
@@ -62,22 +76,33 @@
       "status": "verified_observation"
     },
     {
+      "id": "NASDAQCOM",
+      "value": 23334.34,
+      "observation_date": "2026-12-10",
+      "source_url": "https://fred.stlouisfed.org/series/NASDAQCOM",
+      "status": "verified_observation"
+    },
+    {
       "id": "FOMC",
       "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a1.htm",
       "observation_date": "2026-12-09",
-      "status": "verified_policy_announcement",
-      "value": "IORB 4.15% effective Dec 10"
-    },
-    {
-      "id": "OFR_FSI",
-      "source_url": "https://www.financialresearch.gov/financial-stress-index/",
-      "status": "page_read_value_unavailable"
+      "value": "IORB 4.15% effective Dec 10",
+      "status": "verified_policy_announcement"
     },
     {
       "id": "FSOC",
       "source_url": "https://home.treasury.gov/system/files/261/FSOC_20261210_Readout.pdf",
-      "observation_date": "2026-12-10",
       "status": "partial_read"
+    },
+    {
+      "id": "OFR_FSI",
+      "source_url": "https://www.financialresearch.gov/financial-stress-index/",
+      "status": "value_unavailable"
+    },
+    {
+      "id": "CBOE",
+      "source_url": "https://www.cboe.com/tradable_products/vix/vix_historical_data/",
+      "status": "page_read_term_values_unavailable"
     }
   ],
   "coverage": "partial",
@@ -86,12 +111,12 @@
     "OFR FSI value",
     "MOVE",
     "volatility term structure",
-    "repo spreads and dollar funding",
-    "Treasury liquidity and 30-year yield",
-    "equity drawdowns",
-    "full institutional contagion, private credit, CRE, energy and international central bank review",
+    "BGCR/TGCR and dollar funding",
+    "Treasury liquidity",
+    "full equity drawdowns",
+    "FDIC access and comprehensive institutional contagion/private credit/CRE/energy/global central bank review",
     "natural run intervals",
-    "historical gate thresholds and delivery deduplication"
+    "historical thresholds and delivery deduplication"
   ],
   "decision": "unknown",
   "delivery_status": "unknown"
