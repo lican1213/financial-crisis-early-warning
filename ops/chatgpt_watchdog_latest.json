@@ -2,13 +2,13 @@
   "schema": "fcews.chatgpt.watchdog.v1",
   "origin": "automation_unverified_schedule",
   "scheduled_for_utc": null,
-  "checked_at_utc": "2026-12-12T07:28:16Z",
+  "checked_at_utc": "2026-12-12T09:28:12Z",
   "operational_only": true,
   "authorizes_notification": false,
   "github": {
     "last_successful_scheduled_poll_utc": "2026-12-10T09:58:36.938579+00:00",
     "run_id": "48929480310",
-    "heartbeat_age_minutes": 2730,
+    "heartbeat_age_minutes": 2850,
     "full_poll_completed": false,
     "natural_run_intervals": null,
     "candidate_count": 0
@@ -43,10 +43,10 @@
       "status": "verified_observation"
     },
     {
-      "id": "STLFSI4",
-      "observation_date": "2026-12-04",
-      "value": -0.4519,
-      "source_url": "https://fred.stlouisfed.org/series/STLFSI4",
+      "id": "DGS30",
+      "observation_date": "2026-12-10",
+      "value": 5.3,
+      "source_url": "https://fred.stlouisfed.org/series/DGS30",
       "status": "verified_observation"
     },
     {
@@ -62,17 +62,62 @@
       "value": -0.455,
       "source_url": "https://fred.stlouisfed.org/series/ANFCI",
       "status": "verified_observation"
+    },
+    {
+      "id": "STLFSI4",
+      "observation_date": "2026-12-04",
+      "value": -0.4519,
+      "source_url": "https://fred.stlouisfed.org/series/STLFSI4",
+      "status": "verified_observation"
+    },
+    {
+      "id": "SP500",
+      "observation_date": "2026-12-11",
+      "value": 7066.17,
+      "source_url": "https://fred.stlouisfed.org/series/SP500",
+      "status": "verified_observation"
+    },
+    {
+      "id": "NASDAQCOM",
+      "observation_date": "2026-12-11",
+      "value": 23587.96,
+      "source_url": "https://fred.stlouisfed.org/series/NASDAQCOM",
+      "status": "verified_observation"
+    },
+    {
+      "id": "Fed policy",
+      "observation_date": "2026-12-10",
+      "value": 4.15,
+      "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a1.htm",
+      "status": "verified IORB; SOFR increase consistent with policy adjustment"
+    },
+    {
+      "id": "Principal recordkeeper outage",
+      "observation_date": "2026-12-11",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/101199/000010119926000073/exhibit991toformblackout.htm",
+      "status": "verified plan access disruption; cross-market contagion not established"
+    },
+    {
+      "id": "OFR FSI",
+      "source_url": "https://www.financialresearch.gov/financial-stress-index/",
+      "status": "page read; current value unavailable"
+    },
+    {
+      "id": "Cboe futures",
+      "observation_date": "2026-12-11",
+      "source_url": "https://www.cboe.com/markets/us/futures/market-statistics/daily/futures",
+      "status": "volume read; settlement curve unavailable"
     }
   ],
   "coverage": "partial",
   "four_gate_review": "partial",
   "missing": [
-    "OFR FSI current value",
-    "MOVE and volatility term structure",
-    "repo spreads and policy rate adjustment",
-    "dollar funding",
-    "Treasury liquidity and equity drawdowns",
-    "institutional contagion, private credit, CRE, energy and emergency policy comprehensive verification",
+    "OFR current value",
+    "MOVE and settlement curve",
+    "BGCR/TGCR and dollar funding",
+    "Treasury liquidity",
+    "full equity peak drawdowns",
+    "comprehensive institutional contagion, private credit, CRE and energy verification",
     "natural run history",
     "historical threshold alignment"
   ],
