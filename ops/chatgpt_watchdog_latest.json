@@ -2,13 +2,13 @@
   "schema": "fcews.chatgpt.watchdog.v1",
   "origin": "automation_unverified_schedule",
   "scheduled_for_utc": null,
-  "checked_at_utc": "2026-12-12T12:28:12Z",
+  "checked_at_utc": "2026-12-12T13:28:12Z",
   "operational_only": true,
   "authorizes_notification": false,
   "last_successful_scheduled_poll_utc": "2026-12-10T09:58:36.938579Z",
   "run_id": "48968891460",
-  "heartbeat_age_minutes": 57.93711666666667,
-  "last_success_age_minutes": 3029.5843666666665,
+  "heartbeat_age_minutes": 117.93711666666667,
+  "last_success_age_minutes": 3089.5843666666665,
   "natural_run_intervals": null,
   "full_poll_completed": false,
   "coverage": "partial",
@@ -18,62 +18,69 @@
   "evidence": [
     {
       "channel": "BAMLH0A0HYM2",
+      "value": 3.76,
       "url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
       "observation_date": "2026-12-10",
-      "value": 3.76,
       "status": "verified_observation"
     },
     {
       "channel": "VIXCLS",
+      "value": 26.23,
       "url": "https://fred.stlouisfed.org/series/VIXCLS",
       "observation_date": "2026-12-10",
-      "value": 26.23,
       "status": "verified_observation"
     },
     {
       "channel": "SOFR",
+      "value": 4.15,
       "url": "https://fred.stlouisfed.org/series/SOFR",
       "observation_date": "2026-12-10",
-      "value": 4.15,
       "status": "verified_observation"
     },
     {
       "channel": "DGS10",
+      "value": 4.93,
       "url": "https://fred.stlouisfed.org/series/DGS10",
       "observation_date": "2026-12-10",
-      "value": 4.93,
+      "status": "verified_observation"
+    },
+    {
+      "channel": "DGS30",
+      "value": 5.3,
+      "url": "https://fred.stlouisfed.org/series/DGS30",
+      "observation_date": "2026-12-10",
       "status": "verified_observation"
     },
     {
       "channel": "STLFSI4",
+      "value": -0.4519,
       "url": "https://fred.stlouisfed.org/series/STLFSI4",
       "observation_date": "2026-12-04",
-      "value": -0.4519,
       "status": "verified_observation"
     },
     {
       "channel": "NFCI",
+      "value": -0.422,
       "url": "https://fred.stlouisfed.org/series/NFCI",
       "observation_date": "2026-12-04",
-      "value": -0.422,
       "status": "verified_observation"
     },
     {
       "channel": "ANFCI",
+      "value": -0.455,
       "url": "https://fred.stlouisfed.org/series/ANFCI",
       "observation_date": "2026-12-04",
-      "value": -0.455,
       "status": "verified_observation"
     }
   ],
   "missing": [
-    "OFR FSI numeric observation",
-    "MOVE and current volatility term structure",
-    "policy-adjusted repo spreads and dollar funding",
-    "Treasury liquidity and 30-year yield",
-    "equity drawdown",
-    "institutional contagion, sovereign, private credit, CRE, energy and emergency measures comprehensive verification",
-    "natural run history and historical threshold/delivery dedup"
+    "OFR FSI current numeric observation",
+    "MOVE and volatility term structure",
+    "repo spreads and dollar funding",
+    "Treasury liquidity",
+    "equity drawdowns",
+    "institutional contagion, sovereign events, private credit, CRE, energy and emergency measures",
+    "natural run history and historical thresholds/dedup"
   ],
-  "notes": "Feed candidate_count=0; technical green not comparable. Heartbeat natural attempt 1, collect failure. OFR FSI methodology page and annual report listing read, no current numeric FSI. Credit, volatility and SOFR rose on Dec 10; no independently sufficient positive gate evidence in reviewed subset. Missing channels not classified normal."
+  "notes": "Feed zero candidates; natural attempt 1 collect failed. OFR FSI and Cboe historical landing pages read without current numeric observations. NY Fed SOFR and repo pages consulted. Credit, VIX and SOFR rose Dec 10, but no sufficient independently verified gate evidence. Workflow run history endpoint rejected."
 }
