@@ -2,113 +2,92 @@
   "schema": "fcews.chatgpt.watchdog.v1",
   "origin": "automation_unverified_schedule",
   "scheduled_for_utc": null,
-  "checked_at_utc": "2026-12-12T16:28:12Z",
+  "checked_at_utc": "2026-12-12T19:28:11Z",
   "operational_only": true,
   "authorizes_notification": false,
-  "last_successful_scheduled_poll_utc": "2026-12-10T09:58:36.938579Z",
+  "last_successful_scheduled_poll_utc": "2026-12-10T09:58:36.938579+00:00",
   "run_id": "48968891460",
-  "heartbeat_age_minutes": 297.93711666666667,
-  "last_success_age_minutes": 3269.5843666666665,
+  "heartbeat_age_minutes": 478,
+  "last_success_age_minutes": 3450,
   "natural_run_intervals": null,
-  "full_poll_completed": false,
   "coverage": "partial",
   "four_gate_review": "partial",
   "decision": "unknown",
   "delivery_status": "unknown",
   "evidence": [
     {
-      "channel": "BAMLH0A0HYM2",
-      "value": 3.76,
-      "observation_date": "2026-12-10",
-      "url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
-      "status": "verified_observation"
+      "channel": "volatility",
+      "source_url": "https://www.cboe.com/tradable-products/vix/?trk=article-ssr-frontend-pulse_little-text-block",
+      "observation_date": "2026-12-11",
+      "value": 23.25,
+      "status": "observed"
     },
     {
-      "channel": "SOFR",
+      "channel": "volatility_futures",
+      "source_url": "https://www.cboe.com/markets/us/futures/market-statistics/settlement/futures/daily",
+      "observation_date": "2026-12-11",
+      "front": 23.2551,
+      "second": 22.6516,
+      "status": "observed_backwardation"
+    },
+    {
+      "channel": "funding",
+      "source_url": "https://fred.stlouisfed.org/series/SOFR",
+      "observation_date": "2026-12-10",
       "value": 4.15,
-      "observation_date": "2026-12-10",
-      "url": "https://fred.stlouisfed.org/series/SOFR",
-      "status": "verified_observation"
+      "status": "observed_increase"
     },
     {
-      "channel": "STLFSI4",
-      "value": -0.4519,
+      "channel": "composite",
+      "source_url": "https://fred.stlouisfed.org/series/NFCI",
       "observation_date": "2026-12-04",
-      "url": "https://fred.stlouisfed.org/series/STLFSI4",
-      "status": "verified_observation"
-    },
-    {
-      "channel": "NFCI",
       "value": -0.422,
-      "observation_date": "2026-12-04",
-      "url": "https://fred.stlouisfed.org/series/NFCI",
-      "status": "verified_observation"
+      "status": "observed"
     },
     {
-      "channel": "ANFCI",
+      "channel": "composite",
+      "source_url": "https://fred.stlouisfed.org/series/ANFCI",
+      "observation_date": "2026-12-04",
       "value": -0.455,
-      "observation_date": "2026-12-04",
-      "url": "https://fred.stlouisfed.org/series/ANFCI",
-      "status": "verified_observation"
+      "status": "observed"
     },
     {
-      "channel": "DGS10",
+      "channel": "sovereign",
+      "source_url": "https://fred.stlouisfed.org/series/DGS10",
+      "observation_date": "2026-12-10",
       "value": 4.93,
-      "observation_date": "2026-12-10",
-      "url": "https://fred.stlouisfed.org/series/DGS10",
-      "status": "verified_observation"
+      "status": "observed"
     },
     {
-      "channel": "DGS30",
+      "channel": "sovereign",
+      "source_url": "https://fred.stlouisfed.org/series/DGS30",
+      "observation_date": "2026-12-10",
       "value": 5.3,
-      "observation_date": "2026-12-10",
-      "url": "https://fred.stlouisfed.org/series/DGS30",
-      "status": "verified_observation"
+      "status": "observed"
     },
     {
-      "channel": "SP500",
+      "channel": "equity",
+      "source_url": "https://fred.stlouisfed.org/series/SP500",
+      "observation_date": "2026-12-11",
       "value": 7066.17,
-      "observation_date": "2026-12-11",
-      "url": "https://fred.stlouisfed.org/series/SP500",
-      "status": "verified_observation"
+      "status": "observed"
     },
     {
-      "channel": "NASDAQCOM",
-      "value": 23587.96,
-      "observation_date": "2026-12-11",
-      "url": "https://fred.stlouisfed.org/series/NASDAQCOM",
-      "status": "verified_observation"
-    },
-    {
-      "channel": "VX monthly futures",
-      "observation_date": "2026-12-11",
-      "value": {
-        "front": 23.2551,
-        "second": 22.6516,
-        "second_minus_front": -0.6035
-      },
-      "url": "https://www.cboe.com/markets/us/futures/market-statistics/settlement/futures/daily",
-      "status": "verified_inversion_narrowed"
-    },
-    {
-      "channel": "OFR FSI",
-      "url": "https://www.financialresearch.gov/financial-stress-index/",
-      "status": "current_value_unavailable"
-    },
-    {
-      "channel": "NYFed repo",
-      "url": "https://www.newyorkfed.org/markets/data-hub",
-      "status": "stale_page"
+      "channel": "institutions",
+      "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/2026-press.htm",
+      "status": "partial_review"
     }
   ],
   "missing": [
-    "OFR current value",
-    "MOVE and closing spot volatility index term structure",
-    "current repo spreads and dollar funding",
+    "credit current value",
+    "OFR FSI current value",
+    "STLFSI4 current value",
+    "MOVE",
+    "repo spreads and policy alignment",
     "Treasury liquidity",
-    "equity peak drawdowns",
-    "current institutional contagion, sovereign events, private credit, CRE, energy and emergency measures",
-    "natural run history (API rejected), historical thresholds and delivery dedup"
-  ],
-  "notes": "Feed zero candidates, degraded; heartbeat natural attempt 1 collect failed. SOFR rose 24bp on Dec 10, HY OAS widened 11bp; VX inversion narrowed Dec 11. No sufficient positive four-gate evidence; incomplete coverage means unknown. Time is supplied run-start UTC, not verified completion time."
+    "NASDAQ and equity drawdown",
+    "global institutional contagion, private credit, CRE, energy",
+    "natural run intervals",
+    "historical threshold and delivery comparison"
+  ]
 }
