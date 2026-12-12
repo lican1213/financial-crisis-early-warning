@@ -2,15 +2,15 @@
   "schema": "fcews.chatgpt.watchdog.v1",
   "origin": "automation_unverified_schedule",
   "scheduled_for_utc": null,
-  "checked_at_utc": "2026-12-12T05:28:12Z",
+  "checked_at_utc": "2026-12-12T06:28:14Z",
   "operational_only": true,
   "authorizes_notification": false,
   "github": {
     "last_successful_natural_schedule_utc": "2026-12-10T09:58:36.938579Z",
     "run_id": "48929480310",
-    "run_id_note": "latest failed collect attempt, not last successful run",
-    "heartbeat_age_minutes": 74.6,
-    "last_success_age_minutes": 2610,
+    "run_id_note": "failed collect attempt",
+    "heartbeat_age_minutes": 134.7,
+    "last_success_age_minutes": 2670,
     "full_poll_completed": false,
     "natural_run_intervals": null,
     "continuous_24h": null,
@@ -26,35 +26,21 @@
       "url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
       "date": "2026-12-10",
       "value": 3.76,
-      "status": "read_widening_not_confirmed_breach"
+      "status": "widening_not_confirmed_breach"
     },
     {
       "channel": "volatility",
       "url": "https://fred.stlouisfed.org/series/VIXCLS",
       "date": "2026-12-10",
       "value": 26.23,
-      "status": "read_elevated"
-    },
-    {
-      "channel": "volatility",
-      "url": "https://www.cboe.com/markets/us/futures/market-statistics/settlement/futures/daily",
-      "date": "2026-12-11",
-      "front": 23.2551,
-      "second": 22.6516,
-      "status": "backwardation_narrowing"
+      "status": "elevated"
     },
     {
       "channel": "funding",
       "url": "https://fred.stlouisfed.org/series/SOFR",
       "date": "2026-12-10",
       "value": 4.15,
-      "status": "read_policy_adjustment"
-    },
-    {
-      "channel": "policy",
-      "url": "https://www.newyorkfed.org/medialibrary/media/markets/fomc-statement-20261209.pdf",
-      "date": "2026-12-09",
-      "status": "policy_rate_increase_not_emergency"
+      "status": "consistent_with_policy_adjustment"
     },
     {
       "channel": "sovereign",
@@ -64,25 +50,32 @@
       "status": "read"
     },
     {
-      "channel": "composite",
-      "url": "https://fred.stlouisfed.org/series/NFCI",
-      "date": "2026-12-04",
-      "value": -0.422,
+      "channel": "sovereign",
+      "url": "https://fred.stlouisfed.org/series/DGS30",
+      "date": "2026-12-10",
+      "value": 5.3,
       "status": "read"
     },
     {
       "channel": "composite",
-      "url": "https://fred.stlouisfed.org/series/ANFCI/",
-      "date": "2026-11-27",
-      "value": -0.428,
-      "status": "stale"
+      "url": "https://fred.stlouisfed.org/series/NFCI",
+      "date": "2026-12-04",
+      "value": -0.422,
+      "status": "below_average"
     },
     {
       "channel": "composite",
-      "url": "https://fred.stlouisfed.org/graph/?graph_id=1291976",
-      "date": "2026-11-27",
-      "value": -0.143,
-      "status": "stale"
+      "url": "https://fred.stlouisfed.org/series/ANFCI",
+      "date": "2026-12-04",
+      "value": -0.455,
+      "status": "below_average"
+    },
+    {
+      "channel": "composite",
+      "url": "https://fred.stlouisfed.org/series/STLFSI4",
+      "date": "2026-12-04",
+      "value": -0.4519,
+      "status": "below_average"
     },
     {
       "channel": "composite",
@@ -90,29 +83,32 @@
       "status": "page_read_value_unavailable"
     },
     {
-      "channel": "institution",
-      "url": "https://www.federalreserve.gov/supervisionreg/srletters/SR2611.htm",
-      "date": "2026-12-11",
-      "status": "regulatory_extension_not_crisis_event"
+      "channel": "volatility",
+      "url": "https://www.cboe.com/tradable-products/vix/term-structure",
+      "status": "page_read_values_unavailable"
+    },
+    {
+      "channel": "policy",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a1.htm",
+      "date": "2026-12-09",
+      "status": "policy_adjustment_not_emergency"
     },
     {
       "channel": "institution",
-      "url": "https://occ.treas.gov/news-issuances/news-releases/2026/nr-occ-2026-106.html",
-      "date": "2026-11-27",
-      "status": "historical_bank_failure_no_new_contagion_verified"
+      "url": "https://www.federalreserve.gov/newsevents/speech/cook20261211a.htm",
+      "date": "2026-12-11",
+      "status": "Fed governor describes resilience despite volatility; not exhaustive event review"
     }
   ],
   "missing": [
-    "current OFR FSI value",
-    "current STLFSI4 and ANFCI",
-    "MOVE",
-    "VIX9D/VIX3M",
+    "OFR FSI value",
+    "MOVE and current volatility term structure values",
     "BGCR/TGCR and dollar funding",
-    "30-year yield and Treasury liquidity",
+    "Treasury liquidity",
     "official equity drawdowns",
     "comprehensive global institution/payment/private credit/CRE/energy review",
     "natural run intervals",
-    "historical user delivery and comparable risk rating"
+    "historical delivery and comparable rating"
   ],
-  "notes": "No sufficient new positive gate evidence in reviewed subset; incomplete review is not a normal-market finding. Workflow run listing request failed."
+  "notes": "No sufficient new positive gate evidence in reviewed subset. Workflow listing rejected; incomplete review does not establish normality."
 }
