@@ -2,113 +2,80 @@
   "schema": "fcews.chatgpt.watchdog.v1",
   "origin": "automation_unverified_schedule",
   "scheduled_for_utc": null,
-  "checked_at_utc": "2026-12-12T06:28:14Z",
+  "checked_at_utc": "2026-12-12T07:28:16Z",
   "operational_only": true,
   "authorizes_notification": false,
   "github": {
-    "last_successful_natural_schedule_utc": "2026-12-10T09:58:36.938579Z",
+    "last_successful_scheduled_poll_utc": "2026-12-10T09:58:36.938579+00:00",
     "run_id": "48929480310",
-    "run_id_note": "failed collect attempt",
-    "heartbeat_age_minutes": 134.7,
-    "last_success_age_minutes": 2670,
+    "heartbeat_age_minutes": 2730,
     "full_poll_completed": false,
     "natural_run_intervals": null,
-    "continuous_24h": null,
     "candidate_count": 0
   },
-  "coverage": "partial",
-  "four_gate_review": "partial",
-  "decision": "unknown",
-  "delivery_status": "unknown",
   "official_evidence": [
     {
-      "channel": "credit",
-      "url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
-      "date": "2026-12-10",
+      "id": "BAMLH0A0HYM2",
+      "observation_date": "2026-12-10",
       "value": 3.76,
-      "status": "widening_not_confirmed_breach"
+      "source_url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
+      "status": "verified_observation"
     },
     {
-      "channel": "volatility",
-      "url": "https://fred.stlouisfed.org/series/VIXCLS",
-      "date": "2026-12-10",
+      "id": "VIXCLS",
+      "observation_date": "2026-12-10",
       "value": 26.23,
-      "status": "elevated"
+      "source_url": "https://fred.stlouisfed.org/series/VIXCLS",
+      "status": "verified_observation"
     },
     {
-      "channel": "funding",
-      "url": "https://fred.stlouisfed.org/series/SOFR",
-      "date": "2026-12-10",
+      "id": "SOFR",
+      "observation_date": "2026-12-10",
       "value": 4.15,
-      "status": "consistent_with_policy_adjustment"
+      "source_url": "https://fred.stlouisfed.org/series/SOFR",
+      "status": "verified_observation"
     },
     {
-      "channel": "sovereign",
-      "url": "https://fred.stlouisfed.org/series/DGS10",
-      "date": "2026-12-10",
+      "id": "DGS10",
+      "observation_date": "2026-12-10",
       "value": 4.93,
-      "status": "read"
+      "source_url": "https://fred.stlouisfed.org/series/DGS10",
+      "status": "verified_observation"
     },
     {
-      "channel": "sovereign",
-      "url": "https://fred.stlouisfed.org/series/DGS30",
-      "date": "2026-12-10",
-      "value": 5.3,
-      "status": "read"
-    },
-    {
-      "channel": "composite",
-      "url": "https://fred.stlouisfed.org/series/NFCI",
-      "date": "2026-12-04",
-      "value": -0.422,
-      "status": "below_average"
-    },
-    {
-      "channel": "composite",
-      "url": "https://fred.stlouisfed.org/series/ANFCI",
-      "date": "2026-12-04",
-      "value": -0.455,
-      "status": "below_average"
-    },
-    {
-      "channel": "composite",
-      "url": "https://fred.stlouisfed.org/series/STLFSI4",
-      "date": "2026-12-04",
+      "id": "STLFSI4",
+      "observation_date": "2026-12-04",
       "value": -0.4519,
-      "status": "below_average"
+      "source_url": "https://fred.stlouisfed.org/series/STLFSI4",
+      "status": "verified_observation"
     },
     {
-      "channel": "composite",
-      "url": "https://www.financialresearch.gov/financial-stress-index/",
-      "status": "page_read_value_unavailable"
+      "id": "NFCI",
+      "observation_date": "2026-12-04",
+      "value": -0.422,
+      "source_url": "https://fred.stlouisfed.org/series/NFCI",
+      "status": "verified_observation"
     },
     {
-      "channel": "volatility",
-      "url": "https://www.cboe.com/tradable-products/vix/term-structure",
-      "status": "page_read_values_unavailable"
-    },
-    {
-      "channel": "policy",
-      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a1.htm",
-      "date": "2026-12-09",
-      "status": "policy_adjustment_not_emergency"
-    },
-    {
-      "channel": "institution",
-      "url": "https://www.federalreserve.gov/newsevents/speech/cook20261211a.htm",
-      "date": "2026-12-11",
-      "status": "Fed governor describes resilience despite volatility; not exhaustive event review"
+      "id": "ANFCI",
+      "observation_date": "2026-12-04",
+      "value": -0.455,
+      "source_url": "https://fred.stlouisfed.org/series/ANFCI",
+      "status": "verified_observation"
     }
   ],
+  "coverage": "partial",
+  "four_gate_review": "partial",
   "missing": [
-    "OFR FSI value",
-    "MOVE and current volatility term structure values",
-    "BGCR/TGCR and dollar funding",
-    "Treasury liquidity",
-    "official equity drawdowns",
-    "comprehensive global institution/payment/private credit/CRE/energy review",
-    "natural run intervals",
-    "historical delivery and comparable rating"
+    "OFR FSI current value",
+    "MOVE and volatility term structure",
+    "repo spreads and policy rate adjustment",
+    "dollar funding",
+    "Treasury liquidity and equity drawdowns",
+    "institutional contagion, private credit, CRE, energy and emergency policy comprehensive verification",
+    "natural run history",
+    "historical threshold alignment"
   ],
-  "notes": "No sufficient new positive gate evidence in reviewed subset. Workflow listing rejected; incomplete review does not establish normality."
+  "decision": "unknown",
+  "delivery_status": "unknown"
 }
