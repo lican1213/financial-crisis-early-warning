@@ -2,17 +2,17 @@
   "schema": "fcews.chatgpt.watchdog.v1",
   "origin": "automation_unverified_schedule",
   "scheduled_for_utc": null,
-  "checked_at_utc": "2026-12-12T00:28:13Z",
+  "checked_at_utc": "2026-12-12T01:28:11Z",
   "operational_only": true,
   "authorizes_notification": false,
   "github": {
     "last_successful_scheduled_poll_utc": "2026-12-10T09:58:36.938579Z",
     "run_id": "48878981740",
-    "run_id_basis": "latest failed collection heartbeat",
-    "heartbeat_age_minutes": 183,
-    "last_success_age_minutes": 2310,
-    "natural_run_intervals": null,
+    "heartbeat_recorded_at_utc": "2026-12-11T21:25:33.703753Z",
+    "heartbeat_age_minutes": 242.62161666666665,
+    "last_success_age_minutes": 2369.5677,
     "full_poll_completed": false,
+    "natural_run_intervals": null,
     "candidate_count": 0
   },
   "official_evidence": [
@@ -31,10 +31,17 @@
       "status": "verified_observation"
     },
     {
-      "id": "SOFR",
-      "value": 4.15,
+      "id": "DGS10",
+      "value": 4.93,
       "observation_date": "2026-12-10",
-      "source_url": "https://fred.stlouisfed.org/series/SOFR",
+      "source_url": "https://fred.stlouisfed.org/series/DGS10",
+      "status": "verified_observation"
+    },
+    {
+      "id": "DGS30",
+      "value": 5.3,
+      "observation_date": "2026-12-10",
+      "source_url": "https://fred.stlouisfed.org/series/DGS30",
       "status": "verified_observation"
     },
     {
@@ -59,20 +66,6 @@
       "status": "verified_observation"
     },
     {
-      "id": "DGS10",
-      "value": 4.93,
-      "observation_date": "2026-12-10",
-      "source_url": "https://fred.stlouisfed.org/series/DGS10",
-      "status": "verified_observation"
-    },
-    {
-      "id": "DGS30",
-      "value": 5.3,
-      "observation_date": "2026-12-10",
-      "source_url": "https://fred.stlouisfed.org/series/DGS30",
-      "status": "verified_observation"
-    },
-    {
       "id": "SP500",
       "value": 7046.57,
       "observation_date": "2026-12-10",
@@ -87,47 +80,61 @@
       "status": "verified_observation"
     },
     {
-      "id": "FOMC",
-      "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a1.htm?v=2",
-      "observation_date": "2026-12-10",
+      "id": "SOFR",
       "value": 4.15,
-      "status": "verified_IORB_policy_increase_SOFR_move_consistent_with_policy"
+      "observation_date": "2026-12-10",
+      "source_url": "https://markets.newyorkfed.org/api/rates/secured/all/latest.json",
+      "status": "verified_observation"
+    },
+    {
+      "id": "TGCR",
+      "value": 4.13,
+      "observation_date": "2026-12-10",
+      "source_url": "https://markets.newyorkfed.org/api/rates/secured/all/latest.json",
+      "status": "verified_observation"
+    },
+    {
+      "id": "BGCR",
+      "value": 4.13,
+      "observation_date": "2026-12-10",
+      "source_url": "https://markets.newyorkfed.org/api/rates/secured/all/latest.json",
+      "status": "verified_observation"
+    },
+    {
+      "id": "VX_monthly",
+      "observation_date": "2026-12-11",
+      "front": 23.2551,
+      "second": 22.6516,
+      "source_url": "https://www.cboe.com/markets/us/futures/market-statistics/settlement/futures/daily",
+      "status": "verified_backwardation"
+    },
+    {
+      "id": "FSOC",
+      "publication_date": "2026-12-10",
+      "source_url": "https://www.treas.gov/news/press-releases/sb0710/",
+      "status": "reviewed_resilience_and_vulnerabilities_not_new_contagion"
     },
     {
       "id": "OFR_FSI",
       "source_url": "https://www.financialresearch.gov/financial-stress-index/",
-      "status": "page_read_value_unavailable"
-    },
-    {
-      "id": "VIX_term",
-      "source_url": "https://www.cboe.com/tradable-products/vix/term-structure",
-      "status": "page_read_value_unavailable"
-    },
-    {
-      "id": "NYFed_operations",
-      "source_url": "https://www.newyorkfed.org/markets/data-hub/",
-      "status": "partial"
-    },
-    {
-      "id": "RMP",
-      "source_url": "https://www.newyorkfed.org/markets/domestic-market-operations/monetary-policy-implementation/treasury-securities/treasury-securities-operational-details",
-      "status": "official_page_does_not_yet_confirm_reported_new_amount"
+      "status": "current_value_unavailable"
     }
   ],
   "coverage": "partial",
   "four_gate_review": "partial",
   "missing": [
-    "natural run history API rejected",
-    "OFR FSI value",
+    "OFR current value",
     "MOVE",
-    "VIX term values",
-    "BGCR/TGCR",
-    "dollar funding and Treasury liquidity",
-    "latest Dec 11 equity closes and peak drawdowns",
-    "institutional contagion including bank fund sovereign payments private credit CRE energy and global central bank announcements not comprehensively verified",
-    "historical threshold and alert dedup review incomplete"
+    "VIX9D/VIX3M",
+    "December 11 spot equity closes and peak drawdowns",
+    "dollar funding beyond repo",
+    "Treasury liquidity",
+    "global institution/payment/sovereign event coverage",
+    "energy disruptions",
+    "central bank emergency actions comprehensive review",
+    "natural run intervals",
+    "historical threshold and delivery comparison"
   ],
   "decision": "unknown",
-  "delivery_status": "unknown",
-  "assessment": "Dec 10 equity declines and VIX increase indicate market pressure; SOFR increase tracks IORB increase, not independently established funding stress. No independently sufficient new four-gate positive evidence obtained."
+  "delivery_status": "unknown"
 }
