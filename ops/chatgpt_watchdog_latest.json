@@ -2,13 +2,13 @@
   "schema": "fcews.chatgpt.watchdog.v1",
   "origin": "automation_unverified_schedule",
   "scheduled_for_utc": null,
-  "checked_at_utc": "2026-12-12T13:28:12Z",
+  "checked_at_utc": "2026-12-12T14:28:13Z",
   "operational_only": true,
   "authorizes_notification": false,
   "last_successful_scheduled_poll_utc": "2026-12-10T09:58:36.938579Z",
   "run_id": "48968891460",
-  "heartbeat_age_minutes": 117.93711666666667,
-  "last_success_age_minutes": 3089.5843666666665,
+  "heartbeat_age_minutes": 177.95378333333332,
+  "last_success_age_minutes": 3149.6010333333334,
   "natural_run_intervals": null,
   "full_poll_completed": false,
   "coverage": "partial",
@@ -45,13 +45,6 @@
       "status": "verified_observation"
     },
     {
-      "channel": "DGS30",
-      "value": 5.3,
-      "url": "https://fred.stlouisfed.org/series/DGS30",
-      "observation_date": "2026-12-10",
-      "status": "verified_observation"
-    },
-    {
       "channel": "STLFSI4",
       "value": -0.4519,
       "url": "https://fred.stlouisfed.org/series/STLFSI4",
@@ -71,6 +64,33 @@
       "url": "https://fred.stlouisfed.org/series/ANFCI",
       "observation_date": "2026-12-04",
       "status": "verified_observation"
+    },
+    {
+      "channel": "FOMC",
+      "url": "https://www.newyorkfed.org/medialibrary/media/markets/fomc-statement-20261209.pdf",
+      "observation_date": "2026-12-09",
+      "status": "verified_policy_announcement",
+      "note": "Target 4–4.25%, IORB 4.15%, effective Dec 10; SOFR rise consistent with policy change."
+    },
+    {
+      "channel": "ECB stability review",
+      "url": "https://www.ecb.europa.eu/press/financial-stability-publications/fsr/html/ecb.fsr202611~e03b919d36.en.html",
+      "status": "background_only"
+    },
+    {
+      "channel": "OFR FSI",
+      "url": "https://www.financialresearch.gov/financial-stress-index/",
+      "status": "current_value_unavailable"
+    },
+    {
+      "channel": "Cboe term structure",
+      "url": "https://www.cboe.com/tradable-products/vix/term-structure",
+      "status": "current_value_unavailable"
+    },
+    {
+      "channel": "repo",
+      "url": "https://www.newyorkfed.org/markets/data-hub/",
+      "status": "partial_dashboard_no_current_rates"
     }
   ],
   "missing": [
@@ -80,7 +100,8 @@
     "Treasury liquidity",
     "equity drawdowns",
     "institutional contagion, sovereign events, private credit, CRE, energy and emergency measures",
-    "natural run history and historical thresholds/dedup"
+    "natural run history and historical thresholds/dedup",
+    "DGS30 current observation"
   ],
-  "notes": "Feed zero candidates; natural attempt 1 collect failed. OFR FSI and Cboe historical landing pages read without current numeric observations. NY Fed SOFR and repo pages consulted. Credit, VIX and SOFR rose Dec 10, but no sufficient independently verified gate evidence. Workflow run history endpoint rejected."
+  "notes": "Fresh independent FRED readings; Dec 10 SOFR increase follows scheduled FOMC policy change. No sufficient positive four-gate evidence; incomplete coverage means unknown. Feed zero candidates; natural attempt 1 collect failed."
 }
