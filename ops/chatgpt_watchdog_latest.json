@@ -2,15 +2,15 @@
   "schema": "fcews.chatgpt.watchdog.v1",
   "origin": "automation_unverified_schedule",
   "scheduled_for_utc": null,
-  "checked_at_utc": "2026-12-12T01:28:11Z",
+  "checked_at_utc": "2026-12-12T02:28:12Z",
   "operational_only": true,
   "authorizes_notification": false,
   "github": {
     "last_successful_scheduled_poll_utc": "2026-12-10T09:58:36.938579Z",
     "run_id": "48878981740",
     "heartbeat_recorded_at_utc": "2026-12-11T21:25:33.703753Z",
-    "heartbeat_age_minutes": 242.62161666666665,
-    "last_success_age_minutes": 2369.5677,
+    "heartbeat_age_minutes": 302.63828333333333,
+    "last_success_age_minutes": 2429.5843666666665,
     "full_poll_completed": false,
     "natural_run_intervals": null,
     "candidate_count": 0
@@ -45,6 +45,20 @@
       "status": "verified_observation"
     },
     {
+      "id": "SOFR",
+      "value": 4.15,
+      "observation_date": "2026-12-10",
+      "source_url": "https://fred.stlouisfed.org/series/SOFR",
+      "status": "verified_observation"
+    },
+    {
+      "id": "NASDAQCOM",
+      "value": 23334.34,
+      "observation_date": "2026-12-10",
+      "source_url": "https://fred.stlouisfed.org/series/NASDAQCOM",
+      "status": "verified_observation"
+    },
+    {
       "id": "STLFSI4",
       "value": -0.4519,
       "observation_date": "2026-12-04",
@@ -66,41 +80,6 @@
       "status": "verified_observation"
     },
     {
-      "id": "SP500",
-      "value": 7046.57,
-      "observation_date": "2026-12-10",
-      "source_url": "https://fred.stlouisfed.org/series/SP500",
-      "status": "verified_observation"
-    },
-    {
-      "id": "NASDAQCOM",
-      "value": 23334.34,
-      "observation_date": "2026-12-10",
-      "source_url": "https://fred.stlouisfed.org/series/NASDAQCOM",
-      "status": "verified_observation"
-    },
-    {
-      "id": "SOFR",
-      "value": 4.15,
-      "observation_date": "2026-12-10",
-      "source_url": "https://markets.newyorkfed.org/api/rates/secured/all/latest.json",
-      "status": "verified_observation"
-    },
-    {
-      "id": "TGCR",
-      "value": 4.13,
-      "observation_date": "2026-12-10",
-      "source_url": "https://markets.newyorkfed.org/api/rates/secured/all/latest.json",
-      "status": "verified_observation"
-    },
-    {
-      "id": "BGCR",
-      "value": 4.13,
-      "observation_date": "2026-12-10",
-      "source_url": "https://markets.newyorkfed.org/api/rates/secured/all/latest.json",
-      "status": "verified_observation"
-    },
-    {
       "id": "VX_monthly",
       "observation_date": "2026-12-11",
       "front": 23.2551,
@@ -109,15 +88,21 @@
       "status": "verified_backwardation"
     },
     {
-      "id": "FSOC",
-      "publication_date": "2026-12-10",
-      "source_url": "https://www.treas.gov/news/press-releases/sb0710/",
-      "status": "reviewed_resilience_and_vulnerabilities_not_new_contagion"
+      "id": "FOMC",
+      "publication_date": "2026-12-09",
+      "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a1.htm",
+      "status": "policy_rate_change_explains_SOFR_rise"
     },
     {
       "id": "OFR_FSI",
       "source_url": "https://www.financialresearch.gov/financial-stress-index/",
       "status": "current_value_unavailable"
+    },
+    {
+      "id": "NYLIM",
+      "publication_date": "2026-12-11",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1469192/000146919226000227/c497.htm",
+      "status": "planned_orderly_liquidation_no_contagion_evidence"
     }
   ],
   "coverage": "partial",
@@ -126,10 +111,12 @@
     "OFR current value",
     "MOVE",
     "VIX9D/VIX3M",
-    "December 11 spot equity closes and peak drawdowns",
+    "BGCR/TGCR",
+    "latest equity closes and peak drawdowns (SP500 source update timestamp later than check time)",
     "dollar funding beyond repo",
     "Treasury liquidity",
-    "global institution/payment/sovereign event coverage",
+    "global institution/payment/sovereign events comprehensive coverage",
+    "private credit/CRE",
     "energy disruptions",
     "central bank emergency actions comprehensive review",
     "natural run intervals",
