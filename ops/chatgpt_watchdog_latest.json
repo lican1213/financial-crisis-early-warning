@@ -2,13 +2,13 @@
   "schema": "fcews.chatgpt.watchdog.v1",
   "origin": "automation_unverified_schedule",
   "scheduled_for_utc": null,
-  "checked_at_utc": "2026-12-12T14:28:13Z",
+  "checked_at_utc": "2026-12-12T15:28:12Z",
   "operational_only": true,
   "authorizes_notification": false,
   "last_successful_scheduled_poll_utc": "2026-12-10T09:58:36.938579Z",
   "run_id": "48968891460",
-  "heartbeat_age_minutes": 177.95378333333332,
-  "last_success_age_minutes": 3149.6010333333334,
+  "heartbeat_age_minutes": 237.93711666666667,
+  "last_success_age_minutes": 3209.5843666666665,
   "natural_run_intervals": null,
   "full_poll_completed": false,
   "coverage": "partial",
@@ -66,13 +66,6 @@
       "status": "verified_observation"
     },
     {
-      "channel": "FOMC",
-      "url": "https://www.newyorkfed.org/medialibrary/media/markets/fomc-statement-20261209.pdf",
-      "observation_date": "2026-12-09",
-      "status": "verified_policy_announcement",
-      "note": "Target 4–4.25%, IORB 4.15%, effective Dec 10; SOFR rise consistent with policy change."
-    },
-    {
       "channel": "ECB stability review",
       "url": "https://www.ecb.europa.eu/press/financial-stability-publications/fsr/html/ecb.fsr202611~e03b919d36.en.html",
       "status": "background_only"
@@ -83,14 +76,18 @@
       "status": "current_value_unavailable"
     },
     {
-      "channel": "Cboe term structure",
-      "url": "https://www.cboe.com/tradable-products/vix/term-structure",
-      "status": "current_value_unavailable"
+      "channel": "ECB banking supervision",
+      "url": "https://www.ecb.europa.eu/press/inter/date/2026/html/ecb.in261209~58445ec832.de.html",
+      "observation_date": "2026-12-02",
+      "status": "verified_background",
+      "note": "Published Dec 10; banking capital and liquidity resilient, CRE and leveraged borrowers monitored."
     },
     {
-      "channel": "repo",
-      "url": "https://www.newyorkfed.org/markets/data-hub/",
-      "status": "partial_dashboard_no_current_rates"
+      "channel": "Russia repo",
+      "url": "https://www.cbr.ru/eng/press/PR/?file=639318345979440968ENG_BOR.htm",
+      "observation_date": "2026-12-02",
+      "status": "verified_background",
+      "note": "Scheduled one-month repo auctions to mitigate year-end fiscal liquidity imbalances."
     }
   ],
   "missing": [
@@ -103,5 +100,5 @@
     "natural run history and historical thresholds/dedup",
     "DGS30 current observation"
   ],
-  "notes": "Fresh independent FRED readings; Dec 10 SOFR increase follows scheduled FOMC policy change. No sufficient positive four-gate evidence; incomplete coverage means unknown. Feed zero candidates; natural attempt 1 collect failed."
+  "notes": "Feed zero candidates; natural attempt 1 collect failed. Independently reread FRED observations and official institutional background; no sufficient positive four-gate evidence, incomplete coverage means unknown. No claim of continuous natural runs."
 }
