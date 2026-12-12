@@ -2,135 +2,132 @@
   "schema": "fcews.chatgpt.watchdog.v1",
   "origin": "automation_unverified_schedule",
   "scheduled_for_utc": null,
-  "checked_at_utc": "2026-12-11T23:28:12Z",
+  "checked_at_utc": "2026-12-12T00:28:13Z",
   "operational_only": true,
   "authorizes_notification": false,
   "github": {
     "last_successful_scheduled_poll_utc": "2026-12-10T09:58:36.938579Z",
     "run_id": "48878981740",
-    "heartbeat_age_minutes": 122.64,
-    "last_success_age_minutes": 2249.58,
+    "run_id_basis": "latest failed collection heartbeat",
+    "heartbeat_age_minutes": 183,
+    "last_success_age_minutes": 2310,
+    "natural_run_intervals": null,
     "full_poll_completed": false,
-    "natural_run_intervals_minutes": null,
-    "continuous_24h": null,
     "candidate_count": 0
   },
   "official_evidence": [
     {
-      "series": "BAMLH0A0HYM2",
+      "id": "BAMLH0A0HYM2",
       "value": 3.76,
       "observation_date": "2026-12-10",
-      "channel": "credit",
       "source_url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
-      "status": "read"
+      "status": "verified_observation"
     },
     {
-      "series": "VIXCLS",
+      "id": "VIXCLS",
       "value": 26.23,
       "observation_date": "2026-12-10",
-      "channel": "volatility",
       "source_url": "https://fred.stlouisfed.org/series/VIXCLS",
-      "status": "read"
+      "status": "verified_observation"
     },
     {
-      "series": "SOFR",
+      "id": "SOFR",
       "value": 4.15,
       "observation_date": "2026-12-10",
-      "channel": "funding",
       "source_url": "https://fred.stlouisfed.org/series/SOFR",
-      "status": "read"
+      "status": "verified_observation"
     },
     {
-      "series": "STLFSI4",
+      "id": "STLFSI4",
       "value": -0.4519,
       "observation_date": "2026-12-04",
-      "channel": "composite",
       "source_url": "https://fred.stlouisfed.org/series/STLFSI4",
-      "status": "read"
+      "status": "verified_observation"
     },
     {
-      "series": "NFCI",
+      "id": "NFCI",
       "value": -0.422,
       "observation_date": "2026-12-04",
-      "channel": "composite",
       "source_url": "https://fred.stlouisfed.org/series/NFCI",
-      "status": "read"
+      "status": "verified_observation"
     },
     {
-      "series": "ANFCI",
+      "id": "ANFCI",
       "value": -0.455,
       "observation_date": "2026-12-04",
-      "channel": "composite",
       "source_url": "https://fred.stlouisfed.org/series/ANFCI",
-      "status": "read"
+      "status": "verified_observation"
     },
     {
-      "series": "DGS10",
+      "id": "DGS10",
       "value": 4.93,
       "observation_date": "2026-12-10",
-      "channel": "sovereign",
       "source_url": "https://fred.stlouisfed.org/series/DGS10",
-      "status": "read"
+      "status": "verified_observation"
     },
     {
-      "series": "DGS30",
+      "id": "DGS30",
       "value": 5.3,
       "observation_date": "2026-12-10",
-      "channel": "sovereign",
       "source_url": "https://fred.stlouisfed.org/series/DGS30",
-      "status": "read"
+      "status": "verified_observation"
     },
     {
-      "series": "SP500",
+      "id": "SP500",
       "value": 7046.57,
       "observation_date": "2026-12-10",
-      "channel": "equity",
       "source_url": "https://fred.stlouisfed.org/series/SP500",
-      "status": "read"
+      "status": "verified_observation"
     },
     {
-      "series": "NASDAQCOM",
+      "id": "NASDAQCOM",
       "value": 23334.34,
       "observation_date": "2026-12-10",
-      "channel": "equity",
       "source_url": "https://fred.stlouisfed.org/series/NASDAQCOM",
-      "status": "read"
+      "status": "verified_observation"
     },
     {
-      "channel": "funding",
-      "source_url": "https://www.federalreserve.gov/monetarypolicy/files/monetary20261209a1.pdf",
+      "id": "FOMC",
+      "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a1.htm?v=2",
       "observation_date": "2026-12-10",
-      "status": "read",
-      "note": "IORB 4.15%; SOFR equals IORB after policy rate increase."
+      "value": 4.15,
+      "status": "verified_IORB_policy_increase_SOFR_move_consistent_with_policy"
     },
     {
-      "channel": "institutional_contagion",
-      "source_url": "https://www.federalreserve.gov/newsevents/speech/cook20261211a.htm",
-      "observation_date": "2026-12-11",
-      "status": "read",
-      "note": "Governor describes elevated volatility but resilient system."
-    },
-    {
-      "channel": "composite",
+      "id": "OFR_FSI",
       "source_url": "https://www.financialresearch.gov/financial-stress-index/",
       "status": "page_read_value_unavailable"
+    },
+    {
+      "id": "VIX_term",
+      "source_url": "https://www.cboe.com/tradable-products/vix/term-structure",
+      "status": "page_read_value_unavailable"
+    },
+    {
+      "id": "NYFed_operations",
+      "source_url": "https://www.newyorkfed.org/markets/data-hub/",
+      "status": "partial"
+    },
+    {
+      "id": "RMP",
+      "source_url": "https://www.newyorkfed.org/markets/domestic-market-operations/monetary-policy-implementation/treasury-securities/treasury-securities-operational-details",
+      "status": "official_page_does_not_yet_confirm_reported_new_amount"
     }
   ],
   "coverage": "partial",
   "four_gate_review": "partial",
   "missing": [
-    "natural run intervals",
-    "OFR FSI numeric observation",
+    "natural run history API rejected",
+    "OFR FSI value",
     "MOVE",
-    "official VX and VIX tenor settlements",
+    "VIX term values",
     "BGCR/TGCR",
-    "cross-border dollar funding",
-    "Treasury liquidity",
-    "latest peak drawdowns",
-    "comprehensive bank/fund/payment/private credit/CRE/energy/emergency event primary-source verification",
-    "same-day historical threshold comparison"
+    "dollar funding and Treasury liquidity",
+    "latest Dec 11 equity closes and peak drawdowns",
+    "institutional contagion including bank fund sovereign payments private credit CRE energy and global central bank announcements not comprehensively verified",
+    "historical threshold and alert dedup review incomplete"
   ],
   "decision": "unknown",
   "delivery_status": "unknown",
-  "note": "No independently sufficient positive gate evidence found; incomplete coverage is not normality."
+  "assessment": "Dec 10 equity declines and VIX increase indicate market pressure; SOFR increase tracks IORB increase, not independently established funding stress. No independently sufficient new four-gate positive evidence obtained."
 }
