@@ -2,15 +2,15 @@
   "schema": "fcews.chatgpt.watchdog.v1",
   "origin": "automation_unverified_schedule",
   "scheduled_for_utc": null,
-  "checked_at_utc": "2026-12-12T02:28:12Z",
+  "checked_at_utc": "2026-12-12T04:28:13Z",
   "operational_only": true,
   "authorizes_notification": false,
   "github": {
     "last_successful_scheduled_poll_utc": "2026-12-10T09:58:36.938579Z",
-    "run_id": "48878981740",
-    "heartbeat_recorded_at_utc": "2026-12-11T21:25:33.703753Z",
-    "heartbeat_age_minutes": 302.63828333333333,
-    "last_success_age_minutes": 2429.5843666666665,
+    "run_id": "48929480310",
+    "heartbeat_recorded_at_utc": "2026-12-12T04:13:34.727661Z",
+    "heartbeat_age_minutes": 14.637883333333333,
+    "last_success_age_minutes": 2549.6010333333334,
     "full_poll_completed": false,
     "natural_run_intervals": null,
     "candidate_count": 0
@@ -31,20 +31,6 @@
       "status": "verified_observation"
     },
     {
-      "id": "DGS10",
-      "value": 4.93,
-      "observation_date": "2026-12-10",
-      "source_url": "https://fred.stlouisfed.org/series/DGS10",
-      "status": "verified_observation"
-    },
-    {
-      "id": "DGS30",
-      "value": 5.3,
-      "observation_date": "2026-12-10",
-      "source_url": "https://fred.stlouisfed.org/series/DGS30",
-      "status": "verified_observation"
-    },
-    {
       "id": "SOFR",
       "value": 4.15,
       "observation_date": "2026-12-10",
@@ -52,10 +38,10 @@
       "status": "verified_observation"
     },
     {
-      "id": "NASDAQCOM",
-      "value": 23334.34,
+      "id": "DGS10",
+      "value": 4.93,
       "observation_date": "2026-12-10",
-      "source_url": "https://fred.stlouisfed.org/series/NASDAQCOM",
+      "source_url": "https://fred.stlouisfed.org/series/DGS10",
       "status": "verified_observation"
     },
     {
@@ -80,18 +66,10 @@
       "status": "verified_observation"
     },
     {
-      "id": "VX_monthly",
-      "observation_date": "2026-12-11",
-      "front": 23.2551,
-      "second": 22.6516,
-      "source_url": "https://www.cboe.com/markets/us/futures/market-statistics/settlement/futures/daily",
-      "status": "verified_backwardation"
-    },
-    {
       "id": "FOMC",
       "publication_date": "2026-12-09",
-      "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a1.htm",
-      "status": "policy_rate_change_explains_SOFR_rise"
+      "source_url": "https://www.newyorkfed.org/medialibrary/media/markets/fomc-statement-20261209.pdf",
+      "status": "policy_rate_increase_25bp_explains_SOFR_change"
     },
     {
       "id": "OFR_FSI",
@@ -99,10 +77,9 @@
       "status": "current_value_unavailable"
     },
     {
-      "id": "NYLIM",
-      "publication_date": "2026-12-11",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/1469192/000146919226000227/c497.htm",
-      "status": "planned_orderly_liquidation_no_contagion_evidence"
+      "id": "CBOE_term",
+      "source_url": "https://www.cboe.com/tradable-products/vix/vix-historical-data",
+      "status": "index_page_read_values_unavailable"
     }
   ],
   "coverage": "partial",
@@ -110,16 +87,15 @@
   "missing": [
     "OFR current value",
     "MOVE",
-    "VIX9D/VIX3M",
-    "BGCR/TGCR",
-    "latest equity closes and peak drawdowns (SP500 source update timestamp later than check time)",
-    "dollar funding beyond repo",
-    "Treasury liquidity",
-    "global institution/payment/sovereign events comprehensive coverage",
+    "VIX term structure and VX settlements",
+    "BGCR/TGCR and dollar funding",
+    "Treasury liquidity and DGS30",
+    "official equity closes and drawdowns",
+    "institutional contagion and payment events",
     "private credit/CRE",
     "energy disruptions",
-    "central bank emergency actions comprehensive review",
-    "natural run intervals",
+    "global central bank emergency measures",
+    "natural run intervals (API rejected)",
     "historical threshold and delivery comparison"
   ],
   "decision": "unknown",
