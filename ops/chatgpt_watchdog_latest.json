@@ -2,13 +2,13 @@
   "schema": "fcews.chatgpt.watchdog.v1",
   "origin": "automation_unverified_schedule",
   "scheduled_for_utc": null,
-  "checked_at_utc": "2026-12-12T11:28:14Z",
+  "checked_at_utc": "2026-12-12T12:28:12Z",
   "operational_only": true,
   "authorizes_notification": false,
   "last_successful_scheduled_poll_utc": "2026-12-10T09:58:36.938579Z",
-  "run_id": "48929480310",
-  "heartbeat_age_minutes": 434.65,
-  "last_success_age_minutes": 2969.62,
+  "run_id": "48968891460",
+  "heartbeat_age_minutes": 57.93711666666667,
+  "last_success_age_minutes": 3029.5843666666665,
   "natural_run_intervals": null,
   "full_poll_completed": false,
   "coverage": "partial",
@@ -17,10 +17,17 @@
   "delivery_status": "unknown",
   "evidence": [
     {
-      "channel": "credit",
+      "channel": "BAMLH0A0HYM2",
       "url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
       "observation_date": "2026-12-10",
       "value": 3.76,
+      "status": "verified_observation"
+    },
+    {
+      "channel": "VIXCLS",
+      "url": "https://fred.stlouisfed.org/series/VIXCLS",
+      "observation_date": "2026-12-10",
+      "value": 26.23,
       "status": "verified_observation"
     },
     {
@@ -28,6 +35,13 @@
       "url": "https://fred.stlouisfed.org/series/SOFR",
       "observation_date": "2026-12-10",
       "value": 4.15,
+      "status": "verified_observation"
+    },
+    {
+      "channel": "DGS10",
+      "url": "https://fred.stlouisfed.org/series/DGS10",
+      "observation_date": "2026-12-10",
+      "value": 4.93,
       "status": "verified_observation"
     },
     {
@@ -50,38 +64,16 @@
       "observation_date": "2026-12-04",
       "value": -0.455,
       "status": "verified_observation"
-    },
-    {
-      "channel": "DGS10",
-      "url": "https://fred.stlouisfed.org/series/DGS10",
-      "observation_date": "2026-12-10",
-      "value": 4.93,
-      "status": "verified_observation"
-    },
-    {
-      "channel": "VIX",
-      "url": "https://www.cboe.com/tradable-products/vix",
-      "observation_date": "2026-12-11",
-      "value": 23.25,
-      "status": "verified_observation"
-    },
-    {
-      "channel": "VX spread F2-F1",
-      "url": "https://www.cboe.com/markets/us/futures/market-statistics/settlement/futures/daily",
-      "observation_date": "2026-12-11",
-      "value": -0.6035,
-      "status": "verified_observation"
     }
   ],
   "missing": [
     "OFR FSI numeric observation",
-    "MOVE",
-    "current TGCR/BGCR and policy-adjusted funding spread",
+    "MOVE and current volatility term structure",
+    "policy-adjusted repo spreads and dollar funding",
     "Treasury liquidity and 30-year yield",
-    "primary equity drawdown",
-    "institutional contagion and sovereign events",
-    "private credit CRE energy and emergency policy comprehensive review",
-    "historical threshold and delivery dedup verification"
+    "equity drawdown",
+    "institutional contagion, sovereign, private credit, CRE, energy and emergency measures comprehensive verification",
+    "natural run history and historical threshold/delivery dedup"
   ],
-  "notes": "Feed candidate_count=0, technical green not comparable. Cboe volatility eased; credit widened modestly; SOFR rose, policy-adjusted stress not verified. No independently sufficient positive gate evidence."
+  "notes": "Feed candidate_count=0; technical green not comparable. Heartbeat natural attempt 1, collect failure. OFR FSI methodology page and annual report listing read, no current numeric FSI. Credit, volatility and SOFR rose on Dec 10; no independently sufficient positive gate evidence in reviewed subset. Missing channels not classified normal."
 }
