@@ -2,13 +2,13 @@
   "schema": "fcews.chatgpt.watchdog.v1",
   "origin": "automation_unverified_schedule",
   "scheduled_for_utc": null,
-  "checked_at_utc": "2026-12-12T20:28:12Z",
+  "checked_at_utc": "2026-12-12T21:28:12Z",
   "operational_only": true,
   "authorizes_notification": false,
   "last_successful_scheduled_poll_utc": "2026-12-10T09:58:36.938579+00:00",
-  "run_id": "48968891460",
-  "heartbeat_age_minutes": 537,
-  "last_success_age_minutes": 3509,
+  "run_id": "49024099460",
+  "heartbeat_age_minutes": 43,
+  "last_success_age_minutes": 3570,
   "natural_run_intervals": null,
   "coverage": "partial",
   "four_gate_review": "partial",
@@ -86,33 +86,24 @@
       "status": "observed"
     },
     {
-      "channel": "volatility_futures",
-      "source_url": "https://www.cboe.com/markets/us/futures/market-statistics/settlement/futures/daily",
-      "observation_date": "2026-12-11",
-      "front": 23.2551,
-      "second": 22.6516,
-      "status": "observed_backwardation"
-    },
-    {
-      "channel": "volatility",
-      "source_url": "https://www.cboe.com/tradable-products/vix/",
-      "observation_date": "2026-12-11",
-      "value": 23.25,
-      "status": "observed"
-    },
-    {
       "channel": "funding_policy",
       "source_url": "https://www.newyorkfed.org/markets/domestic-market-operations/monetary-policy-implementation/treasury-securities/treasury-securities-operational-details",
-      "status": "observed_planned_reserve_management_purchases",
       "value": 10,
       "unit": "USD billion",
-      "period": "2026-12-14 to 2027-01-14"
+      "period": "2026-12-14 to 2027-01-14",
+      "status": "planned_reserve_management_purchases"
     },
     {
       "channel": "policy",
       "source_url": "https://www.federalreserve.gov/monetarypolicy/files/monetary20261209a1.pdf",
       "observation_date": "2026-12-09",
-      "status": "observed_policy_rate_increase_effective_12_10"
+      "status": "policy_rate_increase_effective_12_10"
+    },
+    {
+      "channel": "institutions",
+      "source_url": "https://www.federalreserve.gov/newsevents/speech/cook20261211a.htm",
+      "observation_date": "2026-12-11",
+      "status": "official_assessment_resilient_amid_elevated_volatility_not_global_clearance"
     },
     {
       "channel": "composite",
@@ -120,18 +111,23 @@
       "status": "value_unavailable"
     },
     {
-      "channel": "institutions",
-      "source_url": "https://www.federalreserve.gov/newsevents.htm",
-      "status": "partial_review"
+      "channel": "volatility_futures",
+      "source_url": "https://www.cboe.com/markets/us/futures/market-statistics/settlement/futures/daily/",
+      "status": "current_values_unavailable"
+    },
+    {
+      "channel": "funding",
+      "source_url": "https://www.newyorkfed.org/markets/data-hub",
+      "status": "stale_snapshot"
     }
   ],
   "missing": [
     "OFR FSI current value",
-    "MOVE",
-    "BGCR/TGCR and dollar funding spreads",
+    "MOVE and current VIX term structure",
+    "current BGCR/TGCR and dollar funding spreads",
     "Treasury liquidity",
     "full equity drawdown history",
-    "global institutional contagion, private credit, CRE, energy",
+    "global institutional contagion, private credit, CRE, energy primary sources",
     "natural run intervals (workflow endpoint rejected)",
     "historical threshold and delivery comparison"
   ]
