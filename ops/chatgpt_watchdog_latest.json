@@ -2,13 +2,13 @@
   "schema": "fcews.chatgpt.watchdog.v1",
   "origin": "automation_unverified_schedule",
   "scheduled_for_utc": null,
-  "checked_at_utc": "2026-12-12T15:28:12Z",
+  "checked_at_utc": "2026-12-12T16:28:12Z",
   "operational_only": true,
   "authorizes_notification": false,
   "last_successful_scheduled_poll_utc": "2026-12-10T09:58:36.938579Z",
   "run_id": "48968891460",
-  "heartbeat_age_minutes": 237.93711666666667,
-  "last_success_age_minutes": 3209.5843666666665,
+  "heartbeat_age_minutes": 297.93711666666667,
+  "last_success_age_minutes": 3269.5843666666665,
   "natural_run_intervals": null,
   "full_poll_completed": false,
   "coverage": "partial",
@@ -19,56 +19,76 @@
     {
       "channel": "BAMLH0A0HYM2",
       "value": 3.76,
+      "observation_date": "2026-12-10",
       "url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
-      "observation_date": "2026-12-10",
-      "status": "verified_observation"
-    },
-    {
-      "channel": "VIXCLS",
-      "value": 26.23,
-      "url": "https://fred.stlouisfed.org/series/VIXCLS",
-      "observation_date": "2026-12-10",
       "status": "verified_observation"
     },
     {
       "channel": "SOFR",
       "value": 4.15,
+      "observation_date": "2026-12-10",
       "url": "https://fred.stlouisfed.org/series/SOFR",
-      "observation_date": "2026-12-10",
-      "status": "verified_observation"
-    },
-    {
-      "channel": "DGS10",
-      "value": 4.93,
-      "url": "https://fred.stlouisfed.org/series/DGS10",
-      "observation_date": "2026-12-10",
       "status": "verified_observation"
     },
     {
       "channel": "STLFSI4",
       "value": -0.4519,
-      "url": "https://fred.stlouisfed.org/series/STLFSI4",
       "observation_date": "2026-12-04",
+      "url": "https://fred.stlouisfed.org/series/STLFSI4",
       "status": "verified_observation"
     },
     {
       "channel": "NFCI",
       "value": -0.422,
-      "url": "https://fred.stlouisfed.org/series/NFCI",
       "observation_date": "2026-12-04",
+      "url": "https://fred.stlouisfed.org/series/NFCI",
       "status": "verified_observation"
     },
     {
       "channel": "ANFCI",
       "value": -0.455,
-      "url": "https://fred.stlouisfed.org/series/ANFCI",
       "observation_date": "2026-12-04",
+      "url": "https://fred.stlouisfed.org/series/ANFCI",
       "status": "verified_observation"
     },
     {
-      "channel": "ECB stability review",
-      "url": "https://www.ecb.europa.eu/press/financial-stability-publications/fsr/html/ecb.fsr202611~e03b919d36.en.html",
-      "status": "background_only"
+      "channel": "DGS10",
+      "value": 4.93,
+      "observation_date": "2026-12-10",
+      "url": "https://fred.stlouisfed.org/series/DGS10",
+      "status": "verified_observation"
+    },
+    {
+      "channel": "DGS30",
+      "value": 5.3,
+      "observation_date": "2026-12-10",
+      "url": "https://fred.stlouisfed.org/series/DGS30",
+      "status": "verified_observation"
+    },
+    {
+      "channel": "SP500",
+      "value": 7066.17,
+      "observation_date": "2026-12-11",
+      "url": "https://fred.stlouisfed.org/series/SP500",
+      "status": "verified_observation"
+    },
+    {
+      "channel": "NASDAQCOM",
+      "value": 23587.96,
+      "observation_date": "2026-12-11",
+      "url": "https://fred.stlouisfed.org/series/NASDAQCOM",
+      "status": "verified_observation"
+    },
+    {
+      "channel": "VX monthly futures",
+      "observation_date": "2026-12-11",
+      "value": {
+        "front": 23.2551,
+        "second": 22.6516,
+        "second_minus_front": -0.6035
+      },
+      "url": "https://www.cboe.com/markets/us/futures/market-statistics/settlement/futures/daily",
+      "status": "verified_inversion_narrowed"
     },
     {
       "channel": "OFR FSI",
@@ -76,29 +96,19 @@
       "status": "current_value_unavailable"
     },
     {
-      "channel": "ECB banking supervision",
-      "url": "https://www.ecb.europa.eu/press/inter/date/2026/html/ecb.in261209~58445ec832.de.html",
-      "observation_date": "2026-12-02",
-      "status": "verified_background",
-      "note": "Published Dec 10; banking capital and liquidity resilient, CRE and leveraged borrowers monitored."
-    },
-    {
-      "channel": "Russia repo",
-      "url": "https://www.cbr.ru/eng/press/PR/?file=639318345979440968ENG_BOR.htm",
-      "observation_date": "2026-12-02",
-      "status": "verified_background",
-      "note": "Scheduled one-month repo auctions to mitigate year-end fiscal liquidity imbalances."
+      "channel": "NYFed repo",
+      "url": "https://www.newyorkfed.org/markets/data-hub",
+      "status": "stale_page"
     }
   ],
   "missing": [
-    "OFR FSI current numeric observation",
-    "MOVE and volatility term structure",
-    "repo spreads and dollar funding",
+    "OFR current value",
+    "MOVE and closing spot volatility index term structure",
+    "current repo spreads and dollar funding",
     "Treasury liquidity",
-    "equity drawdowns",
-    "institutional contagion, sovereign events, private credit, CRE, energy and emergency measures",
-    "natural run history and historical thresholds/dedup",
-    "DGS30 current observation"
+    "equity peak drawdowns",
+    "current institutional contagion, sovereign events, private credit, CRE, energy and emergency measures",
+    "natural run history (API rejected), historical thresholds and delivery dedup"
   ],
-  "notes": "Feed zero candidates; natural attempt 1 collect failed. Independently reread FRED observations and official institutional background; no sufficient positive four-gate evidence, incomplete coverage means unknown. No claim of continuous natural runs."
+  "notes": "Feed zero candidates, degraded; heartbeat natural attempt 1 collect failed. SOFR rose 24bp on Dec 10, HY OAS widened 11bp; VX inversion narrowed Dec 11. No sufficient positive four-gate evidence; incomplete coverage means unknown. Time is supplied run-start UTC, not verified completion time."
 }
