@@ -2,12 +2,12 @@
   "schema": "fcews.chatgpt.watchdog.v1",
   "origin": "automation_unverified_schedule",
   "scheduled_for_utc": null,
-  "checked_at_utc": "2026-12-13T13:28:13Z",
+  "checked_at_utc": "2026-12-13T14:28:11Z",
   "operational_only": true,
   "authorizes_notification": false,
   "last_successful_scheduled_poll_utc": "2026-12-10T09:58:36.938579Z",
   "run_id": "49090792679",
-  "heartbeat_age_minutes": 4530,
+  "heartbeat_age_minutes": 4590,
   "natural_run_intervals": null,
   "full_poll_completed": false,
   "coverage": "partial",
@@ -60,41 +60,36 @@
     {
       "series": "BAMLH0A0HYM2",
       "source_url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
-      "status": "page read; numeric observation not verified in returned excerpt"
+      "status": "page_read_numeric_unverified"
     },
     {
       "series": "STLFSI4",
       "source_url": "https://fred.stlouisfed.org/series/STLFSI4",
-      "status": "page read; numeric observation not verified in returned excerpt"
+      "status": "page_read_numeric_unverified"
     },
     {
       "series": "OFR FSI",
       "source_url": "https://www.financialresearch.gov/financial-stress-index/",
-      "status": "page read; numeric observation unavailable"
+      "status": "page_read_numeric_unverified"
     },
     {
-      "series": "FOMC implementation",
-      "observation_date": "2026-12-09",
+      "series": "IORB",
+      "value": 4.15,
+      "observation_date": "2026-12-10",
       "source_url": "https://www.federalreserve.gov/monetarypolicy/files/monetary20261209a1.pdf",
-      "status": "verified IORB 4.15% effective Dec10; SOFR increase consistent with policy change, not independent stress proof"
-    },
-    {
-      "series": "FSOC",
-      "observation_date": "2026-12-09",
-      "source_url": "https://content.govdelivery.com/accounts/USTREAS/bulletins/435c580",
-      "status": "meeting agenda verified; not evidence of crisis"
+      "status": "verified_policy_rate"
     }
   ],
   "missing": [
-    "credit and STLFSI4 numeric verification",
+    "credit and STLFSI4 numeric values",
     "OFR numeric",
     "MOVE and term structure",
-    "BGCR/TGCR and funding spreads",
+    "BGCR/TGCR and dollar funding",
     "Treasury liquidity",
     "equity drawdowns",
     "global institution contagion and energy comprehensive review",
-    "natural run intervals",
-    "historical thresholds and alert deduplication"
+    "natural run intervals and historical thresholds/deduplication",
+    "NY Fed reserve purchase announcement primary verification"
   ],
-  "notes": "Feed zero candidates; heartbeat collect failure; no sufficient independent new positive evidence. Timestamp from supplied run context."
+  "notes": "Run context timestamp; feed zero candidates, collection failed. SOFR equals new IORB. No sufficient new positive evidence; incomplete coverage."
 }
