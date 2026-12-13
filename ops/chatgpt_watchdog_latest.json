@@ -2,13 +2,13 @@
   "schema": "fcews.chatgpt.watchdog.v1",
   "origin": "automation_unverified_schedule",
   "scheduled_for_utc": null,
-  "checked_at_utc": "2026-12-13T09:28:11Z",
+  "checked_at_utc": "2026-12-13T10:28:12Z",
   "operational_only": true,
   "authorizes_notification": false,
   "last_successful_scheduled_poll_utc": "2026-12-10T09:58:36.938579+00:00",
   "run_id": "49090792679",
-  "heartbeat_age_minutes": 20.79,
-  "last_success_age_minutes": 4289.57,
+  "heartbeat_age_minutes": 80.8076,
+  "last_success_age_minutes": 4349.584366666667,
   "natural_run_intervals": null,
   "full_poll_completed": false,
   "coverage": "partial",
@@ -88,6 +88,24 @@
       "status": "checked_close"
     },
     {
+      "channel": "equity",
+      "source_url": "https://fred.stlouisfed.org/series/NASDAQCOM",
+      "observation_date": "2026-12-11",
+      "value": 23587.96,
+      "status": "checked_close"
+    },
+    {
+      "channel": "volatility",
+      "source_url": "https://www.cboe.com/markets/us/futures/market-statistics/settlement/futures/daily/",
+      "observation_date": "2026-12-11",
+      "value": {
+        "front": 23.2551,
+        "second": 22.6516,
+        "spread": -0.6035
+      },
+      "status": "checked_backwardation_narrowed"
+    },
+    {
       "channel": "policy",
       "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
       "observation_date": "2026-12-09",
@@ -98,17 +116,12 @@
       "channel": "composite",
       "source_url": "https://www.financialresearch.gov/financial-stress-index/",
       "status": "page_read_value_unavailable"
-    },
-    {
-      "channel": "institutional",
-      "source_url": "https://www.fdic.gov/news/press-releases",
-      "status": "unavailable"
     }
   ],
   "missing": [
     "OFR FSI value",
     "MOVE",
-    "current Cboe term structure",
+    "spot VIX9D/VIX3M",
     "BGCR/TGCR",
     "dollar funding and Treasury liquidity",
     "full equity drawdowns",
@@ -116,5 +129,5 @@
     "natural run intervals (API rejected)",
     "historical user alert comparison"
   ],
-  "notes": "No independently sufficient positive gate established. Credit and VIX rose on Dec 10; SOFR equals IORB following regular policy hike. Partial review does not establish absence of risk."
+  "notes": "No sufficient positive gate established; partial review cannot establish absence of risk. Dec 11 VX monthly inversion narrowed versus Dec 10; SOFR equals IORB following regular policy hike."
 }
