@@ -1,11 +1,11 @@
 {
-  "checked_utc_date": "2026-12-12",
+  "checked_utc_date": "2026-12-13",
   "observation": {
     "code": "ECB_NEW_CISS_EUROAREA",
     "date": "2026-12-10",
     "family": "system_context",
     "purpose": "cross_region_context_only",
-    "retrieved_utc": "2026-12-12T14:59:54.075528+00:00",
+    "retrieved_utc": "2026-12-13T13:45:09.052641+00:00",
     "source_url": "https://data.ecb.europa.eu/data/datasets/CISS",
     "unit": "index_0_to_1",
     "value": 0.015515333653500466
