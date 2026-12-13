@@ -2,14 +2,14 @@
   "schema": "fcews.chatgpt.watchdog.v1",
   "origin": "automation_unverified_schedule",
   "scheduled_for_utc": null,
-  "checked_at_utc": "2026-12-13T01:28:36.469Z",
+  "checked_at_utc": "2026-12-13T02:28:27.779Z",
   "operational_only": true,
   "authorizes_notification": false,
   "github": {
     "last_successful_scheduled_poll_utc": "2026-12-10T09:58:36.938579+00:00",
     "run_id": "49024099460",
     "run_id_is_failed_latest_attempt": true,
-    "heartbeat_age_minutes": 3809.9921833333333,
+    "heartbeat_age_minutes": 3869.84735,
     "full_poll_completed": false,
     "natural_run_intervals": null,
     "continuous_24h": null,
@@ -18,134 +18,85 @@
   "official_evidence": [
     {
       "id": "BAMLH0A0HYM2",
-      "observation_date": "2026-12-10",
       "value": 3.76,
+      "observation_date": "2026-12-10",
       "source_url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
       "status": "read"
     },
     {
       "id": "VIXCLS",
-      "observation_date": "2026-12-10",
       "value": 26.23,
+      "observation_date": "2026-12-10",
       "source_url": "https://fred.stlouisfed.org/series/VIXCLS",
       "status": "read"
     },
     {
-      "id": "SOFR",
-      "observation_date": "2026-12-10",
-      "value": 4.15,
-      "source_url": "https://fred.stlouisfed.org/series/SOFR",
-      "status": "read"
-    },
-    {
-      "id": "STLFSI4",
-      "observation_date": "2026-12-04",
-      "value": -0.4519,
-      "source_url": "https://fred.stlouisfed.org/series/STLFSI4",
-      "status": "read"
-    },
-    {
       "id": "NFCI",
-      "observation_date": "2026-12-04",
       "value": -0.422,
+      "observation_date": "2026-12-04",
       "source_url": "https://fred.stlouisfed.org/series/NFCI",
       "status": "read"
     },
     {
       "id": "ANFCI",
-      "observation_date": "2026-12-04",
       "value": -0.455,
+      "observation_date": "2026-12-04",
       "source_url": "https://fred.stlouisfed.org/series/ANFCI",
       "status": "read"
     },
     {
+      "id": "STLFSI4",
+      "value": -0.4519,
+      "observation_date": "2026-12-04",
+      "source_url": "https://fred.stlouisfed.org/series/STLFSI4",
+      "status": "read"
+    },
+    {
       "id": "DGS10",
-      "observation_date": "2026-12-10",
       "value": 4.93,
+      "observation_date": "2026-12-10",
       "source_url": "https://fred.stlouisfed.org/series/DGS10",
       "status": "read"
     },
     {
-      "id": "DGS30",
+      "id": "SOFR",
+      "value": 4.15,
       "observation_date": "2026-12-10",
-      "value": 5.3,
-      "source_url": "https://fred.stlouisfed.org/series/DGS30",
+      "source_url": "https://alfred.stlouisfed.org/series?seid=SOFR",
       "status": "read"
     },
     {
-      "id": "SP500",
-      "observation_date": "2026-12-11",
-      "value": 7066.17,
-      "source_url": "https://fred.stlouisfed.org/series/SP500",
-      "status": "read"
-    },
-    {
-      "id": "NASDAQCOM",
-      "observation_date": "2026-12-11",
-      "value": 23587.96,
-      "source_url": "https://fred.stlouisfed.org/series/NASDAQCOM",
-      "status": "read"
-    },
-    {
-      "id": "VX_monthly",
-      "source_url": "https://www.cboe.com/markets/us/futures/market-statistics/settlement/futures/daily",
-      "observation_date": "2026-12-11",
+      "id": "FOMC",
       "value": {
-        "front": 23.2551,
-        "second": 22.6516
+        "IORB": 4.15,
+        "target_range": [
+          4,
+          4.25
+        ]
       },
+      "observation_date": "2026-12-09",
+      "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a1.htm?v=2",
       "status": "read"
     },
     {
       "id": "OFR_FSI",
       "source_url": "https://www.financialresearch.gov/financial-stress-index/",
       "status": "value_unavailable"
-    },
-    {
-      "id": "FOMC",
-      "source_url": "https://www.newyorkfed.org/medialibrary/media/markets/fomc-statement-20261209.pdf",
-      "observation_date": "2026-12-09",
-      "value": {
-        "target_range": [
-          4,
-          4.25
-        ],
-        "IORB": 4.15
-      },
-      "status": "read"
-    },
-    {
-      "id": "private_credit",
-      "source_url": "https://www.federalreserve.gov/publications/2026-november-financial-stability-report-funding-risks.htm",
-      "status": "historical_context_only"
-    },
-    {
-      "id": "bank_regulation",
-      "source_url": "https://www.federalreserve.gov/supervisionreg/srletters/SR2611.htm",
-      "observation_date": "2026-12-11",
-      "status": "read"
-    },
-    {
-      "id": "bank_failure",
-      "source_url": "https://www.banking.senate.gov/wp-content/uploads/2026/12/20261202_letter_to_treasury_oig_reunitedfidelitybank.pdf",
-      "observation_date": "2026-11-27",
-      "status": "historical_event_read"
     }
   ],
   "coverage": "partial",
   "four_gate_review": "partial",
   "missing": [
-    "natural run history API rejected",
+    "natural run intervals",
     "OFR FSI value",
-    "MOVE",
-    "VIX index term structure",
-    "BGCR/TGCR",
-    "dollar funding and Treasury liquidity",
-    "global equity peak drawdowns",
-    "full global institutional contagion, sovereign, CRE, energy and payment event coverage",
+    "MOVE and volatility term structure",
+    "BGCR/TGCR and dollar funding",
+    "Treasury liquidity and 30-year yield",
+    "official equity drawdowns",
+    "institutional contagion, sovereign events, private credit, CRE, energy and payment coverage",
     "historical threshold verification"
   ],
   "decision": "unknown",
   "delivery_status": "unknown",
-  "notes": "Credit and VIX rose Dec 10; SOFR equals new IORB following policy hike. Monthly VX curve inverted Dec 11. No sufficient independent positive gate evidence; incomplete review not normality."
+  "notes": "Credit and volatility rose Dec 10; SOFR matches new IORB. No sufficient positive gate evidence in checked subset; incomplete coverage."
 }
