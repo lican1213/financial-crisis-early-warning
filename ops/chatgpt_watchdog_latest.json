@@ -2,13 +2,13 @@
   "schema": "fcews.chatgpt.watchdog.v1",
   "origin": "automation_unverified_schedule",
   "scheduled_for_utc": null,
-  "checked_at_utc": "2026-12-13T21:28:13Z",
+  "checked_at_utc": "2026-12-13T22:28:12Z",
   "operational_only": true,
   "authorizes_notification": false,
   "last_successful_scheduled_poll_utc": "2026-12-10T09:58:36.938579+00:00",
   "run_id": "49146957201",
-  "heartbeat_age_minutes": 179.88185,
-  "last_success_age_minutes": 5009.601033333333,
+  "heartbeat_age_minutes": 239.86518333333333,
+  "last_success_age_minutes": 5069.584366666667,
   "natural_run_intervals": null,
   "full_poll_completed": false,
   "coverage": "partial",
@@ -18,50 +18,57 @@
   "evidence": [
     {
       "id": "BAMLH0A0HYM2",
-      "observation_date": "2026-12-10",
       "value": 3.76,
+      "observation_date": "2026-12-10",
       "source_url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
       "status": "verified"
     },
     {
       "id": "VIXCLS",
-      "observation_date": "2026-12-10",
       "value": 26.23,
+      "observation_date": "2026-12-10",
       "source_url": "https://fred.stlouisfed.org/series/VIXCLS",
       "status": "verified"
     },
     {
       "id": "SOFR",
-      "observation_date": "2026-12-10",
       "value": 4.15,
+      "observation_date": "2026-12-10",
       "source_url": "https://fred.stlouisfed.org/series/SOFR",
       "status": "verified"
     },
     {
       "id": "DGS10",
-      "observation_date": "2026-12-10",
       "value": 4.93,
+      "observation_date": "2026-12-10",
       "source_url": "https://fred.stlouisfed.org/series/DGS10",
       "status": "verified"
     },
     {
+      "id": "DGS30",
+      "value": 5.3,
+      "observation_date": "2026-12-10",
+      "source_url": "https://fred.stlouisfed.org/series/DGS30",
+      "status": "verified"
+    },
+    {
       "id": "STLFSI4",
-      "observation_date": "2026-12-04",
       "value": -0.4519,
+      "observation_date": "2026-12-04",
       "source_url": "https://fred.stlouisfed.org/series/STLFSI4",
       "status": "verified"
     },
     {
       "id": "NFCI",
-      "observation_date": "2026-12-04",
       "value": -0.422,
+      "observation_date": "2026-12-04",
       "source_url": "https://fred.stlouisfed.org/series/NFCI",
       "status": "verified"
     },
     {
       "id": "ANFCI",
-      "observation_date": "2026-12-04",
       "value": -0.455,
+      "observation_date": "2026-12-04",
       "source_url": "https://fred.stlouisfed.org/series/ANFCI",
       "status": "verified"
     },
@@ -79,16 +86,43 @@
       "id": "OFR_FSI",
       "source_url": "https://www.financialresearch.gov/financial-stress-index/",
       "status": "value_unavailable"
+    },
+    {
+      "id": "FOMC",
+      "observation_date": "2026-12-09",
+      "value": {
+        "iorb_effective_dec10": 4.15,
+        "standing_repo": 4.25
+      },
+      "source_url": "https://www.federalreserve.gov/monetarypolicy/files/monetary20261209a1.pdf",
+      "status": "verified_policy_context"
+    },
+    {
+      "id": "FSOC",
+      "observation_date": "2026-12-09",
+      "source_url": "https://content.govdelivery.com/accounts/USTREAS/bulletins/435c580",
+      "status": "agenda_verified_not_outcome"
+    },
+    {
+      "id": "BGCR",
+      "source_url": "https://fred.stlouisfed.org/series/BGCR",
+      "status": "unavailable"
+    },
+    {
+      "id": "TGCR",
+      "source_url": "https://fred.stlouisfed.org/series/TGCR",
+      "status": "unavailable"
     }
   ],
   "missing": [
-    "natural run list API rejected",
+    "natural run history",
     "OFR FSI value",
     "MOVE",
-    "repo breadth and dollar funding",
-    "DGS30 and Treasury liquidity",
+    "BGCR/TGCR and dollar funding breadth",
+    "Treasury liquidity",
     "equity drawdowns",
-    "current institutional contagion, private credit, CRE, energy and central bank primary announcements",
-    "historical threshold and delivery comparison"
-  ]
+    "full institutional contagion/private credit/CRE/energy review",
+    "historical thresholds and delivery comparison"
+  ],
+  "notes": "SOFR rise coincides with scheduled policy rate increase; no sufficient new positive four-gate evidence in verified subset."
 }
