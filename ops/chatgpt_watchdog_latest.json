@@ -2,79 +2,108 @@
   "schema": "fcews.chatgpt.watchdog.v1",
   "origin": "automation_unverified_schedule",
   "scheduled_for_utc": null,
-  "checked_at_utc": "2026-12-13T06:28:13Z",
+  "checked_at_utc": "2026-12-13T07:28:12Z",
   "operational_only": true,
   "authorizes_notification": false,
-  "last_successful_scheduled_poll_utc": "2026-12-10T09:58:36.938579Z",
+  "last_successful_scheduled_poll_utc": "2026-12-10T09:58:36.938579+00:00",
   "run_id": "49060801694",
-  "heartbeat_age_minutes": 190,
-  "natural_run_intervals_minutes": null,
+  "heartbeat_age_minutes": 249.72,
+  "last_success_age_minutes": 4169.58,
+  "natural_run_intervals": null,
   "full_poll_completed": false,
   "coverage": "partial",
   "four_gate_review": "partial",
   "decision": "unknown",
   "delivery_status": "unknown",
-  "official_evidence": [
+  "candidate_count": 0,
+  "evidence": [
     {
-      "series": "BAMLH0A0HYM2",
+      "channel": "credit",
+      "source_url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
       "observation_date": "2026-12-10",
       "value": 3.76,
-      "source_url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
-      "status": "observed"
+      "status": "checked_below_crisis_pressure"
     },
     {
-      "series": "VIXCLS",
-      "observation_date": "2026-12-10",
-      "value": 26.23,
-      "source_url": "https://fred.stlouisfed.org/series/VIXCLS",
-      "status": "observed"
+      "channel": "volatility",
+      "source_url": "https://www.cboe.com/tradable-products/vix",
+      "observation_date": "2026-12-11",
+      "value": 23.25,
+      "status": "checked_elevated"
     },
     {
-      "series": "DGS10",
-      "observation_date": "2026-12-10",
-      "value": 4.93,
-      "source_url": "https://fred.stlouisfed.org/series/DGS10",
-      "status": "observed"
+      "channel": "volatility",
+      "source_url": "https://www.cboe.com/markets/us/futures/market-statistics/settlement/futures/daily/",
+      "observation_date": "2026-12-11",
+      "value": {
+        "front": 23.2551,
+        "second": 22.6516
+      },
+      "status": "checked_backwardation_narrowing"
     },
     {
-      "series": "SOFR",
+      "channel": "funding",
+      "source_url": "https://fred.stlouisfed.org/series/SOFR",
       "observation_date": "2026-12-10",
       "value": 4.15,
-      "source_url": "https://fred.stlouisfed.org/series/SOFR",
-      "status": "observed"
+      "status": "checked_policy_rate_aligned"
     },
     {
-      "series": "STLFSI4",
-      "observation_date": "2026-12-04",
-      "value": -0.4519,
-      "source_url": "https://fred.stlouisfed.org/series/STLFSI4",
-      "status": "observed"
+      "channel": "funding",
+      "source_url": "https://www.newyorkfed.org/medialibrary/media/markets/fomc-statement-20261209.pdf",
+      "observation_date": "2026-12-09",
+      "value": {
+        "iorb": 4.15,
+        "srf": 4.25
+      },
+      "status": "checked_policy_change"
     },
     {
-      "series": "NFCI",
+      "channel": "composite",
+      "source_url": "https://fred.stlouisfed.org/series/NFCI",
       "observation_date": "2026-12-04",
       "value": -0.422,
-      "source_url": "https://fred.stlouisfed.org/series/NFCI",
-      "status": "observed"
+      "status": "checked_below_average"
     },
     {
-      "series": "ANFCI",
+      "channel": "composite",
+      "source_url": "https://fred.stlouisfed.org/graph/?g=1XRXa",
       "observation_date": "2026-12-04",
-      "value": -0.455,
-      "source_url": "https://fred.stlouisfed.org/series/ANFCI",
-      "status": "observed"
+      "value": -0.4519,
+      "status": "checked_below_average"
+    },
+    {
+      "channel": "sovereign",
+      "source_url": "https://fred.stlouisfed.org/series/DGS10",
+      "observation_date": "2026-12-10",
+      "value": 4.93,
+      "status": "checked_elevated"
+    },
+    {
+      "channel": "sovereign",
+      "source_url": "https://fred.stlouisfed.org/series/DGS30",
+      "observation_date": "2026-12-10",
+      "value": 5.3,
+      "status": "checked_elevated"
+    },
+    {
+      "channel": "composite",
+      "source_url": "https://www.financialresearch.gov/financial-stress-index/",
+      "status": "page_read_value_unavailable"
     }
   ],
   "missing": [
-    "OFR FSI current value",
+    "current OFR FSI value",
+    "current ANFCI",
     "MOVE",
-    "Cboe term structure",
-    "repo and dollar funding breadth",
-    "Treasury liquidity",
-    "equity drawdowns",
-    "institutional contagion and energy emergency review",
-    "natural run history",
-    "historical threshold comparison"
+    "VIX9D/VIX3M",
+    "BGCR/TGCR current",
+    "dollar funding and Treasury liquidity",
+    "official equity drawdowns",
+    "current institutional contagion and private credit/CRE regulatory evidence",
+    "energy disruption primary evidence",
+    "natural run intervals",
+    "historical user alert comparison"
   ],
-  "notes": "Feed and heartbeat read; collect failure. Official FRED observations show credit and volatility rising and SOFR +24bp on Dec 10, but no verified dual threshold. OFR and Cboe landing pages read without current values; NY Fed dashboard stale."
+  "notes": "No independently sufficient positive gate established in partial review; SOFR increase coincides with policy rate increase. No inference of continuous coverage."
 }
