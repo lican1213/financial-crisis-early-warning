@@ -2,29 +2,21 @@
   "schema": "fcews.chatgpt.watchdog.v1",
   "origin": "automation_unverified_schedule",
   "scheduled_for_utc": null,
-  "checked_at_utc": "2026-12-13T16:28:13Z",
+  "checked_at_utc": "2026-12-13T17:28:12Z",
   "operational_only": true,
   "authorizes_notification": false,
   "github": {
     "last_successful_scheduled_poll_utc": "2026-12-10T09:58:36.938579+00:00",
     "run_id": "49090792679",
     "run_id_is_failed_collection_attempt": true,
-    "heartbeat_age_minutes": 441,
-    "last_success_age_minutes": 4710,
+    "heartbeat_age_minutes": 501,
+    "last_success_age_minutes": 4770,
     "natural_run_intervals": null,
     "continuous_24h": null,
     "full_poll_completed": false,
     "candidate_count": 0
   },
   "official_evidence": [
-    {
-      "channel": "credit",
-      "series": "BAMLH0A0HYM2",
-      "observation_date": "2026-12-10",
-      "value": 3.76,
-      "source_url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
-      "status": "observed"
-    },
     {
       "channel": "volatility",
       "series": "VIXCLS",
@@ -74,31 +66,49 @@
       "status": "observed"
     },
     {
+      "channel": "credit",
+      "source_url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
+      "status": "page_read_value_unavailable"
+    },
+    {
       "channel": "composite",
       "source_url": "https://www.financialresearch.gov/financial-stress-index/",
       "status": "page_read_value_unavailable"
     },
     {
+      "channel": "funding",
+      "source_url": "https://www.newyorkfed.org/medialibrary/media/markets/fomc-statement-20261209.pdf",
+      "observation_date": "2026-12-09",
+      "status": "policy_rate_change_verified"
+    },
+    {
+      "channel": "funding",
+      "source_url": "https://rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64189",
+      "observation_date": "2026-12-11",
+      "status": "announced_repo_auction_not_contagion_evidence"
+    },
+    {
       "channel": "institutional_contagion",
-      "source_url": "https://www.federalreserve.gov/newsevents/pressreleases.htm",
-      "status": "index_only_not_complete"
+      "source_url": "https://content.govdelivery.com/accounts/USTREAS/bulletins/435c580",
+      "observation_date": "2026-12-09",
+      "status": "meeting_advisory_only"
     }
   ],
   "coverage": "partial",
   "four_gate_review": "partial",
   "missing": [
-    "OFR FSI latest value",
-    "MOVE",
-    "VIX term structure",
+    "latest credit value",
+    "OFR FSI value",
+    "MOVE and volatility term structure",
     "BGCR/TGCR and dollar funding spreads",
-    "Treasury liquidity and 30Y",
+    "30Y and Treasury liquidity",
     "equity drawdowns",
     "complete institutional and sovereign event review",
     "private credit and CRE",
     "energy disruptions",
-    "central bank emergency measures",
+    "complete central bank emergency review",
     "natural run intervals",
-    "historical threshold and delivery dedup verification"
+    "historical thresholds and delivery dedup"
   ],
   "decision": "unknown",
   "delivery_status": "unknown"
