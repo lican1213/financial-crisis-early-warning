@@ -2,14 +2,14 @@
   "schema": "fcews.chatgpt.watchdog.v1",
   "origin": "automation_unverified_schedule",
   "scheduled_for_utc": null,
-  "checked_at_utc": "2026-12-13T02:28:27.779Z",
+  "checked_at_utc": "2026-12-13T03:28:29.091Z",
   "operational_only": true,
   "authorizes_notification": false,
   "github": {
     "last_successful_scheduled_poll_utc": "2026-12-10T09:58:36.938579+00:00",
-    "run_id": "49024099460",
+    "run_id": "49060801694",
     "run_id_is_failed_latest_attempt": true,
-    "heartbeat_age_minutes": 3869.84735,
+    "heartbeat_age_minutes": 3929.8692166666665,
     "full_poll_completed": false,
     "natural_run_intervals": null,
     "continuous_24h": null,
@@ -17,17 +17,17 @@
   },
   "official_evidence": [
     {
-      "id": "BAMLH0A0HYM2",
-      "value": 3.76,
-      "observation_date": "2026-12-10",
-      "source_url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
-      "status": "read"
-    },
-    {
       "id": "VIXCLS",
       "value": 26.23,
       "observation_date": "2026-12-10",
       "source_url": "https://fred.stlouisfed.org/series/VIXCLS",
+      "status": "read"
+    },
+    {
+      "id": "STLFSI4",
+      "value": -0.4519,
+      "observation_date": "2026-12-04",
+      "source_url": "https://fred.stlouisfed.org/series/STLFSI4",
       "status": "read"
     },
     {
@@ -45,13 +45,6 @@
       "status": "read"
     },
     {
-      "id": "STLFSI4",
-      "value": -0.4519,
-      "observation_date": "2026-12-04",
-      "source_url": "https://fred.stlouisfed.org/series/STLFSI4",
-      "status": "read"
-    },
-    {
       "id": "DGS10",
       "value": 4.93,
       "observation_date": "2026-12-10",
@@ -59,14 +52,15 @@
       "status": "read"
     },
     {
-      "id": "SOFR",
-      "value": 4.15,
+      "id": "DGS30",
+      "value": 5.3,
       "observation_date": "2026-12-10",
-      "source_url": "https://alfred.stlouisfed.org/series?seid=SOFR",
+      "source_url": "https://fred.stlouisfed.org/series/DGS30",
       "status": "read"
     },
     {
       "id": "FOMC",
+      "observation_date": "2026-12-09",
       "value": {
         "IORB": 4.15,
         "target_range": [
@@ -74,29 +68,44 @@
           4.25
         ]
       },
-      "observation_date": "2026-12-09",
-      "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a1.htm?v=2",
+      "source_url": "https://www.federalreserve.gov/monetarypolicy/files/monetary20261209a1.pdf",
       "status": "read"
+    },
+    {
+      "id": "FSOC",
+      "observation_date": "2026-12-10",
+      "source_url": "https://content.govdelivery.com/accounts/USTREAS/bulletins/435c580",
+      "status": "agenda_read_not_event_confirmation"
     },
     {
       "id": "OFR_FSI",
       "source_url": "https://www.financialresearch.gov/financial-stress-index/",
+      "status": "value_unavailable"
+    },
+    {
+      "id": "SOFR",
+      "source_url": "https://www.newyorkfed.org/markets/reference-rates/sofr",
+      "status": "value_unavailable"
+    },
+    {
+      "id": "BAMLH0A0HYM2",
+      "source_url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
       "status": "value_unavailable"
     }
   ],
   "coverage": "partial",
   "four_gate_review": "partial",
   "missing": [
-    "natural run intervals",
+    "natural run intervals and independent Actions verification",
+    "credit OAS value",
     "OFR FSI value",
+    "SOFR BGCR TGCR and dollar funding values",
     "MOVE and volatility term structure",
-    "BGCR/TGCR and dollar funding",
-    "Treasury liquidity and 30-year yield",
-    "official equity drawdowns",
-    "institutional contagion, sovereign events, private credit, CRE, energy and payment coverage",
-    "historical threshold verification"
+    "Treasury liquidity",
+    "equity drawdowns",
+    "full institutional contagion sovereign payment private credit CRE energy coverage",
+    "historical thresholds and delivery history"
   ],
   "decision": "unknown",
-  "delivery_status": "unknown",
-  "notes": "Credit and volatility rose Dec 10; SOFR matches new IORB. No sufficient positive gate evidence in checked subset; incomplete coverage."
+  "delivery_status": "unknown"
 }
