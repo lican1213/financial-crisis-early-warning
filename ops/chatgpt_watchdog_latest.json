@@ -2,110 +2,62 @@
   "schema": "fcews.chatgpt.watchdog.v1",
   "origin": "automation_unverified_schedule",
   "scheduled_for_utc": null,
-  "checked_at_utc": "2026-12-13T03:28:29.091Z",
+  "checked_at_utc": "2026-12-13T04:28:11Z",
   "operational_only": true,
   "authorizes_notification": false,
-  "github": {
-    "last_successful_scheduled_poll_utc": "2026-12-10T09:58:36.938579+00:00",
-    "run_id": "49060801694",
-    "run_id_is_failed_latest_attempt": true,
-    "heartbeat_age_minutes": 3929.8692166666665,
-    "full_poll_completed": false,
-    "natural_run_intervals": null,
-    "continuous_24h": null,
-    "candidate_count": 0
-  },
-  "official_evidence": [
-    {
-      "id": "VIXCLS",
-      "value": 26.23,
-      "observation_date": "2026-12-10",
-      "source_url": "https://fred.stlouisfed.org/series/VIXCLS",
-      "status": "read"
-    },
-    {
-      "id": "STLFSI4",
-      "value": -0.4519,
-      "observation_date": "2026-12-04",
-      "source_url": "https://fred.stlouisfed.org/series/STLFSI4",
-      "status": "read"
-    },
-    {
-      "id": "NFCI",
-      "value": -0.422,
-      "observation_date": "2026-12-04",
-      "source_url": "https://fred.stlouisfed.org/series/NFCI",
-      "status": "read"
-    },
-    {
-      "id": "ANFCI",
-      "value": -0.455,
-      "observation_date": "2026-12-04",
-      "source_url": "https://fred.stlouisfed.org/series/ANFCI",
-      "status": "read"
-    },
-    {
-      "id": "DGS10",
-      "value": 4.93,
-      "observation_date": "2026-12-10",
-      "source_url": "https://fred.stlouisfed.org/series/DGS10",
-      "status": "read"
-    },
-    {
-      "id": "DGS30",
-      "value": 5.3,
-      "observation_date": "2026-12-10",
-      "source_url": "https://fred.stlouisfed.org/series/DGS30",
-      "status": "read"
-    },
-    {
-      "id": "FOMC",
-      "observation_date": "2026-12-09",
-      "value": {
-        "IORB": 4.15,
-        "target_range": [
-          4,
-          4.25
-        ]
-      },
-      "source_url": "https://www.federalreserve.gov/monetarypolicy/files/monetary20261209a1.pdf",
-      "status": "read"
-    },
-    {
-      "id": "FSOC",
-      "observation_date": "2026-12-10",
-      "source_url": "https://content.govdelivery.com/accounts/USTREAS/bulletins/435c580",
-      "status": "agenda_read_not_event_confirmation"
-    },
-    {
-      "id": "OFR_FSI",
-      "source_url": "https://www.financialresearch.gov/financial-stress-index/",
-      "status": "value_unavailable"
-    },
-    {
-      "id": "SOFR",
-      "source_url": "https://www.newyorkfed.org/markets/reference-rates/sofr",
-      "status": "value_unavailable"
-    },
-    {
-      "id": "BAMLH0A0HYM2",
-      "source_url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
-      "status": "value_unavailable"
-    }
-  ],
+  "last_successful_scheduled_poll_utc": "2026-12-10T09:58:36.938579+00:00",
+  "run_id": "49060801694",
+  "heartbeat_age_minutes": 69.7,
+  "last_success_age_minutes": 3990,
+  "natural_run_intervals": null,
   "coverage": "partial",
   "four_gate_review": "partial",
-  "missing": [
-    "natural run intervals and independent Actions verification",
-    "credit OAS value",
-    "OFR FSI value",
-    "SOFR BGCR TGCR and dollar funding values",
-    "MOVE and volatility term structure",
-    "Treasury liquidity",
-    "equity drawdowns",
-    "full institutional contagion sovereign payment private credit CRE energy coverage",
-    "historical thresholds and delivery history"
-  ],
   "decision": "unknown",
-  "delivery_status": "unknown"
+  "delivery_status": "unknown",
+  "evidence": [
+    {
+      "channel": "sovereign",
+      "source_url": "https://fred.stlouisfed.org/series/DGS10",
+      "observation_date": "2026-12-10",
+      "value": 4.93,
+      "status": "read"
+    },
+    {
+      "channel": "composite",
+      "source_url": "https://fred.stlouisfed.org/series/ANFCI/",
+      "observation_date": "2026-11-27",
+      "value": -0.428,
+      "status": "stale"
+    },
+    {
+      "channel": "composite",
+      "source_url": "https://fred.stlouisfed.org/series/STLFSI4/",
+      "observation_date": "2026-11-20",
+      "value": -0.0697,
+      "status": "stale"
+    },
+    {
+      "channel": "composite",
+      "source_url": "https://www.financialresearch.gov/financial-stress-index/",
+      "status": "current_value_unavailable"
+    },
+    {
+      "channel": "funding",
+      "source_url": "https://www.newyorkfed.org/medialibrary/media/markets/fomc-statement-20261209.pdf",
+      "observation_date": "2026-12-09",
+      "status": "policy_directive_read",
+      "standing_repo_rate": 4.25
+    }
+  ],
+  "missing": [
+    "current credit OAS",
+    "VIX/MOVE and term structure",
+    "current SOFR/BGCR/TGCR",
+    "current composite values",
+    "equity drawdowns",
+    "institutional contagion primary announcements",
+    "energy",
+    "private credit and CRE",
+    "natural run intervals"
+  ]
 }
