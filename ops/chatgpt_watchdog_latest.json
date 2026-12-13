@@ -2,14 +2,33 @@
   "schema": "fcews.chatgpt.watchdog.v1",
   "origin": "automation_unverified_schedule",
   "scheduled_for_utc": null,
-  "checked_at_utc": "2026-12-13T22:28:12Z",
+  "checked_at_utc": "2026-12-13T23:28:12Z",
   "operational_only": true,
   "authorizes_notification": false,
   "last_successful_scheduled_poll_utc": "2026-12-10T09:58:36.938579+00:00",
   "run_id": "49146957201",
-  "heartbeat_age_minutes": 239.86518333333333,
-  "last_success_age_minutes": 5069.584366666667,
-  "natural_run_intervals": null,
+  "heartbeat_age_minutes": 299.86518333333333,
+  "last_success_age_minutes": 5129.584366666667,
+  "natural_run_intervals": [
+    {
+      "from": "2026-12-12T20:44:55Z",
+      "to": "2026-12-13T03:18:04Z",
+      "minutes": 393.15,
+      "status": "both_failed"
+    },
+    {
+      "from": "2026-12-13T03:18:04Z",
+      "to": "2026-12-13T09:07:00Z",
+      "minutes": 348.93333333333334,
+      "status": "both_failed"
+    },
+    {
+      "from": "2026-12-13T09:07:00Z",
+      "to": "2026-12-13T18:27:56Z",
+      "minutes": 560.9333333333333,
+      "status": "both_failed"
+    }
+  ],
   "full_poll_completed": false,
   "coverage": "partial",
   "four_gate_review": "partial",
@@ -73,13 +92,17 @@
       "status": "verified"
     },
     {
-      "id": "VX",
+      "id": "SP500",
+      "value": 7066.17,
       "observation_date": "2026-12-11",
-      "value": {
-        "front": 23.2551,
-        "second": 22.6516
-      },
-      "source_url": "https://www.cboe.com/markets/us/futures/market-statistics/settlement/futures/daily/",
+      "source_url": "https://fred.stlouisfed.org/series/SP500",
+      "status": "verified"
+    },
+    {
+      "id": "NASDAQCOM",
+      "value": 23587.96,
+      "observation_date": "2026-12-11",
+      "source_url": "https://fred.stlouisfed.org/series/NASDAQCOM",
       "status": "verified"
     },
     {
@@ -91,38 +114,27 @@
       "id": "FOMC",
       "observation_date": "2026-12-09",
       "value": {
-        "iorb_effective_dec10": 4.15,
+        "iorb": 4.15,
         "standing_repo": 4.25
       },
-      "source_url": "https://www.federalreserve.gov/monetarypolicy/files/monetary20261209a1.pdf",
+      "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a1.htm",
       "status": "verified_policy_context"
     },
     {
-      "id": "FSOC",
-      "observation_date": "2026-12-09",
-      "source_url": "https://content.govdelivery.com/accounts/USTREAS/bulletins/435c580",
-      "status": "agenda_verified_not_outcome"
-    },
-    {
-      "id": "BGCR",
-      "source_url": "https://fred.stlouisfed.org/series/BGCR",
-      "status": "unavailable"
-    },
-    {
-      "id": "TGCR",
-      "source_url": "https://fred.stlouisfed.org/series/TGCR",
-      "status": "unavailable"
+      "id": "institutional_review",
+      "source_url": "https://www.federalreserve.gov/recentpostings.htm",
+      "status": "partial_regulator_review"
     }
   ],
   "missing": [
-    "natural run history",
     "OFR FSI value",
     "MOVE",
+    "Cboe current term structure",
     "BGCR/TGCR and dollar funding breadth",
     "Treasury liquidity",
-    "equity drawdowns",
+    "full equity drawdown history",
     "full institutional contagion/private credit/CRE/energy review",
-    "historical thresholds and delivery comparison"
+    "historical threshold and delivery comparison"
   ],
-  "notes": "SOFR rise coincides with scheduled policy rate increase; no sufficient new positive four-gate evidence in verified subset."
+  "notes": "No sufficient new positive four-gate evidence in verified subset. SOFR matches new IORB. Four observed natural attempts failed; full 24h continuity not established."
 }
