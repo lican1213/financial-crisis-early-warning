@@ -2,13 +2,13 @@
   "schema": "fcews.chatgpt.watchdog.v1",
   "origin": "automation_unverified_schedule",
   "scheduled_for_utc": null,
-  "checked_at_utc": "2026-12-13T07:28:12Z",
+  "checked_at_utc": "2026-12-13T09:28:11Z",
   "operational_only": true,
   "authorizes_notification": false,
   "last_successful_scheduled_poll_utc": "2026-12-10T09:58:36.938579+00:00",
-  "run_id": "49060801694",
-  "heartbeat_age_minutes": 249.72,
-  "last_success_age_minutes": 4169.58,
+  "run_id": "49090792679",
+  "heartbeat_age_minutes": 20.79,
+  "last_success_age_minutes": 4289.57,
   "natural_run_intervals": null,
   "full_poll_completed": false,
   "coverage": "partial",
@@ -22,41 +22,28 @@
       "source_url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
       "observation_date": "2026-12-10",
       "value": 3.76,
-      "status": "checked_below_crisis_pressure"
+      "status": "checked_widening"
     },
     {
       "channel": "volatility",
-      "source_url": "https://www.cboe.com/tradable-products/vix",
-      "observation_date": "2026-12-11",
-      "value": 23.25,
+      "source_url": "https://fred.stlouisfed.org/series/VIXCLS",
+      "observation_date": "2026-12-10",
+      "value": 26.23,
       "status": "checked_elevated"
-    },
-    {
-      "channel": "volatility",
-      "source_url": "https://www.cboe.com/markets/us/futures/market-statistics/settlement/futures/daily/",
-      "observation_date": "2026-12-11",
-      "value": {
-        "front": 23.2551,
-        "second": 22.6516
-      },
-      "status": "checked_backwardation_narrowing"
     },
     {
       "channel": "funding",
       "source_url": "https://fred.stlouisfed.org/series/SOFR",
       "observation_date": "2026-12-10",
       "value": 4.15,
-      "status": "checked_policy_rate_aligned"
+      "status": "checked_policy_aligned"
     },
     {
       "channel": "funding",
-      "source_url": "https://www.newyorkfed.org/medialibrary/media/markets/fomc-statement-20261209.pdf",
-      "observation_date": "2026-12-09",
-      "value": {
-        "iorb": 4.15,
-        "srf": 4.25
-      },
-      "status": "checked_policy_change"
+      "source_url": "https://fred.stlouisfed.org/series/IORB",
+      "observation_date": "2026-12-10",
+      "value": 4.15,
+      "status": "checked"
     },
     {
       "channel": "composite",
@@ -67,7 +54,14 @@
     },
     {
       "channel": "composite",
-      "source_url": "https://fred.stlouisfed.org/graph/?g=1XRXa",
+      "source_url": "https://fred.stlouisfed.org/series/ANFCI",
+      "observation_date": "2026-12-04",
+      "value": -0.455,
+      "status": "checked_below_average"
+    },
+    {
+      "channel": "composite",
+      "source_url": "https://fred.stlouisfed.org/series/STLFSI4",
       "observation_date": "2026-12-04",
       "value": -0.4519,
       "status": "checked_below_average"
@@ -87,23 +81,40 @@
       "status": "checked_elevated"
     },
     {
+      "channel": "equity",
+      "source_url": "https://fred.stlouisfed.org/series/SP500",
+      "observation_date": "2026-12-11",
+      "value": 7066.17,
+      "status": "checked_close"
+    },
+    {
+      "channel": "policy",
+      "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+      "observation_date": "2026-12-09",
+      "value": "25bp hike to 4–4.25%",
+      "status": "checked_regular_policy"
+    },
+    {
       "channel": "composite",
       "source_url": "https://www.financialresearch.gov/financial-stress-index/",
       "status": "page_read_value_unavailable"
+    },
+    {
+      "channel": "institutional",
+      "source_url": "https://www.fdic.gov/news/press-releases",
+      "status": "unavailable"
     }
   ],
   "missing": [
-    "current OFR FSI value",
-    "current ANFCI",
+    "OFR FSI value",
     "MOVE",
-    "VIX9D/VIX3M",
-    "BGCR/TGCR current",
+    "current Cboe term structure",
+    "BGCR/TGCR",
     "dollar funding and Treasury liquidity",
-    "official equity drawdowns",
-    "current institutional contagion and private credit/CRE regulatory evidence",
-    "energy disruption primary evidence",
-    "natural run intervals",
+    "full equity drawdowns",
+    "institutional contagion, private credit/CRE and energy primary evidence",
+    "natural run intervals (API rejected)",
     "historical user alert comparison"
   ],
-  "notes": "No independently sufficient positive gate established in partial review; SOFR increase coincides with policy rate increase. No inference of continuous coverage."
+  "notes": "No independently sufficient positive gate established. Credit and VIX rose on Dec 10; SOFR equals IORB following regular policy hike. Partial review does not establish absence of risk."
 }
