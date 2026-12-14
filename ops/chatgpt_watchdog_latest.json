@@ -2,15 +2,15 @@
   "schema": "fcews.chatgpt.watchdog.v1",
   "origin": "automation_unverified_schedule",
   "scheduled_for_utc": null,
-  "checked_at_utc": "2026-12-14T00:28:12Z",
+  "checked_at_utc": "2026-12-14T01:28:12Z",
   "operational_only": true,
   "authorizes_notification": false,
   "github": {
     "last_successful_scheduled_poll_utc": "2026-12-10T09:58:36.938579+00:00",
-    "run_id": "49146957201",
+    "run_id": "49188229977",
     "run_attempt": 1,
-    "heartbeat_age_minutes": 359.86518333333333,
-    "last_success_age_minutes": 5189.584366666667,
+    "heartbeat_age_minutes": 32.133966666666666,
+    "last_success_age_minutes": 5249.584366666667,
     "full_poll_completed": false,
     "natural_run_intervals": null,
     "continuous_24h": null,
@@ -75,6 +75,14 @@
       "status": "observed"
     },
     {
+      "channel": "volatility",
+      "series": "VIXCLS",
+      "observation_date": "2026-12-10",
+      "value": 26.23,
+      "source_url": "https://fred.stlouisfed.org/series/VIXCLS",
+      "status": "observed"
+    },
+    {
       "channel": "equity",
       "series": "SP500",
       "observation_date": "2026-12-11",
@@ -88,14 +96,6 @@
       "observation_date": "2026-12-11",
       "value": 23587.96,
       "source_url": "https://fred.stlouisfed.org/series/NASDAQCOM",
-      "status": "observed"
-    },
-    {
-      "channel": "volatility",
-      "series": "VIX",
-      "observation_date": "2026-12-11",
-      "value": 23.25,
-      "source_url": "https://www.cboe.com/tradable-products/vix/",
       "status": "observed"
     },
     {
@@ -114,6 +114,16 @@
       "series": "OFR FSI",
       "source_url": "https://www.financialresearch.gov/financial-stress-index/",
       "status": "page_read_value_unavailable"
+    },
+    {
+      "channel": "institution",
+      "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/2026-press.htm",
+      "status": "partial_review_no_qualifying_event_identified"
+    },
+    {
+      "channel": "institution",
+      "source_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-11/html/2026-25188.htm",
+      "status": "regulatory_meeting_notice_not_crisis"
     }
   ],
   "coverage": "partial",
@@ -125,7 +135,7 @@
     "VIX9D/VIX3M",
     "dollar funding and Treasury liquidity",
     "full equity drawdowns",
-    "current institution contagion, private credit, CRE, energy and emergency central bank announcements",
+    "global institution contagion, private credit, CRE, energy and emergency central bank announcements",
     "natural run intervals",
     "historical threshold and delivery comparison"
   ],
