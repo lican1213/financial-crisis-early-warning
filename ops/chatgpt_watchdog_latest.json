@@ -2,13 +2,13 @@
   "schema": "fcews.chatgpt.watchdog.v1",
   "origin": "automation_unverified_schedule",
   "scheduled_for_utc": null,
-  "checked_at_utc": "2026-12-14T05:28:11Z",
+  "checked_at_utc": "2026-12-14T06:28:23Z",
   "operational_only": true,
   "authorizes_notification": false,
   "github": {
     "last_successful_scheduled_poll_utc": "2026-12-10T09:58:36.938579+00:00",
     "run_id": "49188229977",
-    "heartbeat_age_minutes": 272.1173,
+    "heartbeat_age_minutes": 332.3173,
     "full_poll_completed": false,
     "natural_run_intervals": null,
     "continuous_24h": null,
@@ -96,23 +96,26 @@
       "status": "observed"
     },
     {
-      "channel": "funding",
-      "source_url": "https://www.newyorkfed.org/markets/domestic-market-operations/monetary-policy-implementation/treasury-securities/treasury-securities-operational-details",
-      "observation_date": "2026-12-14",
-      "value": 10,
-      "unit": "USD billion planned reserve management purchases through 2027-01-14",
-      "status": "planned_not_emergency_evidence"
-    },
-    {
       "channel": "composite",
       "source_url": "https://www.financialresearch.gov/financial-stress-index/",
       "status": "page_read_value_unavailable"
     },
     {
+      "channel": "volatility",
+      "source_url": "https://www.cboe.com/tradable-products/vix/vix-historical-data",
+      "status": "page_read_term_values_unavailable"
+    },
+    {
       "channel": "institution",
-      "source_url": "https://content.govdelivery.com/accounts/USTREAS/bulletins/435c580",
+      "source_url": "https://www.fsb.org/?content_type=",
       "observation_date": "2026-12-09",
-      "status": "meeting_advisory_not_contagion_evidence"
+      "status": "consultation_not_contagion_event"
+    },
+    {
+      "channel": "institution",
+      "source_url": "https://www.bankingsupervision.europa.eu/press/speeches/date/2026/html/ssm.sp261119~e75c4ff195.en.html",
+      "observation_date": "2026-11-19",
+      "status": "supervisory_background_not_new_event"
     }
   ],
   "coverage": "partial",
@@ -122,8 +125,8 @@
     "MOVE and volatility term structure",
     "BGCR/TGCR and broader dollar funding",
     "Treasury liquidity",
-    "equity historical peak and global indices",
-    "global institution contagion, CRE, private credit, energy",
+    "global equity and historical peaks",
+    "current global institutional contagion, CRE, private credit, energy and emergency measures",
     "historical thresholds and delivery comparison",
     "natural run intervals"
   ],
