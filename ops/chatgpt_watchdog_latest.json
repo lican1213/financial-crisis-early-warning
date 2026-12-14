@@ -2,120 +2,102 @@
   "schema": "fcews.chatgpt.watchdog.v1",
   "origin": "automation_unverified_schedule",
   "scheduled_for_utc": null,
-  "checked_at_utc": "2026-12-14T20:28:11Z",
+  "checked_at_utc": "2026-12-14T21:28:12Z",
   "operational_only": true,
   "authorizes_notification": false,
   "github": {
-    "last_successful_scheduled_poll_utc": "2026-12-10T09:58:36.938579Z",
+    "last_successful_scheduled_poll_utc": "2026-12-10T09:58:36.938579+00:00",
     "run_id": "49324635016",
-    "heartbeat_age_minutes": 6390,
-    "natural_run_intervals": null,
+    "heartbeat_age_minutes": 347.6,
+    "last_success_age_minutes": 6450,
     "full_poll_completed": false,
-    "candidate_count": 0
+    "natural_run_intervals_minutes": null,
+    "continuous_24h": null
   },
   "coverage": "partial",
   "four_gate_review": "partial",
   "decision": "unknown",
   "delivery_status": "unknown",
-  "official_evidence": [
-    {
-      "id": "BAMLH0A0HYM2",
+  "evidence": {
+    "credit": {
+      "source_url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
       "observation_date": "2026-12-11",
       "value": 3.8,
-      "source_url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
-      "status": "observed"
+      "status": "verified"
     },
-    {
-      "id": "VIXCLS",
+    "volatility": {
+      "source_url": "https://fred.stlouisfed.org/series/VIXCLS",
       "observation_date": "2026-12-11",
       "value": 23.25,
-      "source_url": "https://fred.stlouisfed.org/series/VIXCLS",
-      "status": "observed"
+      "status": "verified"
     },
-    {
-      "id": "SOFR",
+    "vx": {
+      "source_url": "https://www.cboe.com/markets/us/futures/market-statistics/settlement/futures/daily",
+      "observation_date": "2026-12-14",
+      "front": 24.0674,
+      "second": 23.1642,
+      "status": "verified_backwardation"
+    },
+    "funding": {
+      "source_url": "https://fred.stlouisfed.org/series/SOFR",
       "observation_date": "2026-12-11",
       "value": 4.13,
-      "source_url": "https://fred.stlouisfed.org/series/SOFR",
-      "status": "observed"
+      "status": "verified"
     },
-    {
-      "id": "NFCI",
-      "observation_date": "2026-12-04",
-      "value": -0.422,
-      "source_url": "https://fred.stlouisfed.org/series/NFCI",
-      "status": "observed"
-    },
-    {
-      "id": "ANFCI",
-      "observation_date": "2026-12-04",
-      "value": -0.455,
-      "source_url": "https://fred.stlouisfed.org/series/ANFCI",
-      "status": "observed"
-    },
-    {
-      "id": "STLFSI4",
-      "observation_date": "2026-12-04",
-      "value": -0.4519,
-      "source_url": "https://fred.stlouisfed.org/series/STLFSI4",
-      "status": "observed"
-    },
-    {
-      "id": "DGS10",
+    "system": [
+      {
+        "source_url": "https://fred.stlouisfed.org/series/STLFSI4",
+        "observation_date": "2026-12-04",
+        "value": -0.4519,
+        "status": "verified"
+      },
+      {
+        "source_url": "https://fred.stlouisfed.org/series/NFCI",
+        "observation_date": "2026-12-04",
+        "value": -0.422,
+        "status": "verified"
+      },
+      {
+        "source_url": "https://fred.stlouisfed.org/series/ANFCI",
+        "observation_date": "2026-12-04",
+        "value": -0.455,
+        "status": "verified"
+      },
+      {
+        "source_url": "https://www.financialresearch.gov/financial-stress-index/",
+        "status": "value_unavailable"
+      }
+    ],
+    "sovereign": {
+      "source_url": "https://fred.stlouisfed.org/series/DGS10",
       "observation_date": "2026-12-10",
       "value": 4.93,
-      "source_url": "https://fred.stlouisfed.org/series/DGS10",
-      "status": "observed"
+      "status": "verified"
     },
-    {
-      "id": "DGS30",
+    "institutions": {
+      "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/2026-press.htm",
+      "status": "partial_review_no_qualifying_event_found"
+    },
+    "policy": {
+      "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a1.htm",
       "observation_date": "2026-12-10",
-      "value": 5.3,
-      "source_url": "https://fred.stlouisfed.org/series/DGS30",
-      "status": "observed"
-    },
-    {
-      "id": "SP500",
-      "observation_date": "2026-12-11",
-      "value": 7066.17,
-      "source_url": "https://fred.stlouisfed.org/series/SP500",
-      "status": "observed"
-    },
-    {
-      "id": "NASDAQCOM",
-      "observation_date": "2026-12-11",
-      "value": 23587.96,
-      "source_url": "https://fred.stlouisfed.org/series/NASDAQCOM",
-      "status": "observed"
-    },
-    {
-      "id": "ABC_bank",
-      "observation_date": "2026-12-14",
-      "source_url": "https://centralbank.go.ke/wp-content/uploads/comm_12749/Press-Release-ABC-Bank-Receivership-December-2026.pdf",
-      "status": "receivership_confirmed_cross_market_contagion_unverified"
-    },
-    {
-      "id": "OFR_FSI",
-      "source_url": "https://www.financialresearch.gov/financial-stress-index/",
-      "status": "page_read_value_unavailable"
-    },
-    {
-      "id": "VIX_term",
-      "source_url": "https://www.cboe.com/tradable-products/vix/term-structure",
-      "status": "page_read_values_unavailable"
+      "iorb": 4.15,
+      "standing_repo_rate": 4.25,
+      "status": "verified"
     }
-  ],
+  },
   "missing": [
-    "OFR value",
+    "natural run list API rejected",
+    "OFR latest value",
     "MOVE",
-    "VIX term values",
-    "BGCR/TGCR",
-    "dollar funding spreads",
-    "Treasury liquidity",
-    "full equity drawdowns",
-    "ABC cross-market exposures",
-    "comprehensive institutional/payment/private credit/CRE/energy/emergency measures",
-    "natural run intervals",
-    "full four-gate review"
-  ]
+    "VIX9D/VIX3M",
+    "TGCR/BGCR independent values",
+    "dollar cross-currency funding",
+    "Treasury liquidity and latest long yields",
+    "official equity drawdown",
+    "global fund sovereign payment contagion full review",
+    "private credit CRE energy full review",
+    "same-basis overall rating and historical notification dedup"
+  ],
+  "notes": "No sufficient positive four-gate evidence found; incomplete coverage not normal. Credit spread widened to 3.80, SOFR below standing repo rate, VX backwardation not independent of VIX. No notification authorized."
 }
