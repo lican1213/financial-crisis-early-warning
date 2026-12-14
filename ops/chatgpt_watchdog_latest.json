@@ -2,13 +2,13 @@
   "schema": "fcews.chatgpt.watchdog.v1",
   "origin": "automation_unverified_schedule",
   "scheduled_for_utc": null,
-  "checked_at_utc": "2026-12-14T18:28:13Z",
+  "checked_at_utc": "2026-12-14T19:28:12Z",
   "operational_only": true,
   "authorizes_notification": false,
   "github": {
     "last_successful_scheduled_poll_utc": "2026-12-10T09:58:36.938579Z",
     "run_id": "49324635016",
-    "heartbeat_age_minutes": 6270,
+    "heartbeat_age_minutes": 6330,
     "natural_run_intervals": null,
     "full_poll_completed": false,
     "candidate_count": 0
@@ -20,51 +20,44 @@
   "official_evidence": [
     {
       "id": "BAMLH0A0HYM2",
-      "source_url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
       "observation_date": "2026-12-11",
       "value": 3.8,
+      "source_url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
       "status": "observed"
     },
     {
       "id": "SOFR",
-      "source_url": "https://fred.stlouisfed.org/series/SOFR",
       "observation_date": "2026-12-11",
       "value": 4.13,
+      "source_url": "https://fred.stlouisfed.org/series/SOFR",
+      "status": "observed"
+    },
+    {
+      "id": "VIXCLS",
+      "observation_date": "2026-12-11",
+      "value": 23.25,
+      "source_url": "https://fred.stlouisfed.org/series/VIXCLS",
       "status": "observed"
     },
     {
       "id": "DGS10",
-      "source_url": "https://fred.stlouisfed.org/series/DGS10",
       "observation_date": "2026-12-10",
       "value": 4.93,
-      "status": "observed"
-    },
-    {
-      "id": "DGS30",
-      "source_url": "https://fred.stlouisfed.org/series/DGS30",
-      "observation_date": "2026-12-10",
-      "value": 5.3,
-      "status": "observed"
-    },
-    {
-      "id": "STLFSI4",
-      "source_url": "https://fred.stlouisfed.org/series/STLFSI4",
-      "observation_date": "2026-12-04",
-      "value": -0.4519,
+      "source_url": "https://fred.stlouisfed.org/series/DGS10",
       "status": "observed"
     },
     {
       "id": "NFCI",
-      "source_url": "https://fred.stlouisfed.org/series/NFCI",
       "observation_date": "2026-12-04",
       "value": -0.422,
+      "source_url": "https://fred.stlouisfed.org/series/NFCI",
       "status": "observed"
     },
     {
-      "id": "ANFCI",
-      "source_url": "https://fred.stlouisfed.org/series/ANFCI",
+      "id": "STLFSI4",
       "observation_date": "2026-12-04",
-      "value": -0.455,
+      "value": -0.4519,
+      "source_url": "https://fred.stlouisfed.org/series/STLFSI4",
       "status": "observed"
     },
     {
@@ -73,29 +66,23 @@
       "status": "page_read_value_unavailable"
     },
     {
-      "id": "VIX",
-      "source_url": "https://www.cboe.com/tradable-products/vix/",
-      "observation_date": "2026-12-11",
-      "value": 23.25,
-      "status": "previous_close_read"
-    },
-    {
       "id": "institutional_contagion",
-      "source_url": "https://www.financialresearch.gov/bank-systemic-risk-monitor/ofr-contagion-index/",
-      "status": "page_read_current_event_not_verified"
+      "source_url": "https://www.fsb.org/?content_type=",
+      "status": "consultation_on_nonbank_leverage_not_confirmed_contagion_event"
     }
   ],
   "missing": [
     "OFR FSI value",
+    "ANFCI",
     "MOVE",
-    "VIX term structure values",
+    "VIX term structure",
     "BGCR/TGCR and dollar funding spreads",
-    "Treasury liquidity",
+    "DGS30 and Treasury liquidity",
     "equity drawdowns",
-    "current bank/fund/sovereign/payment events",
+    "current institutional and payment events comprehensive verification",
     "private credit/CRE",
     "energy disruptions",
-    "central bank emergency measures",
+    "central bank emergency measures comprehensive verification",
     "natural run intervals",
     "full four-gate review"
   ]
