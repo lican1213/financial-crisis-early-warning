@@ -2,13 +2,13 @@
   "schema": "fcews.chatgpt.watchdog.v1",
   "origin": "automation_unverified_schedule",
   "scheduled_for_utc": null,
-  "checked_at_utc": "2026-12-14T14:28:12Z",
+  "checked_at_utc": "2026-12-14T15:28:13Z",
   "operational_only": true,
   "authorizes_notification": false,
   "last_successful_scheduled_poll_utc": "2026-12-10T09:58:36.938579Z",
   "run_id": "49242623085",
-  "heartbeat_age_minutes": 371,
-  "last_success_age_minutes": 6030,
+  "heartbeat_age_minutes": 430,
+  "last_success_age_minutes": 6089,
   "natural_run_intervals": null,
   "full_poll_completed": false,
   "coverage": "partial",
@@ -17,10 +17,31 @@
   "delivery_status": "unknown",
   "official_evidence": [
     {
-      "channel": "sovereign",
-      "url": "https://fred.stlouisfed.org/series/DGS10",
+      "channel": "credit",
+      "url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
       "observation_date": "2026-12-10",
-      "value": 4.93,
+      "value": 3.76,
+      "status": "observed"
+    },
+    {
+      "channel": "volatility",
+      "url": "https://www.cboe.com/tradable-products/vix/",
+      "observation_date": "2026-12-11",
+      "value": 23.25,
+      "status": "observed"
+    },
+    {
+      "channel": "funding",
+      "url": "https://fred.stlouisfed.org/series/SOFR",
+      "observation_date": "2026-12-11",
+      "value": 4.13,
+      "status": "observed"
+    },
+    {
+      "channel": "composite",
+      "url": "https://fred.stlouisfed.org/series/STLFSI4",
+      "observation_date": "2026-12-04",
+      "value": -0.4519,
       "status": "observed"
     },
     {
@@ -38,11 +59,32 @@
       "status": "observed"
     },
     {
-      "channel": "funding",
-      "url": "https://www.newyorkfed.org/markets/reference-rates/tgcr",
-      "observation_date": "2026-11-25",
-      "value": 3.93,
-      "status": "stale"
+      "channel": "sovereign",
+      "url": "https://fred.stlouisfed.org/series/DGS10",
+      "observation_date": "2026-12-10",
+      "value": 4.93,
+      "status": "observed"
+    },
+    {
+      "channel": "sovereign",
+      "url": "https://fred.stlouisfed.org/series/DGS30",
+      "observation_date": "2026-12-10",
+      "value": 5.3,
+      "status": "observed"
+    },
+    {
+      "channel": "equity",
+      "url": "https://fred.stlouisfed.org/series/SP500",
+      "observation_date": "2026-12-11",
+      "value": 7066.17,
+      "status": "observed"
+    },
+    {
+      "channel": "equity",
+      "url": "https://fred.stlouisfed.org/series/NASDAQCOM",
+      "observation_date": "2026-12-11",
+      "value": 23587.96,
+      "status": "observed"
     },
     {
       "channel": "institutional",
@@ -51,35 +93,32 @@
       "status": "consultation_not_crisis_event"
     },
     {
-      "url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
-      "status": "page_read_value_unverified"
+      "channel": "funding",
+      "url": "https://www.newyorkfed.org/markets/domestic-market-operations/monetary-policy-implementation/treasury-securities/treasury-securities-operational-details",
+      "status": "planned_reserve_management_not_emergency",
+      "publication_date": "2026-12-14"
     },
     {
-      "url": "https://fred.stlouisfed.org/series/VIXCLS",
-      "status": "page_read_value_unverified"
-    },
-    {
-      "url": "https://fred.stlouisfed.org/series/STLFSI4",
-      "status": "page_read_value_unverified"
-    },
-    {
+      "channel": "composite",
       "url": "https://www.financialresearch.gov/financial-stress-index/",
       "status": "page_read_value_unverified"
     },
     {
-      "url": "https://www.newyorkfed.org/markets/reference-rates/sofr",
+      "channel": "volatility",
+      "url": "https://www.cboe.com/tradable-products/vix/term-structure/",
       "status": "page_read_value_unverified"
     }
   ],
   "missing": [
-    "current credit spread",
-    "VIX/MOVE and term structure",
-    "current SOFR/BGCR/TGCR and dollar funding",
-    "OFR FSI/STLFSI4 values",
-    "Treasury liquidity and 30-year yield",
-    "equity drawdowns primary data",
+    "OFR FSI value",
+    "MOVE and volatility term structure",
+    "current BGCR/TGCR and dollar funding",
+    "Treasury liquidity",
+    "equity peak drawdowns",
     "comprehensive bank/fund/payment/private credit/CRE/energy/central bank event review",
-    "natural run intervals",
-    "historical alert comparison"
-  ]
+    "natural run intervals (API rejected)",
+    "historical alert comparison",
+    "same-date threshold verification"
+  ],
+  "assessment": "No independently sufficient positive gate evidence in retrieved material; SOFR rose versus Dec 9 but eased Dec 11; credit widened modestly; FSB consultation is not a realized contagion event. Incomplete coverage prevents definitive negative decision."
 }
