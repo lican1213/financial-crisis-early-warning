@@ -2,13 +2,13 @@
   "schema": "fcews.chatgpt.watchdog.v1",
   "origin": "automation_unverified_schedule",
   "scheduled_for_utc": null,
-  "checked_at_utc": "2026-12-14T15:28:13Z",
+  "checked_at_utc": "2026-12-14T16:28:13Z",
   "operational_only": true,
   "authorizes_notification": false,
   "last_successful_scheduled_poll_utc": "2026-12-10T09:58:36.938579Z",
-  "run_id": "49242623085",
-  "heartbeat_age_minutes": 430,
-  "last_success_age_minutes": 6089,
+  "run_id": "49324635016",
+  "heartbeat_age_minutes": 48,
+  "last_success_age_minutes": 6150,
   "natural_run_intervals": null,
   "full_poll_completed": false,
   "coverage": "partial",
@@ -19,15 +19,8 @@
     {
       "channel": "credit",
       "url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
-      "observation_date": "2026-12-10",
-      "value": 3.76,
-      "status": "observed"
-    },
-    {
-      "channel": "volatility",
-      "url": "https://www.cboe.com/tradable-products/vix/",
       "observation_date": "2026-12-11",
-      "value": 23.25,
+      "value": 3.8,
       "status": "observed"
     },
     {
@@ -35,6 +28,13 @@
       "url": "https://fred.stlouisfed.org/series/SOFR",
       "observation_date": "2026-12-11",
       "value": 4.13,
+      "status": "observed"
+    },
+    {
+      "channel": "sovereign",
+      "url": "https://fred.stlouisfed.org/series/DGS10",
+      "observation_date": "2026-12-10",
+      "value": 4.93,
       "status": "observed"
     },
     {
@@ -59,20 +59,6 @@
       "status": "observed"
     },
     {
-      "channel": "sovereign",
-      "url": "https://fred.stlouisfed.org/series/DGS10",
-      "observation_date": "2026-12-10",
-      "value": 4.93,
-      "status": "observed"
-    },
-    {
-      "channel": "sovereign",
-      "url": "https://fred.stlouisfed.org/series/DGS30",
-      "observation_date": "2026-12-10",
-      "value": 5.3,
-      "status": "observed"
-    },
-    {
       "channel": "equity",
       "url": "https://fred.stlouisfed.org/series/SP500",
       "observation_date": "2026-12-11",
@@ -87,16 +73,11 @@
       "status": "observed"
     },
     {
-      "channel": "institutional",
-      "url": "https://www.fsb.org/2026/12/fsb-consults-on-metrics-for-a-common-global-approach-to-monitoring-nonbank-leverage-in-sovereign-bond-markets/",
-      "publication_date": "2026-12-14",
-      "status": "consultation_not_crisis_event"
-    },
-    {
-      "channel": "funding",
-      "url": "https://www.newyorkfed.org/markets/domestic-market-operations/monetary-policy-implementation/treasury-securities/treasury-securities-operational-details",
-      "status": "planned_reserve_management_not_emergency",
-      "publication_date": "2026-12-14"
+      "channel": "volatility",
+      "url": "https://www.cboe.com/tradable-products/vix/",
+      "observation_date": "2026-12-11",
+      "value": 23.25,
+      "status": "observed"
     },
     {
       "channel": "composite",
@@ -104,21 +85,25 @@
       "status": "page_read_value_unverified"
     },
     {
+      "channel": "funding",
+      "url": "https://www.newyorkfed.org/markets/domestic-market-operations/monetary-policy-implementation/treasury-securities/treasury-securities-operational-details",
+      "status": "planned_reserve_management_not_emergency"
+    },
+    {
       "channel": "volatility",
-      "url": "https://www.cboe.com/tradable-products/vix/term-structure/",
+      "url": "https://www.cboe.com/markets/us/futures/market-statistics/settlement/futures/daily/",
       "status": "page_read_value_unverified"
     }
   ],
   "missing": [
     "OFR FSI value",
-    "MOVE and volatility term structure",
-    "current BGCR/TGCR and dollar funding",
-    "Treasury liquidity",
+    "MOVE and term structure",
+    "BGCR/TGCR and dollar funding",
+    "Treasury liquidity and 30-year yield",
     "equity peak drawdowns",
-    "comprehensive bank/fund/payment/private credit/CRE/energy/central bank event review",
+    "comprehensive institutional contagion and energy review",
     "natural run intervals (API rejected)",
-    "historical alert comparison",
-    "same-date threshold verification"
+    "historical alert comparison and same-date threshold verification"
   ],
-  "assessment": "No independently sufficient positive gate evidence in retrieved material; SOFR rose versus Dec 9 but eased Dec 11; credit widened modestly; FSB consultation is not a realized contagion event. Incomplete coverage prevents definitive negative decision."
+  "assessment": "Credit widened to 3.80%; SOFR eased from 4.15 to 4.13%; VIX fell to 23.25. No independently sufficient positive gate evidence retrieved; incomplete coverage prevents definitive negative decision."
 }
