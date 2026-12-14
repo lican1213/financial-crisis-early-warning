@@ -2,14 +2,14 @@
   "schema": "fcews.chatgpt.watchdog.v1",
   "origin": "automation_unverified_schedule",
   "scheduled_for_utc": null,
-  "checked_at_utc": "2026-12-14T21:28:12Z",
+  "checked_at_utc": "2026-12-14T22:28:12Z",
   "operational_only": true,
   "authorizes_notification": false,
   "github": {
     "last_successful_scheduled_poll_utc": "2026-12-10T09:58:36.938579+00:00",
     "run_id": "49324635016",
-    "heartbeat_age_minutes": 347.6,
-    "last_success_age_minutes": 6450,
+    "heartbeat_age_minutes": 407.60513333333336,
+    "last_success_age_minutes": 6509.584366666667,
     "full_poll_completed": false,
     "natural_run_intervals_minutes": null,
     "continuous_24h": null
@@ -30,13 +30,6 @@
       "observation_date": "2026-12-11",
       "value": 23.25,
       "status": "verified"
-    },
-    "vx": {
-      "source_url": "https://www.cboe.com/markets/us/futures/market-statistics/settlement/futures/daily",
-      "observation_date": "2026-12-14",
-      "front": 24.0674,
-      "second": 23.1642,
-      "status": "verified_backwardation"
     },
     "funding": {
       "source_url": "https://fred.stlouisfed.org/series/SOFR",
@@ -68,36 +61,41 @@
         "status": "value_unavailable"
       }
     ],
-    "sovereign": {
-      "source_url": "https://fred.stlouisfed.org/series/DGS10",
-      "observation_date": "2026-12-10",
-      "value": 4.93,
-      "status": "verified"
+    "sovereign": [
+      {
+        "source_url": "https://fred.stlouisfed.org/series/DGS10",
+        "observation_date": "2026-12-11",
+        "value": 4.88,
+        "status": "verified"
+      },
+      {
+        "source_url": "https://fred.stlouisfed.org/series/DGS30",
+        "observation_date": "2026-12-11",
+        "value": 5.26,
+        "status": "verified"
+      }
+    ],
+    "policy": {
+      "source_url": "https://www.newyorkfed.org/markets/domestic-market-operations/monetary-policy-implementation/treasury-securities/treasury-securities-operational-details",
+      "observation_date": "2026-12-14",
+      "status": "verified_planned_reserve_management_purchases_not_emergency",
+      "planned_additional_purchases_usd_bn": 10
     },
     "institutions": {
-      "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/2026-press.htm",
-      "status": "partial_review_no_qualifying_event_found"
-    },
-    "policy": {
-      "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a1.htm",
-      "observation_date": "2026-12-10",
-      "iorb": 4.15,
-      "standing_repo_rate": 4.25,
-      "status": "verified"
+      "source_url": "https://www.financialresearch.gov/bank-systemic-risk-monitor/ofr-contagion-index/",
+      "status": "value_unavailable"
     }
   },
   "missing": [
     "natural run list API rejected",
     "OFR latest value",
-    "MOVE",
-    "VIX9D/VIX3M",
-    "TGCR/BGCR independent values",
-    "dollar cross-currency funding",
-    "Treasury liquidity and latest long yields",
-    "official equity drawdown",
-    "global fund sovereign payment contagion full review",
+    "MOVE and volatility term structure",
+    "TGCR/BGCR current values and dollar funding",
+    "Treasury liquidity",
+    "official equity drawdowns",
+    "global institution and payment contagion full review",
     "private credit CRE energy full review",
-    "same-basis overall rating and historical notification dedup"
+    "same-basis rating and historical notification dedup"
   ],
-  "notes": "No sufficient positive four-gate evidence found; incomplete coverage not normal. Credit spread widened to 3.80, SOFR below standing repo rate, VX backwardation not independent of VIX. No notification authorized."
+  "notes": "No sufficient positive four-gate evidence found. Coverage incomplete; not a finding of normality. Credit widened, VIX and long yields eased on Dec 11. Feed candidate_count=0 not a veto."
 }
