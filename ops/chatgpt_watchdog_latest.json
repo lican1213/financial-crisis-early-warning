@@ -2,13 +2,13 @@
   "schema": "fcews.chatgpt.watchdog.v1",
   "origin": "automation_unverified_schedule",
   "scheduled_for_utc": null,
-  "checked_at_utc": "2026-12-14T08:28:11Z",
+  "checked_at_utc": "2026-12-14T09:28:14Z",
   "operational_only": true,
   "authorizes_notification": false,
   "last_successful_scheduled_poll_utc": "2026-12-10T09:58:36.938579Z",
   "run_id": "49242623085",
-  "heartbeat_age_minutes": 10.95,
-  "last_successful_poll_age_minutes": 5670,
+  "heartbeat_age_minutes": 70.9949,
+  "last_successful_poll_age_minutes": 5729.6177,
   "natural_run_intervals": null,
   "coverage": "partial",
   "four_gate_review": "partial",
@@ -17,65 +17,93 @@
   "evidence": [
     {
       "series": "BAMLH0A0HYM2",
-      "source_url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
       "observation_date": "2026-12-10",
       "value": 3.76,
-      "status": "verified"
-    },
-    {
-      "series": "VIXCLS",
-      "source_url": "https://fred.stlouisfed.org/series/VIXCLS",
-      "observation_date": "2026-12-10",
-      "value": 26.23,
+      "source_url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
       "status": "verified"
     },
     {
       "series": "SOFR",
-      "source_url": "https://fred.stlouisfed.org/series/SOFR",
       "observation_date": "2026-12-10",
       "value": 4.15,
+      "source_url": "https://fred.stlouisfed.org/series/SOFR",
       "status": "verified"
     },
     {
       "series": "DGS10",
-      "source_url": "https://fred.stlouisfed.org/series/DGS10",
       "observation_date": "2026-12-10",
       "value": 4.93,
+      "source_url": "https://fred.stlouisfed.org/series/DGS10",
       "status": "verified"
     },
     {
       "series": "DGS30",
-      "source_url": "https://fred.stlouisfed.org/series/DGS30",
       "observation_date": "2026-12-10",
       "value": 5.3,
+      "source_url": "https://fred.stlouisfed.org/series/DGS30",
       "status": "verified"
     },
     {
       "series": "STLFSI4",
-      "source_url": "https://fred.stlouisfed.org/series/STLFSI4",
       "observation_date": "2026-12-04",
       "value": -0.4519,
+      "source_url": "https://fred.stlouisfed.org/series/STLFSI4",
       "status": "verified"
     },
     {
       "series": "NFCI",
-      "source_url": "https://fred.stlouisfed.org/series/NFCI",
       "observation_date": "2026-12-04",
       "value": -0.422,
+      "source_url": "https://fred.stlouisfed.org/series/NFCI",
       "status": "verified"
     },
     {
       "series": "ANFCI",
+      "observation_date": "2026-12-04",
+      "value": -0.455,
       "source_url": "https://fred.stlouisfed.org/series/ANFCI",
-      "observation_date": "2026-11-27",
-      "value": -0.428,
-      "status": "stale"
+      "status": "verified"
+    },
+    {
+      "series": "VIX",
+      "observation_date": "2026-12-11",
+      "value": 23.25,
+      "source_url": "https://www.cboe.com/tradable-products/vix/",
+      "status": "verified"
+    },
+    {
+      "series": "VIX9D",
+      "observation_date": "2026-12-11",
+      "value": 23.29,
+      "source_url": "https://www.cboe.com/data/quotes/VIX9D/metrics",
+      "status": "verified"
+    },
+    {
+      "series": "VIX3M",
+      "observation_date": "2026-12-11",
+      "value": 24.22,
+      "source_url": "https://www.cboe.com/data/quotes/VIX3M/metrics",
+      "status": "verified"
+    },
+    {
+      "series": "VX_F2_minus_F1",
+      "observation_date": "2026-12-11",
+      "value": -0.6035,
+      "source_url": "https://www.cboe.com/markets/us/futures/market-statistics/settlement/futures/daily",
+      "status": "verified"
     },
     {
       "series": "SP500",
-      "source_url": "https://fred.stlouisfed.org/series/SP500",
       "observation_date": "2026-12-11",
       "value": 7066.17,
+      "source_url": "https://fred.stlouisfed.org/series/SP500",
+      "status": "verified"
+    },
+    {
+      "series": "NASDAQCOM",
+      "observation_date": "2026-12-11",
+      "value": 23587.96,
+      "source_url": "https://fred.stlouisfed.org/series/NASDAQCOM",
       "status": "verified"
     },
     {
@@ -83,20 +111,25 @@
       "status": "value unavailable"
     },
     {
+      "source_url": "https://www.newyorkfed.org/markets/domestic-market-operations/monetary-policy-implementation/treasury-securities/treasury-securities-operational-details",
+      "status": "verified planned reserve management purchases USD 10 billion Dec 14–Jan 14; not evidence of emergency rescue"
+    },
+    {
       "source_url": "https://www.newyorkfed.org/medialibrary/media/markets/fomc-statement-20261209.pdf",
       "observation_date": "2026-12-10",
       "value": 4.15,
-      "status": "verified IORB policy change"
+      "status": "verified IORB policy rate"
     }
   ],
   "missing": [
-    "current OFR and ANFCI",
-    "MOVE and volatility term structure",
-    "repo and dollar funding detail",
+    "OFR current value",
+    "MOVE",
+    "BGCR/TGCR and offshore dollar funding",
     "equity peak drawdowns",
-    "sovereign liquidity",
-    "institutional contagion and energy full review",
-    "natural run intervals",
-    "full four gate thresholds and deduplication"
-  ]
+    "sovereign market liquidity",
+    "full institution/payment/private credit/CRE/energy event review",
+    "natural run intervals (API rejected)",
+    "full threshold and historical deduplication verification"
+  ],
+  "notes": "No sufficient positive four-gate evidence identified in verified subset. Credit spread widened Dec 10; SOFR matched IORB after policy hike; Cboe VIX fell Dec 11; composite indices below zero. Feed candidate count zero; heartbeat collect failure; not a market event."
 }
