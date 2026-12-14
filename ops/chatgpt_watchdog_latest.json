@@ -2,134 +2,61 @@
   "schema": "fcews.chatgpt.watchdog.v1",
   "origin": "automation_unverified_schedule",
   "scheduled_for_utc": null,
-  "checked_at_utc": "2026-12-14T06:28:23Z",
+  "checked_at_utc": "2026-12-14T07:28:21Z",
   "operational_only": true,
   "authorizes_notification": false,
-  "github": {
-    "last_successful_scheduled_poll_utc": "2026-12-10T09:58:36.938579+00:00",
-    "run_id": "49188229977",
-    "heartbeat_age_minutes": 332.3173,
-    "full_poll_completed": false,
-    "natural_run_intervals": null,
-    "continuous_24h": null,
-    "candidate_count": 0
-  },
-  "official_evidence": [
-    {
-      "channel": "credit",
-      "series": "BAMLH0A0HYM2",
-      "value": 3.76,
-      "observation_date": "2026-12-10",
-      "source_url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
-      "status": "observed"
-    },
-    {
-      "channel": "volatility",
-      "series": "VIXCLS",
-      "value": 26.23,
-      "observation_date": "2026-12-10",
-      "source_url": "https://fred.stlouisfed.org/series/VIXCLS",
-      "status": "observed"
-    },
-    {
-      "channel": "funding",
-      "series": "SOFR",
-      "value": 4.15,
-      "observation_date": "2026-12-10",
-      "source_url": "https://fred.stlouisfed.org/series/SOFR",
-      "status": "observed"
-    },
-    {
-      "channel": "sovereign",
-      "series": "DGS10",
-      "value": 4.93,
-      "observation_date": "2026-12-10",
-      "source_url": "https://fred.stlouisfed.org/series/DGS10",
-      "status": "observed"
-    },
-    {
-      "channel": "sovereign",
-      "series": "DGS30",
-      "value": 5.3,
-      "observation_date": "2026-12-10",
-      "source_url": "https://fred.stlouisfed.org/series/DGS30",
-      "status": "observed"
-    },
-    {
-      "channel": "composite",
-      "series": "NFCI",
-      "value": -0.422,
-      "observation_date": "2026-12-04",
-      "source_url": "https://fred.stlouisfed.org/series/NFCI",
-      "status": "observed"
-    },
-    {
-      "channel": "composite",
-      "series": "ANFCI",
-      "value": -0.455,
-      "observation_date": "2026-12-04",
-      "source_url": "https://fred.stlouisfed.org/series/ANFCI",
-      "status": "observed"
-    },
-    {
-      "channel": "composite",
-      "series": "STLFSI4",
-      "value": -0.4519,
-      "observation_date": "2026-12-04",
-      "source_url": "https://fred.stlouisfed.org/series/STLFSI4",
-      "status": "observed"
-    },
-    {
-      "channel": "equity",
-      "series": "SP500",
-      "value": 7066.17,
-      "observation_date": "2026-12-11",
-      "source_url": "https://fred.stlouisfed.org/series/SP500",
-      "status": "observed"
-    },
-    {
-      "channel": "equity",
-      "series": "NASDAQCOM",
-      "value": 23587.96,
-      "observation_date": "2026-12-11",
-      "source_url": "https://fred.stlouisfed.org/series/NASDAQCOM",
-      "status": "observed"
-    },
-    {
-      "channel": "composite",
-      "source_url": "https://www.financialresearch.gov/financial-stress-index/",
-      "status": "page_read_value_unavailable"
-    },
-    {
-      "channel": "volatility",
-      "source_url": "https://www.cboe.com/tradable-products/vix/vix-historical-data",
-      "status": "page_read_term_values_unavailable"
-    },
-    {
-      "channel": "institution",
-      "source_url": "https://www.fsb.org/?content_type=",
-      "observation_date": "2026-12-09",
-      "status": "consultation_not_contagion_event"
-    },
-    {
-      "channel": "institution",
-      "source_url": "https://www.bankingsupervision.europa.eu/press/speeches/date/2026/html/ssm.sp261119~e75c4ff195.en.html",
-      "observation_date": "2026-11-19",
-      "status": "supervisory_background_not_new_event"
-    }
-  ],
+  "last_successful_scheduled_poll_utc": "2026-12-10T09:58:36.938579Z",
+  "run_id": "49188229977",
+  "heartbeat_age_minutes": 392.3,
+  "natural_run_intervals": null,
   "coverage": "partial",
   "four_gate_review": "partial",
-  "missing": [
-    "OFR numeric observation",
-    "MOVE and volatility term structure",
-    "BGCR/TGCR and broader dollar funding",
-    "Treasury liquidity",
-    "global equity and historical peaks",
-    "current global institutional contagion, CRE, private credit, energy and emergency measures",
-    "historical thresholds and delivery comparison",
-    "natural run intervals"
-  ],
   "decision": "unknown",
-  "delivery_status": "unknown"
+  "delivery_status": "unknown",
+  "evidence": [
+    {
+      "source_url": "https://fred.stlouisfed.org/graph/?g=1XRXa",
+      "series": "STLFSI4",
+      "observation_date": "2026-12-04",
+      "value": -0.4519,
+      "status": "verified"
+    },
+    {
+      "source_url": "https://fred.stlouisfed.org/series/DGS10/20250115",
+      "series": "DGS10",
+      "observation_date": "2026-12-10",
+      "value": 4.93,
+      "status": "verified"
+    },
+    {
+      "source_url": "https://www.newyorkfed.org/medialibrary/media/markets/fomc-statement-20261209.pdf",
+      "observation_date": "2026-12-10",
+      "status": "verified policy change",
+      "iorb": 4.15
+    },
+    {
+      "source_url": "https://fred.stlouisfed.org/series/ANFCI/",
+      "observation_date": "2026-11-27",
+      "value": -0.428,
+      "status": "stale"
+    },
+    {
+      "source_url": "https://www.financialresearch.gov/financial-stress-index/",
+      "status": "value unavailable"
+    },
+    {
+      "source_url": "https://www.newyorkfed.org/markets/data-hub",
+      "status": "stale reference rates"
+    }
+  ],
+  "missing": [
+    "current credit OAS",
+    "VIX/MOVE and term structure",
+    "current repo and dollar funding",
+    "current OFR FSI and NFCI/ANFCI",
+    "equity drawdowns",
+    "sovereign liquidity",
+    "institutional contagion and energy full review",
+    "natural run interval verification"
+  ]
 }
