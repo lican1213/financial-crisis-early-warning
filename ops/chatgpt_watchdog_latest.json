@@ -2,13 +2,13 @@
   "schema": "fcews.chatgpt.watchdog.v1",
   "origin": "automation_unverified_schedule",
   "scheduled_for_utc": null,
-  "checked_at_utc": "2026-12-14T04:28:15Z",
+  "checked_at_utc": "2026-12-14T05:28:11Z",
   "operational_only": true,
   "authorizes_notification": false,
   "github": {
     "last_successful_scheduled_poll_utc": "2026-12-10T09:58:36.938579+00:00",
     "run_id": "49188229977",
-    "heartbeat_age_minutes": 212.18,
+    "heartbeat_age_minutes": 272.1173,
     "full_poll_completed": false,
     "natural_run_intervals": null,
     "continuous_24h": null,
@@ -48,11 +48,27 @@
       "status": "observed"
     },
     {
+      "channel": "sovereign",
+      "series": "DGS30",
+      "value": 5.3,
+      "observation_date": "2026-12-10",
+      "source_url": "https://fred.stlouisfed.org/series/DGS30",
+      "status": "observed"
+    },
+    {
       "channel": "composite",
       "series": "NFCI",
       "value": -0.422,
       "observation_date": "2026-12-04",
       "source_url": "https://fred.stlouisfed.org/series/NFCI",
+      "status": "observed"
+    },
+    {
+      "channel": "composite",
+      "series": "ANFCI",
+      "value": -0.455,
+      "observation_date": "2026-12-04",
+      "source_url": "https://fred.stlouisfed.org/series/ANFCI",
       "status": "observed"
     },
     {
@@ -64,28 +80,50 @@
       "status": "observed"
     },
     {
+      "channel": "equity",
+      "series": "SP500",
+      "value": 7066.17,
+      "observation_date": "2026-12-11",
+      "source_url": "https://fred.stlouisfed.org/series/SP500",
+      "status": "observed"
+    },
+    {
+      "channel": "equity",
+      "series": "NASDAQCOM",
+      "value": 23587.96,
+      "observation_date": "2026-12-11",
+      "source_url": "https://fred.stlouisfed.org/series/NASDAQCOM",
+      "status": "observed"
+    },
+    {
       "channel": "funding",
-      "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a1.htm",
-      "observation_date": "2026-12-09",
-      "status": "policy_rate_change_effective_dec10_not_emergency_evidence"
+      "source_url": "https://www.newyorkfed.org/markets/domestic-market-operations/monetary-policy-implementation/treasury-securities/treasury-securities-operational-details",
+      "observation_date": "2026-12-14",
+      "value": 10,
+      "unit": "USD billion planned reserve management purchases through 2027-01-14",
+      "status": "planned_not_emergency_evidence"
+    },
+    {
+      "channel": "composite",
+      "source_url": "https://www.financialresearch.gov/financial-stress-index/",
+      "status": "page_read_value_unavailable"
     },
     {
       "channel": "institution",
-      "source_url": "https://www.federalreserve.gov/recentpostings.htm",
-      "observation_date": "2026-12-11",
-      "status": "announcement_index_reviewed_not_global_contagion_clearance"
+      "source_url": "https://content.govdelivery.com/accounts/USTREAS/bulletins/435c580",
+      "observation_date": "2026-12-09",
+      "status": "meeting_advisory_not_contagion_evidence"
     }
   ],
   "coverage": "partial",
   "four_gate_review": "partial",
   "missing": [
-    "OFR FSI",
-    "ANFCI",
-    "MOVE and term structure",
-    "repo and dollar funding breadth",
-    "DGS30 and Treasury liquidity",
-    "equity drawdowns",
-    "global contagion, CRE, private credit, energy",
+    "OFR numeric observation",
+    "MOVE and volatility term structure",
+    "BGCR/TGCR and broader dollar funding",
+    "Treasury liquidity",
+    "equity historical peak and global indices",
+    "global institution contagion, CRE, private credit, energy",
     "historical thresholds and delivery comparison",
     "natural run intervals"
   ],
