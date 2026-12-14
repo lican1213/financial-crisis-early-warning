@@ -2,27 +2,20 @@
   "schema": "fcews.chatgpt.watchdog.v1",
   "origin": "automation_unverified_schedule",
   "scheduled_for_utc": null,
-  "checked_at_utc": "2026-12-14T12:28:12Z",
+  "checked_at_utc": "2026-12-14T13:28:12Z",
   "operational_only": true,
   "authorizes_notification": false,
   "github": {
     "last_successful_scheduled_poll_utc": "2026-12-10T09:58:36.938579Z",
     "run_id": "49242623085",
-    "heartbeat_age_minutes": 250,
-    "last_success_age_minutes": 5909,
+    "heartbeat_age_minutes": 311,
+    "last_success_age_minutes": 5970,
     "natural_run_intervals": null,
     "continuous_24h": null,
     "full_poll_completed": false,
     "candidate_count": 0
   },
   "official_evidence": [
-    {
-      "indicator": "BAMLH0A0HYM2",
-      "value": 3.76,
-      "observation_date": "2026-12-10",
-      "source_url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
-      "status": "verified_observation"
-    },
     {
       "indicator": "VIXCLS",
       "value": 26.23,
@@ -32,8 +25,8 @@
     },
     {
       "indicator": "SOFR",
-      "value": 4.15,
-      "observation_date": "2026-12-10",
+      "value": 4.13,
+      "observation_date": "2026-12-11",
       "source_url": "https://fred.stlouisfed.org/series/SOFR",
       "status": "verified_observation"
     },
@@ -66,35 +59,47 @@
       "status": "verified_observation"
     },
     {
+      "indicator": "BAMLH0A0HYM2",
+      "source_url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
+      "status": "page_read_value_unavailable"
+    },
+    {
       "indicator": "OFR_FSI",
       "source_url": "https://www.financialresearch.gov/financial-stress-index/",
       "status": "page_read_value_unavailable"
     },
     {
-      "indicator": "NYFed_Treasury_operations",
-      "source_url": "https://www.newyorkfed.org/markets/domestic-market-operations/monetary-policy-implementation/treasury-securities/treasury-securities-operational-details",
-      "status": "planned_reserve_management_purchases_not_confirmed_emergency",
-      "observation_date": "2026-12-14"
+      "indicator": "RBI_repo",
+      "observation_date": "2026-12-14",
+      "source_url": "https://rbi.org.in/SCRIPTS/BS_PressReleaseDisplay.aspx?prid=64189",
+      "status": "announced_liquidity_auction_not_confirmed_emergency"
     },
     {
-      "indicator": "OFR_hedge_fund_monitor",
-      "source_url": "https://www.financialresearch.gov/hedge-fund-monitor/",
-      "status": "background_only_no_current_event_verified"
+      "indicator": "FSOC",
+      "observation_date": "2026-12-10",
+      "source_url": "https://www.treas.gov/system/files/261/FSOC_20261210_Readout.pdf",
+      "status": "meeting_readout_partial"
+    },
+    {
+      "indicator": "FSB_nonbank_leverage",
+      "source_url": "https://www.fsb.org/?content_type=",
+      "status": "consultation_not_confirmed_contagion"
     }
   ],
   "coverage": "partial",
   "four_gate_review": "partial",
   "missing": [
+    "credit current value",
     "OFR current value",
-    "MOVE and volatility term structure",
+    "MOVE and term structure",
     "repo and dollar funding spreads",
     "Treasury liquidity and 30-year yield",
     "index drawdowns",
-    "institutional contagion comprehensive review",
+    "comprehensive institutional contagion",
     "private credit and CRE",
-    "energy current data",
+    "energy official evidence",
     "historical thresholds and delivery deduplication",
-    "workflow run intervals (API rejected)"
+    "natural run intervals"
   ],
   "decision": "unknown",
   "delivery_status": "unknown"
