@@ -2,13 +2,13 @@
   "schema": "fcews.chatgpt.watchdog.v1",
   "origin": "automation_unverified_schedule",
   "scheduled_for_utc": null,
-  "checked_at_utc": "2026-12-14T03:28:11Z",
+  "checked_at_utc": "2026-12-14T04:28:15Z",
   "operational_only": true,
   "authorizes_notification": false,
   "github": {
     "last_successful_scheduled_poll_utc": "2026-12-10T09:58:36.938579+00:00",
     "run_id": "49188229977",
-    "heartbeat_age_minutes": 152.12,
+    "heartbeat_age_minutes": 212.18,
     "full_poll_completed": false,
     "natural_run_intervals": null,
     "continuous_24h": null,
@@ -18,61 +18,62 @@
     {
       "channel": "credit",
       "series": "BAMLH0A0HYM2",
-      "observation_date": "2026-12-10",
       "value": 3.76,
+      "observation_date": "2026-12-10",
       "source_url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
       "status": "observed"
     },
     {
       "channel": "volatility",
       "series": "VIXCLS",
-      "observation_date": "2026-12-10",
       "value": 26.23,
+      "observation_date": "2026-12-10",
       "source_url": "https://fred.stlouisfed.org/series/VIXCLS",
       "status": "observed"
     },
     {
       "channel": "funding",
       "series": "SOFR",
-      "observation_date": "2026-12-10",
       "value": 4.15,
+      "observation_date": "2026-12-10",
       "source_url": "https://fred.stlouisfed.org/series/SOFR",
+      "status": "observed"
+    },
+    {
+      "channel": "sovereign",
+      "series": "DGS10",
+      "value": 4.93,
+      "observation_date": "2026-12-10",
+      "source_url": "https://fred.stlouisfed.org/series/DGS10",
       "status": "observed"
     },
     {
       "channel": "composite",
       "series": "NFCI",
-      "observation_date": "2026-12-04",
       "value": -0.422,
+      "observation_date": "2026-12-04",
       "source_url": "https://fred.stlouisfed.org/series/NFCI",
       "status": "observed"
     },
     {
       "channel": "composite",
       "series": "STLFSI4",
-      "observation_date": "2026-12-04",
       "value": -0.4519,
+      "observation_date": "2026-12-04",
       "source_url": "https://fred.stlouisfed.org/series/STLFSI4",
       "status": "observed"
     },
     {
-      "channel": "sovereign",
-      "series": "DGS10",
-      "observation_date": "2026-12-10",
-      "value": 4.93,
-      "source_url": "https://fred.stlouisfed.org/series/DGS10",
-      "status": "observed"
+      "channel": "funding",
+      "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a1.htm",
+      "observation_date": "2026-12-09",
+      "status": "policy_rate_change_effective_dec10_not_emergency_evidence"
     },
     {
       "channel": "institution",
-      "source_url": "https://www.banking.senate.gov/newsroom/minority/following-largest-bank-failure-in-over-two-years-and-a-staggering-loss-to-the-deposit-insurance-fund-warren-presses-banking-regulators-for-answers/",
-      "observation_date": "2026-11-27",
-      "status": "historical_bank_failure_no_new_contagion_verified"
-    },
-    {
-      "channel": "composite",
-      "source_url": "https://www.financialresearch.gov/press-releases/2026/12/04/ofr-releases-2026-annual-report-to-congress/",
-      "status": "annual_report_background_only"
+      "source_url": "https://www.federalreserve.gov/recentpostings.htm",
+      "observation_date": "2026-12-11",
+      "status": "announcement_index_reviewed_not_global_contagion_clearance"
     }
   ],
   "coverage": "partial",
@@ -84,9 +85,9 @@
     "repo and dollar funding breadth",
     "DGS30 and Treasury liquidity",
     "equity drawdowns",
-    "global contagion, CRE, private credit, energy and current central bank primary releases",
-    "natural run intervals",
-    "historical threshold and delivery comparison"
+    "global contagion, CRE, private credit, energy",
+    "historical thresholds and delivery comparison",
+    "natural run intervals"
   ],
   "decision": "unknown",
   "delivery_status": "unknown"
