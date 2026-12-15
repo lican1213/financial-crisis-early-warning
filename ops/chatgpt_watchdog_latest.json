@@ -2,13 +2,13 @@
   "schema": "fcews.chatgpt.watchdog.v1",
   "origin": "automation_unverified_schedule",
   "scheduled_for_utc": null,
-  "checked_at_utc": "2026-12-15T08:28:13Z",
+  "checked_at_utc": "2026-12-15T09:28:14Z",
   "operational_only": true,
   "authorizes_notification": false,
-  "last_successful_scheduled_poll_utc": "2026-12-10T09:58:36.938579+00:00",
+  "last_successful_scheduled_poll_utc": "2026-12-10T09:58:36.938579Z",
   "run_id": "49472837726",
-  "heartbeat_age_minutes": 167.61331666666666,
-  "last_success_age_minutes": 7109.601033333333,
+  "heartbeat_age_minutes": 227.62998333333334,
+  "last_success_age_minutes": 7169.6177,
   "natural_run_intervals": null,
   "continuous_24h": null,
   "coverage": "partial",
@@ -19,106 +19,53 @@
     {
       "channel": "credit",
       "series": "BAMLH0A0HYM2",
-      "observation_date": "2026-12-11",
       "value": 3.8,
+      "observation_date": "2026-12-11",
       "source_url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
       "status": "observed"
     },
     {
       "channel": "volatility",
       "series": "VIXCLS",
-      "observation_date": "2026-12-11",
       "value": 23.25,
-      "source_url": "https://fred.stlouisfed.org/series/VIXCLS",
-      "status": "observed"
-    },
-    {
-      "channel": "volatility",
-      "series": "VXVCLS",
       "observation_date": "2026-12-11",
-      "value": 24.22,
-      "source_url": "https://fred.stlouisfed.org/graph/?id=VXVCLS",
+      "source_url": "https://fred.stlouisfed.org/series/VIXCLS",
       "status": "observed"
     },
     {
       "channel": "funding",
       "series": "SOFR",
-      "observation_date": "2026-12-11",
       "value": 4.13,
+      "observation_date": "2026-12-11",
       "source_url": "https://fred.stlouisfed.org/series/SOFR",
-      "status": "observed"
-    },
-    {
-      "channel": "composite",
-      "series": "NFCI",
-      "observation_date": "2026-12-04",
-      "value": -0.422,
-      "source_url": "https://fred.stlouisfed.org/series/NFCI",
-      "status": "observed"
-    },
-    {
-      "channel": "composite",
-      "series": "ANFCI",
-      "observation_date": "2026-12-04",
-      "value": -0.455,
-      "source_url": "https://fred.stlouisfed.org/series/ANFCI",
-      "status": "observed"
-    },
-    {
-      "channel": "composite",
-      "series": "STLFSI4",
-      "observation_date": "2026-12-04",
-      "value": -0.4519,
-      "source_url": "https://fred.stlouisfed.org/series/STLFSI4",
       "status": "observed"
     },
     {
       "channel": "sovereign",
       "series": "DGS10",
-      "observation_date": "2026-12-11",
       "value": 4.88,
+      "observation_date": "2026-12-11",
       "source_url": "https://fred.stlouisfed.org/series/DGS10",
       "status": "observed"
     },
     {
-      "channel": "sovereign",
-      "series": "DGS30",
-      "observation_date": "2026-12-11",
-      "value": 5.26,
-      "source_url": "https://fred.stlouisfed.org/series/DGS30",
-      "status": "observed"
-    },
-    {
-      "channel": "equity",
-      "series": "SP500",
-      "observation_date": "2026-12-11",
-      "value": 7066.17,
-      "source_url": "https://fred.stlouisfed.org/series/SP500",
-      "status": "observed"
-    },
-    {
-      "channel": "equity",
-      "series": "NASDAQCOM",
-      "observation_date": "2026-12-14",
-      "value": 23308.75,
-      "source_url": "https://fred.stlouisfed.org/series/NASDAQCOM",
-      "status": "observed"
-    },
-    {
       "channel": "composite",
-      "source_url": "https://www.financialresearch.gov/financial-stress-index/",
-      "status": "page_read_value_unavailable"
+      "series": "NFCI",
+      "value": -0.422,
+      "observation_date": "2026-12-04",
+      "source_url": "https://fred.stlouisfed.org/series/NFCI",
+      "status": "observed"
     }
   ],
   "missing": [
-    "OFR current value",
-    "MOVE and VX futures",
-    "repo and dollar funding breadth",
-    "Treasury liquidity",
-    "full equity drawdown history",
-    "institutional contagion, private credit, CRE, energy and emergency measures current primary evidence",
+    "OFR FSI, STLFSI4, ANFCI",
+    "MOVE and volatility term structure",
+    "repo breadth and dollar funding",
+    "Treasury liquidity and 30-year yield",
+    "official equity drawdown",
+    "institutional contagion, private credit, CRE, energy and emergency measures primary evidence",
     "historical threshold alignment",
     "natural run history"
   ],
-  "notes": "Feed candidate_count=0; natural attempt 1 collect failure, full poll false. Workflow run list request rejected. Official observations do not establish a qualified event; coverage incomplete. Timestamp from supplied run context."
+  "notes": "Feed zero candidates; heartbeat natural attempt 1 collect failure, full poll false. H15 confirms effective fed funds 4.14 on Dec 11, so SOFR increase is not standalone funding stress. No sufficient positive evidence for four gates; incomplete coverage. Timestamp from run context."
 }
