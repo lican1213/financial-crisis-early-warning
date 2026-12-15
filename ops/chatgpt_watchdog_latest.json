@@ -2,13 +2,13 @@
   "schema": "fcews.chatgpt.watchdog.v1",
   "origin": "automation_unverified_schedule",
   "scheduled_for_utc": null,
-  "checked_at_utc": "2026-12-15T09:28:14Z",
+  "checked_at_utc": "2026-12-15T11:28:12Z",
   "operational_only": true,
   "authorizes_notification": false,
   "last_successful_scheduled_poll_utc": "2026-12-10T09:58:36.938579Z",
   "run_id": "49472837726",
-  "heartbeat_age_minutes": 227.62998333333334,
-  "last_success_age_minutes": 7169.6177,
+  "heartbeat_age_minutes": 347.59665,
+  "last_success_age_minutes": 7289.584366666667,
   "natural_run_intervals": null,
   "continuous_24h": null,
   "coverage": "partial",
@@ -49,23 +49,84 @@
       "status": "observed"
     },
     {
+      "channel": "sovereign",
+      "series": "DGS30",
+      "value": 5.26,
+      "observation_date": "2026-12-11",
+      "source_url": "https://fred.stlouisfed.org/series/DGS30",
+      "status": "observed"
+    },
+    {
+      "channel": "equity",
+      "series": "SP500",
+      "value": 7066.17,
+      "observation_date": "2026-12-11",
+      "source_url": "https://fred.stlouisfed.org/series/SP500",
+      "status": "observed"
+    },
+    {
+      "channel": "equity",
+      "series": "NASDAQCOM",
+      "value": 23308.75,
+      "observation_date": "2026-12-14",
+      "source_url": "https://fred.stlouisfed.org/series/NASDAQCOM",
+      "status": "observed"
+    },
+    {
       "channel": "composite",
       "series": "NFCI",
       "value": -0.422,
       "observation_date": "2026-12-04",
       "source_url": "https://fred.stlouisfed.org/series/NFCI",
       "status": "observed"
+    },
+    {
+      "channel": "composite",
+      "series": "ANFCI",
+      "value": -0.455,
+      "observation_date": "2026-12-04",
+      "source_url": "https://fred.stlouisfed.org/series/ANFCI",
+      "status": "observed"
+    },
+    {
+      "channel": "composite",
+      "series": "STLFSI4",
+      "value": -0.4519,
+      "observation_date": "2026-12-04",
+      "source_url": "https://fred.stlouisfed.org/series/STLFSI4",
+      "status": "observed"
+    },
+    {
+      "channel": "institutional",
+      "source_url": "https://www.federalreserve.gov/aboutthefed/boardmeetings/files/powell-statement-20261210.pdf",
+      "observation_date": "2026-12-10",
+      "status": "observed_policy_rule_not_emergency"
+    },
+    {
+      "channel": "private_credit",
+      "source_url": "https://www.ecb.europa.eu/press/financial-stability-publications/fsr/html/ecb.fsr202611~e03b919d36.en.html",
+      "status": "historical_context_only"
+    },
+    {
+      "channel": "composite",
+      "source_url": "https://www.financialresearch.gov/financial-stress-index/",
+      "status": "current_value_unavailable"
+    },
+    {
+      "channel": "volatility",
+      "source_url": "https://www.cboe.com/tradable-products/vix/term-structure",
+      "status": "current_values_unavailable"
     }
   ],
   "missing": [
-    "OFR FSI, STLFSI4, ANFCI",
-    "MOVE and volatility term structure",
-    "repo breadth and dollar funding",
-    "Treasury liquidity and 30-year yield",
-    "official equity drawdown",
-    "institutional contagion, private credit, CRE, energy and emergency measures primary evidence",
+    "OFR FSI current value",
+    "MOVE and volatility term structure values",
+    "BGCR/TGCR and dollar funding breadth",
+    "Treasury liquidity",
+    "full equity drawdown",
+    "current comprehensive institutional contagion, sovereign events, energy and emergency measures",
     "historical threshold alignment",
-    "natural run history"
+    "natural run history (API rejected)"
   ],
-  "notes": "Feed zero candidates; heartbeat natural attempt 1 collect failure, full poll false. H15 confirms effective fed funds 4.14 on Dec 11, so SOFR increase is not standalone funding stress. No sufficient positive evidence for four gates; incomplete coverage. Timestamp from run context."
+  "notes": "Feed zero candidates; natural attempt 1 collect failure, full poll false. No sufficient positive evidence for four gates in retrieved sources; incomplete coverage. Timestamp from run context."
 }
