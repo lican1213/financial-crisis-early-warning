@@ -2,17 +2,24 @@
   "schema": "fcews.chatgpt.watchdog.v1",
   "origin": "automation_unverified_schedule",
   "scheduled_for_utc": null,
-  "checked_at_utc": "2026-12-15T05:28:27.713Z",
+  "checked_at_utc": "2026-12-15T06:28:13Z",
   "operational_only": true,
   "authorizes_notification": false,
   "github": {
     "last_successful_scheduled_poll_utc": "2026-12-10T09:58:36.938579Z",
-    "run_id": "49324635016",
-    "heartbeat_age_minutes": 827.8670166666667,
+    "run_id": "49472837726",
+    "heartbeat_age_minutes": 47.61331666666667,
+    "last_success_age_minutes": 6989.601033333333,
     "natural_run_intervals": null,
     "full_poll_completed": false,
     "candidate_count": 0,
-    "workflow_run_lookup": "failed"
+    "workflow_run_lookup": "failed",
+    "stage_outcomes": {
+      "bridge": "success",
+      "collect": "failure",
+      "delivery": "success",
+      "persist": "success"
+    }
   },
   "official_evidence": [
     {
@@ -44,10 +51,10 @@
       "status": "observed"
     },
     {
-      "series": "STLFSI4",
-      "observation_date": "2026-12-04",
-      "value": -0.4519,
-      "source_url": "https://fred.stlouisfed.org/series/STLFSI4",
+      "series": "DGS30",
+      "observation_date": "2026-12-11",
+      "value": 5.26,
+      "source_url": "https://fred.stlouisfed.org/series/DGS30",
       "status": "observed"
     },
     {
@@ -63,18 +70,48 @@
       "value": -0.455,
       "source_url": "https://fred.stlouisfed.org/series/ANFCI",
       "status": "observed"
+    },
+    {
+      "series": "STLFSI4",
+      "observation_date": "2026-12-04",
+      "value": -0.4519,
+      "source_url": "https://fred.stlouisfed.org/series/STLFSI4",
+      "status": "observed"
+    },
+    {
+      "series": "SP500",
+      "observation_date": "2026-12-11",
+      "value": 7066.17,
+      "source_url": "https://fred.stlouisfed.org/series/SP500",
+      "status": "observed"
+    },
+    {
+      "series": "NASDAQCOM",
+      "observation_date": "2026-12-14",
+      "value": 23308.75,
+      "source_url": "https://fred.stlouisfed.org/series/NASDAQCOM",
+      "status": "observed"
+    },
+    {
+      "series": "NYFed reserve management purchases",
+      "observation_date": "2026-12-14",
+      "value": 10,
+      "unit": "USD billion planned through 2027-01-14",
+      "source_url": "https://www.newyorkfed.org/markets/domestic-market-operations/monetary-policy-implementation/treasury-securities/treasury-securities-operational-details",
+      "status": "observed_planned_not_emergency"
     }
   ],
   "coverage": "partial",
   "four_gate_review": "partial",
   "missing": [
-    "OFR current value",
+    "OFR current numeric value",
     "MOVE and volatility term structure",
     "repo spreads and dollar funding",
     "Treasury liquidity",
-    "equity drawdowns",
-    "current institution and sovereign contagion announcements",
-    "private credit CRE energy and emergency measures"
+    "full equity drawdown history",
+    "current institution and sovereign contagion primary announcements",
+    "private credit CRE energy primary evidence",
+    "complete emergency measures review"
   ],
   "decision": "unknown",
   "delivery_status": "unknown"
