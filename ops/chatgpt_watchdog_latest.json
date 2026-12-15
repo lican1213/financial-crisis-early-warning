@@ -2,102 +2,87 @@
   "schema": "fcews.chatgpt.watchdog.v1",
   "origin": "automation_unverified_schedule",
   "scheduled_for_utc": null,
-  "checked_at_utc": "2026-12-15T17:28:13Z",
+  "checked_at_utc": "2026-12-15T18:28:13Z",
   "operational_only": true,
   "authorizes_notification": false,
   "github": {
-    "feed_read": true,
-    "candidate_count": 0,
-    "monitor_health": "degraded",
     "last_successful_scheduled_poll_utc": "2026-12-10T09:58:36.938579Z",
     "run_id": "49542282355",
+    "run_id_is_latest_attempt_not_last_success": true,
+    "heartbeat_age_minutes": 347,
+    "last_success_age_minutes": 7710,
+    "natural_run_intervals": null,
     "full_poll_completed": false,
-    "heartbeat_age_minutes": 286.6381666666667,
-    "last_success_age_minutes": 7649.601033333333,
-    "natural_run_intervals": null
+    "candidate_count": 0
   },
-  "evidence": [
+  "official_evidence": [
     {
-      "series": "BAMLH0A0HYM2",
+      "channel": "credit",
+      "id": "BAMLH0A0HYM2",
       "observation_date": "2026-12-14",
       "value": 3.85,
       "source_url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
-      "status": "observed_not_full_threshold_review"
+      "status": "verified_observation"
     },
     {
-      "series": "VIXCLS",
+      "channel": "volatility",
+      "id": "VIXCLS",
       "observation_date": "2026-12-14",
       "value": 24.61,
       "source_url": "https://fred.stlouisfed.org/series/VIXCLS",
-      "status": "observed_not_full_threshold_review"
+      "status": "verified_observation"
     },
     {
-      "series": "SOFR",
+      "channel": "funding",
+      "id": "SOFR",
       "observation_date": "2026-12-14",
       "value": 4.14,
       "source_url": "https://fred.stlouisfed.org/series/SOFR",
-      "status": "observed_not_full_threshold_review"
+      "status": "verified_observation"
     },
     {
-      "series": "STLFSI4",
-      "observation_date": "2026-12-04",
-      "value": -0.4519,
-      "source_url": "https://fred.stlouisfed.org/series/STLFSI4",
-      "status": "observed_not_full_threshold_review"
-    },
-    {
-      "series": "NFCI",
-      "observation_date": "2026-12-04",
-      "value": -0.422,
-      "source_url": "https://fred.stlouisfed.org/series/NFCI",
-      "status": "observed_not_full_threshold_review"
-    },
-    {
-      "series": "ANFCI",
-      "observation_date": "2026-12-04",
-      "value": -0.455,
-      "source_url": "https://fred.stlouisfed.org/series/ANFCI",
-      "status": "observed_not_full_threshold_review"
-    },
-    {
-      "series": "DGS10",
+      "channel": "sovereign",
+      "id": "DGS10",
       "observation_date": "2026-12-11",
       "value": 4.88,
       "source_url": "https://fred.stlouisfed.org/series/DGS10",
-      "status": "observed_not_full_threshold_review"
+      "status": "verified_observation"
     },
     {
-      "series": "SP500",
-      "observation_date": "2026-12-14",
-      "value": 6984.58,
-      "source_url": "https://fred.stlouisfed.org/series/SP500",
-      "status": "observed_not_full_threshold_review"
+      "channel": "system",
+      "id": "STLFSI4",
+      "observation_date": "2026-12-04",
+      "value": -0.4519,
+      "source_url": "https://fred.stlouisfed.org/series/STLFSI4",
+      "status": "verified_observation"
     },
     {
-      "series": "NASDAQCOM",
-      "observation_date": "2026-12-14",
-      "value": 23308.75,
-      "source_url": "https://fred.stlouisfed.org/series/NASDAQCOM",
-      "status": "observed_not_full_threshold_review"
+      "channel": "system",
+      "id": "NFCI",
+      "observation_date": "2026-12-04",
+      "value": -0.422,
+      "source_url": "https://fred.stlouisfed.org/series/NFCI",
+      "status": "verified_observation"
     },
     {
-      "series": "FSOC",
-      "observation_date": "2026-12-15",
-      "source_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-15/pdf/FR-2026-12-15.pdf#page=17",
-      "status": "regulatory_guidance_not_confirmed_contagion_event"
+      "channel": "system",
+      "id": "ANFCI",
+      "observation_date": "2026-12-04",
+      "value": -0.455,
+      "source_url": "https://fred.stlouisfed.org/series/ANFCI",
+      "status": "verified_observation"
     }
   ],
   "coverage": "partial",
   "four_gate_review": "partial",
   "missing": [
-    "OFR current value",
-    "MOVE",
-    "VIX and VX term structure values",
-    "repo spreads and dollar funding",
-    "Treasury liquidity and 30y",
-    "full global institutional contagion, private credit, CRE, energy and emergency measures",
-    "historical thresholds and same-day confirmation groups",
-    "natural run history"
+    "OFR current numeric primary observation",
+    "MOVE and volatility term structure",
+    "repo and dollar funding breadth",
+    "Treasury liquidity and 30-year yield",
+    "equity drawdowns",
+    "primary institutional contagion announcements, private credit, CRE, energy and emergency policy coverage",
+    "historical gate threshold and delivery deduplication verification"
   ],
   "decision": "unknown",
   "delivery_status": "unknown"
