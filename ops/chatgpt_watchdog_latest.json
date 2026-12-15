@@ -2,27 +2,22 @@
   "schema": "fcews.chatgpt.watchdog.v1",
   "origin": "automation_unverified_schedule",
   "scheduled_for_utc": null,
-  "checked_at_utc": "2026-12-15T06:28:13Z",
+  "checked_at_utc": "2026-12-15T07:28:13Z",
   "operational_only": true,
   "authorizes_notification": false,
-  "github": {
-    "last_successful_scheduled_poll_utc": "2026-12-10T09:58:36.938579Z",
-    "run_id": "49472837726",
-    "heartbeat_age_minutes": 47.61331666666667,
-    "last_success_age_minutes": 6989.601033333333,
-    "natural_run_intervals": null,
-    "full_poll_completed": false,
-    "candidate_count": 0,
-    "workflow_run_lookup": "failed",
-    "stage_outcomes": {
-      "bridge": "success",
-      "collect": "failure",
-      "delivery": "success",
-      "persist": "success"
-    }
-  },
-  "official_evidence": [
+  "last_successful_scheduled_poll_utc": "2026-12-10T09:58:36.938579+00:00",
+  "run_id": "49472837726",
+  "heartbeat_age_minutes": 107.6,
+  "last_success_age_minutes": 7050,
+  "natural_run_intervals": null,
+  "continuous_24h": null,
+  "coverage": "partial",
+  "four_gate_review": "partial",
+  "decision": "unknown",
+  "delivery_status": "unknown",
+  "evidence": [
     {
+      "channel": "credit",
       "series": "BAMLH0A0HYM2",
       "observation_date": "2026-12-11",
       "value": 3.8,
@@ -30,6 +25,7 @@
       "status": "observed"
     },
     {
+      "channel": "volatility",
       "series": "VIXCLS",
       "observation_date": "2026-12-11",
       "value": 23.25,
@@ -37,6 +33,7 @@
       "status": "observed"
     },
     {
+      "channel": "funding",
       "series": "SOFR",
       "observation_date": "2026-12-11",
       "value": 4.13,
@@ -44,34 +41,7 @@
       "status": "observed"
     },
     {
-      "series": "DGS10",
-      "observation_date": "2026-12-11",
-      "value": 4.88,
-      "source_url": "https://fred.stlouisfed.org/series/DGS10",
-      "status": "observed"
-    },
-    {
-      "series": "DGS30",
-      "observation_date": "2026-12-11",
-      "value": 5.26,
-      "source_url": "https://fred.stlouisfed.org/series/DGS30",
-      "status": "observed"
-    },
-    {
-      "series": "NFCI",
-      "observation_date": "2026-12-04",
-      "value": -0.422,
-      "source_url": "https://fred.stlouisfed.org/series/NFCI",
-      "status": "observed"
-    },
-    {
-      "series": "ANFCI",
-      "observation_date": "2026-12-04",
-      "value": -0.455,
-      "source_url": "https://fred.stlouisfed.org/series/ANFCI",
-      "status": "observed"
-    },
-    {
+      "channel": "composite",
       "series": "STLFSI4",
       "observation_date": "2026-12-04",
       "value": -0.4519,
@@ -79,40 +49,45 @@
       "status": "observed"
     },
     {
-      "series": "SP500",
-      "observation_date": "2026-12-11",
-      "value": 7066.17,
-      "source_url": "https://fred.stlouisfed.org/series/SP500",
+      "channel": "composite",
+      "series": "NFCI",
+      "observation_date": "2026-12-04",
+      "value": -0.422,
+      "source_url": "https://fred.stlouisfed.org/series/NFCI",
       "status": "observed"
     },
     {
-      "series": "NASDAQCOM",
-      "observation_date": "2026-12-14",
-      "value": 23308.75,
-      "source_url": "https://fred.stlouisfed.org/series/NASDAQCOM",
+      "channel": "composite",
+      "series": "ANFCI",
+      "observation_date": "2026-12-04",
+      "value": -0.455,
+      "source_url": "https://fred.stlouisfed.org/series/ANFCI",
       "status": "observed"
     },
     {
-      "series": "NYFed reserve management purchases",
+      "channel": "sovereign",
+      "source_url": "https://alfred.stlouisfed.org/release?rd=2026-12-31&rid=304",
       "observation_date": "2026-12-14",
-      "value": 10,
-      "unit": "USD billion planned through 2027-01-14",
-      "source_url": "https://www.newyorkfed.org/markets/domestic-market-operations/monetary-policy-implementation/treasury-securities/treasury-securities-operational-details",
-      "status": "observed_planned_not_emergency"
+      "series": "T10Y2Y",
+      "value": 0.14,
+      "status": "observed"
+    },
+    {
+      "channel": "composite",
+      "source_url": "https://www.financialresearch.gov/financial-stress-index/",
+      "status": "page_read_value_unavailable"
     }
   ],
-  "coverage": "partial",
-  "four_gate_review": "partial",
   "missing": [
-    "OFR current numeric value",
-    "MOVE and volatility term structure",
-    "repo spreads and dollar funding",
+    "OFR value",
+    "MOVE",
+    "volatility term structure",
+    "repo and dollar funding breadth",
     "Treasury liquidity",
-    "full equity drawdown history",
-    "current institution and sovereign contagion primary announcements",
-    "private credit CRE energy primary evidence",
-    "complete emergency measures review"
+    "equity drawdowns",
+    "current institutional contagion and private credit/CRE/energy/emergency measures",
+    "historical threshold alignment",
+    "natural run history"
   ],
-  "decision": "unknown",
-  "delivery_status": "unknown"
+  "notes": "Feed candidate_count=0; heartbeat natural attempt 1 collect failure, full poll false. Official evidence insufficient for qualified event."
 }
