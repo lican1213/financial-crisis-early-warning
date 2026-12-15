@@ -2,13 +2,13 @@
   "schema": "fcews.chatgpt.watchdog.v1",
   "origin": "automation_unverified_schedule",
   "scheduled_for_utc": null,
-  "checked_at_utc": "2026-12-15T07:28:13Z",
+  "checked_at_utc": "2026-12-15T08:28:13Z",
   "operational_only": true,
   "authorizes_notification": false,
   "last_successful_scheduled_poll_utc": "2026-12-10T09:58:36.938579+00:00",
   "run_id": "49472837726",
-  "heartbeat_age_minutes": 107.6,
-  "last_success_age_minutes": 7050,
+  "heartbeat_age_minutes": 167.61331666666666,
+  "last_success_age_minutes": 7109.601033333333,
   "natural_run_intervals": null,
   "continuous_24h": null,
   "coverage": "partial",
@@ -33,19 +33,19 @@
       "status": "observed"
     },
     {
+      "channel": "volatility",
+      "series": "VXVCLS",
+      "observation_date": "2026-12-11",
+      "value": 24.22,
+      "source_url": "https://fred.stlouisfed.org/graph/?id=VXVCLS",
+      "status": "observed"
+    },
+    {
       "channel": "funding",
       "series": "SOFR",
       "observation_date": "2026-12-11",
       "value": 4.13,
       "source_url": "https://fred.stlouisfed.org/series/SOFR",
-      "status": "observed"
-    },
-    {
-      "channel": "composite",
-      "series": "STLFSI4",
-      "observation_date": "2026-12-04",
-      "value": -0.4519,
-      "source_url": "https://fred.stlouisfed.org/series/STLFSI4",
       "status": "observed"
     },
     {
@@ -65,11 +65,43 @@
       "status": "observed"
     },
     {
+      "channel": "composite",
+      "series": "STLFSI4",
+      "observation_date": "2026-12-04",
+      "value": -0.4519,
+      "source_url": "https://fred.stlouisfed.org/series/STLFSI4",
+      "status": "observed"
+    },
+    {
       "channel": "sovereign",
-      "source_url": "https://alfred.stlouisfed.org/release?rd=2026-12-31&rid=304",
+      "series": "DGS10",
+      "observation_date": "2026-12-11",
+      "value": 4.88,
+      "source_url": "https://fred.stlouisfed.org/series/DGS10",
+      "status": "observed"
+    },
+    {
+      "channel": "sovereign",
+      "series": "DGS30",
+      "observation_date": "2026-12-11",
+      "value": 5.26,
+      "source_url": "https://fred.stlouisfed.org/series/DGS30",
+      "status": "observed"
+    },
+    {
+      "channel": "equity",
+      "series": "SP500",
+      "observation_date": "2026-12-11",
+      "value": 7066.17,
+      "source_url": "https://fred.stlouisfed.org/series/SP500",
+      "status": "observed"
+    },
+    {
+      "channel": "equity",
+      "series": "NASDAQCOM",
       "observation_date": "2026-12-14",
-      "series": "T10Y2Y",
-      "value": 0.14,
+      "value": 23308.75,
+      "source_url": "https://fred.stlouisfed.org/series/NASDAQCOM",
       "status": "observed"
     },
     {
@@ -79,15 +111,14 @@
     }
   ],
   "missing": [
-    "OFR value",
-    "MOVE",
-    "volatility term structure",
+    "OFR current value",
+    "MOVE and VX futures",
     "repo and dollar funding breadth",
     "Treasury liquidity",
-    "equity drawdowns",
-    "current institutional contagion and private credit/CRE/energy/emergency measures",
+    "full equity drawdown history",
+    "institutional contagion, private credit, CRE, energy and emergency measures current primary evidence",
     "historical threshold alignment",
     "natural run history"
   ],
-  "notes": "Feed candidate_count=0; heartbeat natural attempt 1 collect failure, full poll false. Official evidence insufficient for qualified event."
+  "notes": "Feed candidate_count=0; natural attempt 1 collect failure, full poll false. Workflow run list request rejected. Official observations do not establish a qualified event; coverage incomplete. Timestamp from supplied run context."
 }
