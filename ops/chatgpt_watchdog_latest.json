@@ -2,13 +2,13 @@
   "schema": "fcews.chatgpt.watchdog.v1",
   "origin": "automation_unverified_schedule",
   "scheduled_for_utc": null,
-  "checked_at_utc": "2026-12-14T23:28:11Z",
+  "checked_at_utc": "2026-12-15T00:45:13Z",
   "operational_only": true,
   "authorizes_notification": false,
   "github": {
     "last_successful_scheduled_poll_utc": "2026-12-10T09:58:36.938579Z",
     "run_id": "49324635016",
-    "heartbeat_age_minutes": 6570,
+    "heartbeat_age_minutes": 6647,
     "natural_run_intervals_minutes": null,
     "full_poll_completed": false,
     "candidate_count": 0,
@@ -57,54 +57,28 @@
       "status": "verified"
     },
     {
-      "channel": "sovereign",
-      "series": "DGS10",
-      "observation_date": "2026-12-11",
-      "value": 4.88,
-      "source_url": "https://fred.stlouisfed.org/series/DGS10",
-      "status": "verified"
-    },
-    {
-      "channel": "sovereign",
-      "series": "DGS30",
-      "observation_date": "2026-12-11",
-      "value": 5.26,
-      "source_url": "https://fred.stlouisfed.org/series/DGS30",
-      "status": "verified"
-    },
-    {
-      "channel": "equity",
-      "series": "SP500",
-      "observation_date": "2026-12-11",
-      "value": 7066.17,
-      "source_url": "https://fred.stlouisfed.org/series/SP500",
-      "status": "verified"
-    },
-    {
-      "channel": "equity",
-      "series": "NASDAQCOM",
-      "observation_date": "2026-12-11",
-      "value": 23587.96,
-      "source_url": "https://fred.stlouisfed.org/series/NASDAQCOM",
-      "status": "verified"
-    },
-    {
       "channel": "volatility",
-      "observation_date": "2026-12-14",
+      "series": "VIXCLS",
+      "observation_date": "2026-12-11",
+      "value": 23.25,
+      "source_url": "https://fred.stlouisfed.org/series/VIXCLS",
+      "status": "verified"
+    },
+    {
+      "channel": "sovereign",
+      "observation_date": "2026-12-11",
       "value": {
-        "front": 24.0674,
-        "second": 23.1642,
-        "spread": -0.9032
+        "DGS10": 4.88,
+        "DGS30": 5.26
       },
-      "source_url": "https://www.cboe.com/markets/us/futures/market-statistics/settlement/futures/daily/",
-      "status": "verified_backwardation"
+      "source_url": "https://www.federalreserve.gov/releases/H15/",
+      "status": "verified"
     },
     {
-      "channel": "volatility",
+      "channel": "institutional",
       "observation_date": "2026-12-14",
-      "value": 24.93,
-      "source_url": "https://www.cboe.com/data/quotes/vix/options",
-      "status": "verified_delayed_quote_not_final_close"
+      "source_url": "https://www.fsb.org/2026/12/fsb-consults-on-metrics-for-a-common-global-approach-to-monitoring-nonbank-leverage-in-sovereign-bond-markets/",
+      "status": "consultation_not_realized_contagion"
     },
     {
       "channel": "composite",
@@ -112,16 +86,10 @@
       "status": "page_read_value_unavailable"
     },
     {
-      "channel": "institutional",
-      "observation_date": "2026-12-14",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/2028174/000121390026129169/ea0315084-01_n23c3a.htm",
-      "status": "routine_quarterly_repurchase_not_contagion"
-    },
-    {
       "channel": "monetary",
       "observation_date": "2026-12-09",
-      "source_url": "https://www.newyorkfed.org/medialibrary/media/markets/fomc-statement-20261209.pdf",
-      "status": "verified_policy_rate_change_not_emergency"
+      "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a1.htm",
+      "status": "verified_policy_change_not_emergency"
     }
   ],
   "coverage": "partial",
@@ -129,14 +97,13 @@
   "missing": [
     "natural run intervals (API rejected)",
     "OFR FSI numeric value",
-    "MOVE",
-    "BGCR/TGCR",
-    "cross-border dollar funding",
+    "MOVE and volatility term structure",
+    "BGCR/TGCR and cross-border dollar funding",
     "Treasury liquidity",
-    "current equity peak drawdowns",
-    "full institutional/sovereign/payment contagion review",
-    "private credit/CRE and energy current evidence",
-    "same-basis overall risk rating"
+    "current equity drawdowns",
+    "full bank/fund/sovereign/payment contagion review",
+    "private credit/CRE and energy",
+    "same-basis overall risk rating and historical threshold comparison"
   ],
   "decision": "unknown",
   "delivery_status": "unknown"
