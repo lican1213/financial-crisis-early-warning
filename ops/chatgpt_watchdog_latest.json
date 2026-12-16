@@ -2,100 +2,92 @@
   "schema": "fcews.chatgpt.watchdog.v1",
   "origin": "automation_unverified_schedule",
   "scheduled_for_utc": null,
-  "checked_at_utc": "2026-12-16T09:28:19Z",
+  "checked_at_utc": "2026-12-16T10:28:17Z",
   "operational_only": true,
   "authorizes_notification": false,
   "github": {
     "last_successful_scheduled_poll_utc": "2026-12-10T09:58:36.938579Z",
     "run_id": "49735953729",
-    "heartbeat_age_minutes": 173.98333333333332,
-    "last_success_age_minutes": 8609.716666666667,
-    "natural_run_intervals": null,
+    "heartbeat_recorded_at_utc": "2026-12-16T06:34:20.223465Z",
+    "heartbeat_age_minutes": 234,
     "full_poll_completed": false,
+    "natural_run_intervals": null,
+    "continuous_24h": null,
     "candidate_count": 0
   },
-  "coverage": "partial",
-  "four_gate_review": "partial",
-  "decision": "unknown",
-  "delivery_status": "unknown",
-  "evidence": {
-    "credit": {
-      "source": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
+  "official_evidence": [
+    {
+      "channel": "credit",
+      "source_url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
       "observation_date": "2026-12-14",
       "value": 3.85,
-      "status": "verified"
+      "status": "observed_not_full_threshold_review"
     },
-    "volatility": {
-      "source": "https://www.cboe.com/markets/us/futures/market-statistics/settlement/futures/daily/",
-      "observation_date": "2026-12-15",
-      "value": {
-        "front": 24.7431,
-        "second": 23.7489,
-        "spread": -0.9942
-      },
-      "status": "verified_backwardation"
-    },
-    "vix": {
-      "source": "https://www.cboe.com/tradable-products/vix/",
-      "observation_date": "2026-12-15",
-      "value": 23.47,
-      "status": "verified_intraday_not_close"
-    },
-    "funding": {
-      "source": "https://markets.newyorkfed.org/api/rates/secured/all/latest.json",
-      "observation_date": "2026-12-14",
-      "value": {
-        "SOFR": 4.14,
-        "BGCR": 4.12,
-        "TGCR": 4.12
-      },
-      "status": "verified"
-    },
-    "STLFSI4": {
-      "source": "https://fred.stlouisfed.org/series/STLFSI4",
+    {
+      "channel": "STLFSI4",
+      "source_url": "https://fred.stlouisfed.org/series/STLFSI4",
       "observation_date": "2026-12-04",
       "value": -0.4519,
-      "status": "verified"
+      "status": "observed_not_full_threshold_review"
     },
-    "NFCI": {
-      "source": "https://fred.stlouisfed.org/series/NFCI",
+    {
+      "channel": "NFCI",
+      "source_url": "https://fred.stlouisfed.org/series/NFCI",
       "observation_date": "2026-12-04",
       "value": -0.422,
-      "status": "verified"
+      "status": "observed_not_full_threshold_review"
     },
-    "ANFCI": {
-      "source": "https://fred.stlouisfed.org/series/ANFCI",
+    {
+      "channel": "ANFCI",
+      "source_url": "https://fred.stlouisfed.org/series/ANFCI",
       "observation_date": "2026-12-04",
       "value": -0.455,
-      "status": "verified"
+      "status": "observed_not_full_threshold_review"
     },
-    "OFR": {
-      "source": "https://www.financialresearch.gov/financial-stress-index/",
-      "status": "page_read_latest_value_unverified"
+    {
+      "channel": "SOFR",
+      "source_url": "https://fred.stlouisfed.org/series/SOFR",
+      "observation_date": "2026-12-14",
+      "value": 4.14,
+      "status": "observed_not_full_threshold_review"
     },
-    "sovereign": {
-      "source": "https://fred.stlouisfed.org/series/DGS10",
+    {
+      "channel": "DGS10",
+      "source_url": "https://fred.stlouisfed.org/series/DGS10",
       "observation_date": "2026-12-14",
       "value": 4.86,
-      "status": "verified"
+      "status": "observed_not_full_threshold_review"
     },
-    "market_context": {
-      "source": "https://www.imfconnect.org/content/dam/imf/News%20and%20Generic%20Content/GMM/archive/GMM%20December%2015%2C%202026.pdf",
+    {
+      "channel": "VX F1-F2",
+      "source_url": "https://www.cboe.com/markets/us/futures/market-statistics/settlement/futures/daily/",
       "observation_date": "2026-12-15",
-      "status": "partial_context_only"
+      "value": 0.9942,
+      "status": "observed_not_full_threshold_review"
+    },
+    {
+      "channel": "VIX intraday",
+      "source_url": "https://www.cboe.com/tradable-products/vix/",
+      "observation_date": "2026-12-15",
+      "value": 23.47,
+      "status": "observed_not_full_threshold_review"
     }
-  },
+  ],
+  "coverage": "partial",
+  "four_gate_review": "partial",
   "missing": [
-    "natural run intervals (workflow endpoint rejected)",
-    "OFR latest value",
+    "OFR FSI current value",
     "MOVE",
-    "VIX closing and index term structure",
-    "30-year Treasury and liquidity",
-    "dollar funding beyond repo",
-    "official equity drawdowns",
-    "institutional contagion and regulatory event coverage",
-    "private credit/CRE",
-    "energy disruption and emergency central bank primary-source coverage",
-    "full historical threshold comparison"
-  ]
+    "repo spreads and dollar funding",
+    "Treasury liquidity and 30-year yield",
+    "equity drawdowns",
+    "institutional contagion and sovereign events",
+    "private credit and CRE",
+    "energy disruption",
+    "emergency central bank actions",
+    "historical threshold alignment and prior alert comparison",
+    "natural run intervals"
+  ],
+  "decision": "unknown",
+  "delivery_status": "unknown"
 }
