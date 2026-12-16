@@ -2,78 +2,109 @@
   "schema": "fcews.chatgpt.watchdog.v1",
   "origin": "automation_unverified_schedule",
   "scheduled_for_utc": null,
-  "checked_at_utc": "2026-12-16T19:28:12Z",
+  "checked_at_utc": "2026-12-16T20:28:12Z",
   "operational_only": true,
   "authorizes_notification": false,
   "github": {
     "candidate_count": 0,
     "last_successful_scheduled_poll_utc": "2026-12-10T09:58:36.938579Z",
     "run_id": "49865710756",
-    "heartbeat_age_minutes": 9209.584366666666,
+    "heartbeat_age_minutes": 9269.584366666666,
     "full_poll_completed": false,
     "natural_run_intervals": null
   },
   "official_evidence": [
     {
       "id": "BAMLH0A0HYM2",
-      "source_url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
       "observation_date": "2026-12-15",
       "value": 3.91,
-      "status": "observed_threshold_not_fully_verified"
-    },
-    {
-      "id": "STLFSI4",
-      "source_url": "https://fred.stlouisfed.org/series/STLFSI4",
-      "observation_date": "2026-12-11",
-      "value": -0.2243,
-      "status": "observed_threshold_not_fully_verified"
-    },
-    {
-      "id": "NFCI",
-      "source_url": "https://fred.stlouisfed.org/series/NFCI",
-      "observation_date": "2026-12-11",
-      "value": -0.433,
-      "status": "observed_threshold_not_fully_verified"
-    },
-    {
-      "id": "ANFCI",
-      "source_url": "https://fred.stlouisfed.org/series/ANFCI",
-      "observation_date": "2026-12-11",
-      "value": -0.458,
-      "status": "observed_threshold_not_fully_verified"
-    },
-    {
-      "id": "SOFR",
-      "source_url": "https://fred.stlouisfed.org/series/SOFR",
-      "observation_date": "2026-12-15",
-      "value": 4.2,
-      "status": "observed_threshold_not_fully_verified"
-    },
-    {
-      "id": "DGS10",
-      "source_url": "https://fred.stlouisfed.org/series/DGS10",
-      "observation_date": "2026-12-14",
-      "value": 4.86,
+      "source_url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
       "status": "observed_threshold_not_fully_verified"
     },
     {
       "id": "VIXCLS",
-      "source_url": "https://fred.stlouisfed.org/series/VIXCLS",
       "observation_date": "2026-12-15",
       "value": 25.4,
+      "source_url": "https://fred.stlouisfed.org/series/VIXCLS",
       "status": "observed_threshold_not_fully_verified"
+    },
+    {
+      "id": "SOFR",
+      "observation_date": "2026-12-15",
+      "value": 4.2,
+      "source_url": "https://fred.stlouisfed.org/series/SOFR",
+      "status": "observed_threshold_not_fully_verified"
+    },
+    {
+      "id": "STLFSI4",
+      "observation_date": "2026-12-11",
+      "value": -0.2243,
+      "source_url": "https://fred.stlouisfed.org/series/STLFSI4",
+      "status": "observed_threshold_not_fully_verified"
+    },
+    {
+      "id": "NFCI",
+      "observation_date": "2026-12-11",
+      "value": -0.433,
+      "source_url": "https://fred.stlouisfed.org/series/NFCI",
+      "status": "observed_threshold_not_fully_verified"
+    },
+    {
+      "id": "ANFCI",
+      "observation_date": "2026-12-11",
+      "value": -0.458,
+      "source_url": "https://fred.stlouisfed.org/series/ANFCI",
+      "status": "observed_threshold_not_fully_verified"
+    },
+    {
+      "id": "DGS10",
+      "observation_date": "2026-12-14",
+      "value": 4.86,
+      "source_url": "https://fred.stlouisfed.org/series/DGS10",
+      "status": "observed_threshold_not_fully_verified"
+    },
+    {
+      "id": "DGS30",
+      "observation_date": "2026-12-14",
+      "value": 5.24,
+      "source_url": "https://fred.stlouisfed.org/series/DGS30",
+      "status": "observed_threshold_not_fully_verified"
+    },
+    {
+      "id": "SP500",
+      "observation_date": "2026-12-15",
+      "value": 6893.46,
+      "source_url": "https://fred.stlouisfed.org/series/SP500",
+      "status": "observed_threshold_not_fully_verified"
+    },
+    {
+      "id": "NASDAQCOM",
+      "observation_date": "2026-12-15",
+      "value": 23106.43,
+      "source_url": "https://fred.stlouisfed.org/series/NASDAQCOM",
+      "status": "observed_threshold_not_fully_verified"
+    },
+    {
+      "id": "OFR_FSI",
+      "source_url": "https://www.financialresearch.gov/financial-stress-index/",
+      "status": "page_read_value_unavailable"
+    },
+    {
+      "id": "Bowman_supervision",
+      "source_url": "https://www.bis.org/speeches/20261216-supervision-and-regulation",
+      "observation_date": "2026-12-15",
+      "status": "statement_reviewed_not_new_crisis_confirmation"
     }
   ],
   "coverage": "partial",
   "four_gate_review": "partial",
   "missing": [
-    "OFR FSI current value",
-    "MOVE and term structure",
-    "repo spreads and dollar funding",
+    "OFR FSI value",
+    "MOVE and official term structure",
+    "BGCR TGCR dollar funding",
     "Treasury liquidity",
-    "equity drawdowns",
-    "institutional contagion and emergency events",
-    "private credit CRE energy",
+    "full equity drawdowns",
+    "complete institutional contagion emergency events private credit CRE energy review",
     "historical thresholds and delivery deduplication",
     "natural run intervals"
   ],
