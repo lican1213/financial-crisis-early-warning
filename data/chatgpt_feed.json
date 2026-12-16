@@ -14,7 +14,7 @@
     "verified_candidate_issue_is_not_sufficient_evidence": true
   },
   "current_technical_severity": "unknown",
-  "fingerprint_sha256": "09a23eceaaaa445e34db4b50a5ff2648318b467f677ab6a4aa12f2cb8f0c77c9",
+  "fingerprint_sha256": "6388fc633295cc6c0cdda18d9e44baf45fa55646d5886ae290493231e25406c2",
   "health_not_financial_crisis": true,
   "last_evidence_observation_dates": {
     "ANFCI": "2026-12-04",
@@ -30,7 +30,7 @@
     "authorizes_notification": false,
     "china_recovery_breadth_score": null,
     "china_source_status": "independent_original_document_verification_required",
-    "source_snapshot_date": "2026-12-15",
+    "source_snapshot_date": "2026-12-16",
     "staffing_firm_source_status": "independent_original_document_verification_required",
     "staffing_global_score": null,
     "status": "fresh",
