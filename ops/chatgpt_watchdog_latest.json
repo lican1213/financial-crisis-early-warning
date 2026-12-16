@@ -2,68 +2,96 @@
   "schema": "fcews.chatgpt.watchdog.v1",
   "origin": "automation_unverified_schedule",
   "scheduled_for_utc": null,
-  "checked_at_utc": "2026-12-16T06:28:13Z",
+  "checked_at_utc": "2026-12-16T07:28:13Z",
   "operational_only": true,
   "authorizes_notification": false,
   "github": {
-    "last_successful_scheduled_poll_utc": "2026-12-10T09:58:36.938579+00:00",
-    "run_id": "49693942727",
-    "heartbeat_recorded_at_utc": "2026-12-16T01:35:10.854354+00:00",
-    "heartbeat_age_minutes": 293,
-    "success_age_minutes": 8429,
+    "last_successful_scheduled_poll_utc": "2026-12-10T09:58:36.938579Z",
+    "run_id": "49735953729",
+    "heartbeat_age_minutes": 54,
     "full_poll_completed": false,
     "natural_run_intervals": null,
     "candidate_count": 0
   },
-  "evidence": [
-    {
-      "id": "BAMLH0A0HYM2",
-      "value": 3.85,
+  "official_evidence": {
+    "credit": {
       "source_url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
       "observation_date": "2026-12-14",
-      "status": "observed"
+      "value": 3.85,
+      "status": "read"
     },
-    {
-      "id": "SOFR",
-      "value": 4.14,
-      "source_url": "https://fred.stlouisfed.org/series/SOFR",
-      "observation_date": "2026-12-14",
-      "status": "observed"
-    },
-    {
-      "id": "DGS10",
-      "value": 4.86,
-      "source_url": "https://fred.stlouisfed.org/series/DGS10",
-      "observation_date": "2026-12-14",
-      "status": "observed"
-    },
-    {
-      "id": "VIXCLS",
-      "value": 24.61,
+    "volatility": {
       "source_url": "https://fred.stlouisfed.org/series/VIXCLS",
       "observation_date": "2026-12-14",
-      "status": "observed"
+      "value": 24.61,
+      "status": "read"
     },
-    {
-      "id": "OFR_FSI",
-      "source_url": "https://www.financialresearch.gov/financial-stress-index/",
-      "status": "value_unavailable"
+    "funding": {
+      "source_url": "https://fred.stlouisfed.org/series/SOFR",
+      "observation_date": "2026-12-14",
+      "value": 4.14,
+      "status": "read"
     },
-    {
-      "id": "NFCI",
-      "source_url": "https://fred.stlouisfed.org/graph/?g=1rbGZ",
-      "status": "value_unavailable"
+    "composite": [
+      {
+        "source_url": "https://fred.stlouisfed.org/series/STLFSI4",
+        "observation_date": "2026-12-04",
+        "value": -0.4519,
+        "status": "read"
+      },
+      {
+        "source_url": "https://fred.stlouisfed.org/series/NFCI",
+        "observation_date": "2026-12-04",
+        "value": -0.422,
+        "status": "read"
+      },
+      {
+        "source_url": "https://fred.stlouisfed.org/series/ANFCI",
+        "observation_date": "2026-12-04",
+        "value": -0.455,
+        "status": "read"
+      },
+      {
+        "source_url": "https://www.financialresearch.gov/financial-stress-index/",
+        "status": "methodology_read_value_unavailable"
+      }
+    ],
+    "sovereign": [
+      {
+        "source_url": "https://fred.stlouisfed.org/series/DGS10",
+        "observation_date": "2026-12-14",
+        "value": 4.86,
+        "status": "read"
+      },
+      {
+        "source_url": "https://fred.stlouisfed.org/series/DGS30",
+        "observation_date": "2026-12-14",
+        "value": 5.24,
+        "status": "read"
+      }
+    ],
+    "equity": {
+      "source_url": "https://fred.stlouisfed.org/series/SP500",
+      "observation_date": "2026-12-15",
+      "value": 6893.46,
+      "status": "read"
+    },
+    "institutional": {
+      "source_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-15/pdf/FR-2026-12-15.pdf",
+      "status": "partial_regulatory_review"
     }
-  ],
+  },
   "coverage": "partial",
   "four_gate_review": "partial",
   "missing": [
-    "STLFSI4 ANFCI NFCI OFR values",
-    "MOVE and volatility term structure",
+    "MOVE",
+    "volatility term structure",
+    "OFR current value",
     "repo spreads and dollar funding",
-    "Treasury liquidity and equity drawdowns",
-    "primary institutional sovereign payment private credit CRE energy emergency central bank evidence",
-    "natural run intervals and exact threshold verification"
+    "Treasury liquidity",
+    "full institutional contagion and energy/central bank primary review",
+    "natural run intervals",
+    "historical threshold comparison"
   ],
   "decision": "unknown",
   "delivery_status": "unknown"
