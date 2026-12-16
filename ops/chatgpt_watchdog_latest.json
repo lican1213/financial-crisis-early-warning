@@ -2,26 +2,47 @@
   "schema": "fcews.chatgpt.watchdog.v1",
   "origin": "automation_unverified_schedule",
   "scheduled_for_utc": null,
-  "checked_at_utc": "2026-12-16T05:28:12Z",
+  "checked_at_utc": "2026-12-16T06:28:13Z",
   "operational_only": true,
   "authorizes_notification": false,
   "github": {
     "last_successful_scheduled_poll_utc": "2026-12-10T09:58:36.938579+00:00",
     "run_id": "49693942727",
     "heartbeat_recorded_at_utc": "2026-12-16T01:35:10.854354+00:00",
-    "heartbeat_age_minutes": 233,
-    "success_age_minutes": 8370,
+    "heartbeat_age_minutes": 293,
+    "success_age_minutes": 8429,
     "full_poll_completed": false,
     "natural_run_intervals": null,
     "candidate_count": 0
   },
   "evidence": [
     {
-      "id": "VIX",
-      "source_url": "https://www.cboe.com/tradable-products/vix/",
-      "observation_date": "2026-12-15",
-      "value": 23.47,
-      "status": "observed_intraday_delayed_not_close"
+      "id": "BAMLH0A0HYM2",
+      "value": 3.85,
+      "source_url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
+      "observation_date": "2026-12-14",
+      "status": "observed"
+    },
+    {
+      "id": "SOFR",
+      "value": 4.14,
+      "source_url": "https://fred.stlouisfed.org/series/SOFR",
+      "observation_date": "2026-12-14",
+      "status": "observed"
+    },
+    {
+      "id": "DGS10",
+      "value": 4.86,
+      "source_url": "https://fred.stlouisfed.org/series/DGS10",
+      "observation_date": "2026-12-14",
+      "status": "observed"
+    },
+    {
+      "id": "VIXCLS",
+      "value": 24.61,
+      "source_url": "https://fred.stlouisfed.org/series/VIXCLS",
+      "observation_date": "2026-12-14",
+      "status": "observed"
     },
     {
       "id": "OFR_FSI",
@@ -30,38 +51,19 @@
     },
     {
       "id": "NFCI",
-      "source_url": "https://fred.stlouisfed.org/series/NFCI",
+      "source_url": "https://fred.stlouisfed.org/graph/?g=1rbGZ",
       "status": "value_unavailable"
-    },
-    {
-      "id": "VIX_term",
-      "source_url": "https://www.cboe.com/en/tradable-products/vix/term-structure/",
-      "status": "value_unavailable"
-    },
-    {
-      "id": "institutional",
-      "source_url": "https://www.financialresearch.gov/bank-systemic-risk-monitor/",
-      "status": "dashboard_only"
-    },
-    {
-      "id": "funding",
-      "source_url": "https://www.financialresearch.gov/short-term-funding-monitor/",
-      "status": "dashboard_only"
     }
   ],
   "coverage": "partial",
   "four_gate_review": "partial",
   "missing": [
-    "current credit OAS",
-    "STLFSI4 and ANFCI values",
-    "OFR FSI and NFCI values",
-    "MOVE and term structure values",
-    "SOFR repo dollar funding",
-    "Treasury yields and liquidity",
-    "equity drawdowns",
-    "current sovereign bank fund payment events",
-    "private credit CRE energy and emergency central bank releases",
-    "natural run intervals and threshold verification"
+    "STLFSI4 ANFCI NFCI OFR values",
+    "MOVE and volatility term structure",
+    "repo spreads and dollar funding",
+    "Treasury liquidity and equity drawdowns",
+    "primary institutional sovereign payment private credit CRE energy emergency central bank evidence",
+    "natural run intervals and exact threshold verification"
   ],
   "decision": "unknown",
   "delivery_status": "unknown"
