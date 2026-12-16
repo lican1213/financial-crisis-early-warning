@@ -2,75 +2,26 @@
   "schema": "fcews.chatgpt.watchdog.v1",
   "origin": "automation_unverified_schedule",
   "scheduled_for_utc": null,
-  "checked_at_utc": "2026-12-16T04:28:13Z",
+  "checked_at_utc": "2026-12-16T05:28:12Z",
   "operational_only": true,
   "authorizes_notification": false,
   "github": {
     "last_successful_scheduled_poll_utc": "2026-12-10T09:58:36.938579+00:00",
     "run_id": "49693942727",
     "heartbeat_recorded_at_utc": "2026-12-16T01:35:10.854354+00:00",
-    "heartbeat_age_minutes": 173,
-    "success_age_minutes": 8310,
+    "heartbeat_age_minutes": 233,
+    "success_age_minutes": 8370,
     "full_poll_completed": false,
     "natural_run_intervals": null,
     "candidate_count": 0
   },
   "evidence": [
     {
-      "id": "BAMLH0A0HYM2",
-      "observation_date": "2026-12-14",
-      "value": 3.85,
-      "source_url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
-      "status": "observed"
-    },
-    {
-      "id": "SOFR",
-      "observation_date": "2026-12-14",
-      "value": 4.14,
-      "source_url": "https://fred.stlouisfed.org/series/SOFR",
-      "status": "observed"
-    },
-    {
-      "id": "DGS10",
-      "observation_date": "2026-12-14",
-      "value": 4.86,
-      "source_url": "https://fred.stlouisfed.org/series/DGS10",
-      "status": "observed"
-    },
-    {
-      "id": "VIXCLS",
-      "observation_date": "2026-12-14",
-      "value": 24.61,
-      "source_url": "https://fred.stlouisfed.org/series/VIXCLS",
-      "status": "observed"
-    },
-    {
-      "id": "TGCRRATE",
-      "observation_date": "2026-12-11",
-      "value": 4.1,
-      "source_url": "https://fred.stlouisfed.org/series/TGCRRATE",
-      "status": "observed"
-    },
-    {
-      "id": "STLFSI4",
-      "observation_date": "2026-12-04",
-      "value": -0.4519,
-      "source_url": "https://fred.stlouisfed.org/series/STLFSI4",
-      "status": "observed"
-    },
-    {
-      "id": "NFCI",
-      "observation_date": "2026-12-04",
-      "value": -0.422,
-      "source_url": "https://fred.stlouisfed.org/series/NFCI",
-      "status": "observed"
-    },
-    {
-      "id": "ANFCI",
-      "observation_date": "2026-12-04",
-      "value": -0.455,
-      "source_url": "https://fred.stlouisfed.org/series/ANFCI",
-      "status": "observed"
+      "id": "VIX",
+      "source_url": "https://www.cboe.com/tradable-products/vix/",
+      "observation_date": "2026-12-15",
+      "value": 23.47,
+      "status": "observed_intraday_delayed_not_close"
     },
     {
       "id": "OFR_FSI",
@@ -78,29 +29,39 @@
       "status": "value_unavailable"
     },
     {
-      "id": "VIX_term",
-      "source_url": "https://www.cboe.com/tradable-products/vix/term-structure",
+      "id": "NFCI",
+      "source_url": "https://fred.stlouisfed.org/series/NFCI",
       "status": "value_unavailable"
     },
     {
-      "id": "institutional_context",
-      "source_url": "https://www.financialresearch.gov/reports/",
-      "status": "annual_report_listing_only"
+      "id": "VIX_term",
+      "source_url": "https://www.cboe.com/en/tradable-products/vix/term-structure/",
+      "status": "value_unavailable"
+    },
+    {
+      "id": "institutional",
+      "source_url": "https://www.financialresearch.gov/bank-systemic-risk-monitor/",
+      "status": "dashboard_only"
+    },
+    {
+      "id": "funding",
+      "source_url": "https://www.financialresearch.gov/short-term-funding-monitor/",
+      "status": "dashboard_only"
     }
   ],
   "coverage": "partial",
   "four_gate_review": "partial",
   "missing": [
-    "OFR FSI value",
-    "MOVE",
-    "VX and VIX term values",
-    "BGCR",
-    "dollar funding and Treasury liquidity",
-    "official equity drawdowns",
-    "current institution/payment/sovereign event verification",
-    "private credit and CRE",
-    "energy and emergency central bank primary releases",
-    "natural run intervals and historical threshold verification"
+    "current credit OAS",
+    "STLFSI4 and ANFCI values",
+    "OFR FSI and NFCI values",
+    "MOVE and term structure values",
+    "SOFR repo dollar funding",
+    "Treasury yields and liquidity",
+    "equity drawdowns",
+    "current sovereign bank fund payment events",
+    "private credit CRE energy and emergency central bank releases",
+    "natural run intervals and threshold verification"
   ],
   "decision": "unknown",
   "delivery_status": "unknown"
