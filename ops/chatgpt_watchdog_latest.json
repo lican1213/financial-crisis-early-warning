@@ -2,19 +2,19 @@
   "schema": "fcews.chatgpt.watchdog.v1",
   "origin": "automation_unverified_schedule",
   "scheduled_for_utc": null,
-  "checked_at_utc": "2026-12-16T13:28:12Z",
+  "checked_at_utc": "2026-12-16T14:28:12Z",
   "operational_only": true,
   "authorizes_notification": false,
-  "last_successful_scheduled_poll_utc": "2026-12-10T09:58:36.938579Z",
-  "run_id": "49801136112",
-  "heartbeat_age_minutes": 34.77035,
-  "last_success_age_minutes": 8849.584366666666,
-  "natural_run_intervals": null,
-  "full_poll_completed": false,
-  "coverage": "partial",
-  "four_gate_review": "partial",
-  "decision": "unknown",
-  "delivery_status": "unknown",
+  "github": {
+    "last_successful_scheduled_poll_utc": "2026-12-10T09:58:36.938579+00:00",
+    "run_id": "49801136112",
+    "heartbeat_age_minutes": 94.77,
+    "last_success_age_minutes": 8910,
+    "full_poll_completed": false,
+    "natural_run_intervals_minutes": null,
+    "continuous_24h": null,
+    "candidate_count": 0
+  },
   "official_evidence": [
     {
       "channel": "credit",
@@ -22,7 +22,7 @@
       "observation_date": "2026-12-14",
       "value": 3.85,
       "source_url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
-      "status": "verified_observation"
+      "status": "observed_threshold_review_incomplete"
     },
     {
       "channel": "volatility",
@@ -30,7 +30,7 @@
       "observation_date": "2026-12-14",
       "value": 24.61,
       "source_url": "https://fred.stlouisfed.org/series/VIXCLS",
-      "status": "verified_observation"
+      "status": "observed_threshold_review_incomplete"
     },
     {
       "channel": "funding",
@@ -38,7 +38,7 @@
       "observation_date": "2026-12-15",
       "value": 4.2,
       "source_url": "https://fred.stlouisfed.org/series/SOFR",
-      "status": "verified_observation"
+      "status": "observed_threshold_review_incomplete"
     },
     {
       "channel": "sovereign",
@@ -46,15 +46,23 @@
       "observation_date": "2026-12-14",
       "value": 4.86,
       "source_url": "https://fred.stlouisfed.org/series/DGS10",
-      "status": "verified_observation"
+      "status": "observed_threshold_review_incomplete"
     },
     {
-      "channel": "sovereign",
-      "series": "DGS30",
-      "observation_date": "2026-12-14",
-      "value": 5.24,
-      "source_url": "https://fred.stlouisfed.org/series/DGS30",
-      "status": "verified_observation"
+      "channel": "composite",
+      "series": "NFCI",
+      "observation_date": "2026-12-11",
+      "value": -0.433,
+      "source_url": "https://fred.stlouisfed.org/series/NFCI",
+      "status": "observed_threshold_review_incomplete"
+    },
+    {
+      "channel": "composite",
+      "series": "ANFCI",
+      "observation_date": "2026-12-11",
+      "value": -0.458,
+      "source_url": "https://fred.stlouisfed.org/series/ANFCI",
+      "status": "observed_threshold_review_incomplete"
     },
     {
       "channel": "composite",
@@ -62,23 +70,7 @@
       "observation_date": "2026-12-04",
       "value": -0.4519,
       "source_url": "https://fred.stlouisfed.org/series/STLFSI4",
-      "status": "verified_observation"
-    },
-    {
-      "channel": "composite",
-      "series": "NFCI",
-      "observation_date": "2026-12-04",
-      "value": -0.422,
-      "source_url": "https://fred.stlouisfed.org/series/NFCI",
-      "status": "verified_observation"
-    },
-    {
-      "channel": "composite",
-      "series": "ANFCI",
-      "observation_date": "2026-12-04",
-      "value": -0.455,
-      "source_url": "https://fred.stlouisfed.org/series/ANFCI",
-      "status": "verified_observation"
+      "status": "observed_threshold_review_incomplete"
     },
     {
       "channel": "equity",
@@ -86,50 +78,32 @@
       "observation_date": "2026-12-15",
       "value": 6893.46,
       "source_url": "https://fred.stlouisfed.org/series/SP500",
-      "status": "verified_observation"
-    },
-    {
-      "channel": "equity",
-      "series": "NASDAQCOM",
-      "observation_date": "2026-12-15",
-      "value": 23106.43,
-      "source_url": "https://fred.stlouisfed.org/series/NASDAQCOM",
-      "status": "verified_observation"
+      "status": "observed_threshold_review_incomplete"
     },
     {
       "channel": "composite",
       "source_url": "https://www.financialresearch.gov/financial-stress-index/",
-      "status": "page_read_value_unavailable"
+      "status": "methodology_read_current_value_unavailable"
     },
     {
       "channel": "institutional",
-      "source_url": "https://www.federalreserve.gov/",
-      "status": "announcement_listing_reviewed_partial"
-    },
-    {
-      "channel": "funding",
-      "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a1.htm",
-      "observation_date": "2026-12-10",
-      "status": "policy_rate_verified",
-      "value": 4.15,
-      "series": "IORB"
-    },
-    {
-      "channel": "credit",
-      "source_url": "https://www.bis.org/publications/qr-202612.pdf",
-      "status": "research_context_partial"
+      "source_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-15/html/2026-25524.htm",
+      "observation_date": "2026-12-15",
+      "status": "regulatory_guidance_not_distress_event"
     }
   ],
+  "coverage": "partial",
+  "four_gate_review": "partial",
   "missing": [
-    "OFR current value",
-    "MOVE and full volatility curves",
-    "BGCR/TGCR and dollar funding",
+    "natural workflow run history",
+    "OFR FSI current value",
+    "MOVE and volatility term structure",
+    "repo spreads and dollar funding",
     "Treasury liquidity",
-    "full equity drawdowns",
-    "institutional contagion and payment events",
-    "private credit and CRE current events",
-    "energy disruptions",
-    "historical thresholds and full four-gate review",
-    "natural run history API rejected"
-  ]
+    "other major equity drawdowns",
+    "global bank fund sovereign payment contagion and private credit CRE energy emergency measures comprehensive review",
+    "historical threshold and notification deduplication verification"
+  ],
+  "decision": "unknown",
+  "delivery_status": "unknown"
 }
