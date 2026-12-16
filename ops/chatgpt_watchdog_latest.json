@@ -2,13 +2,13 @@
   "schema": "fcews.chatgpt.watchdog.v1",
   "origin": "automation_unverified_schedule",
   "scheduled_for_utc": null,
-  "checked_at_utc": "2026-12-16T02:28:11Z",
+  "checked_at_utc": "2026-12-16T03:28:29.713Z",
   "operational_only": true,
   "authorizes_notification": false,
   "github": {
     "last_successful_scheduled_poll_utc": "2026-12-10T09:58:36.938579Z",
     "run_id": "49693942727",
-    "heartbeat_age_minutes": 53,
+    "heartbeat_age_minutes": 113,
     "full_poll_completed": false,
     "natural_run_intervals": null,
     "candidate_count": 0
@@ -19,6 +19,27 @@
       "observation_date": "2026-12-14",
       "value": 3.85,
       "source_url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
+      "status": "verified_observation"
+    },
+    {
+      "id": "VIXCLS",
+      "observation_date": "2026-12-14",
+      "value": 24.61,
+      "source_url": "https://fred.stlouisfed.org/series/VIXCLS",
+      "status": "verified_observation"
+    },
+    {
+      "id": "SOFR",
+      "observation_date": "2026-12-14",
+      "value": 4.14,
+      "source_url": "https://fred.stlouisfed.org/series/SOFR",
+      "status": "verified_observation"
+    },
+    {
+      "id": "DGS10",
+      "observation_date": "2026-12-14",
+      "value": 4.86,
+      "source_url": "https://fred.stlouisfed.org/series/DGS10",
       "status": "verified_observation"
     },
     {
@@ -43,27 +64,6 @@
       "status": "verified_observation"
     },
     {
-      "id": "SOFR",
-      "observation_date": "2026-12-14",
-      "value": 4.14,
-      "source_url": "https://fred.stlouisfed.org/series/SOFR",
-      "status": "verified_observation"
-    },
-    {
-      "id": "DGS10",
-      "observation_date": "2026-12-14",
-      "value": 4.86,
-      "source_url": "https://fred.stlouisfed.org/series/DGS10",
-      "status": "verified_observation"
-    },
-    {
-      "id": "DGS30",
-      "observation_date": "2026-12-14",
-      "value": 5.24,
-      "source_url": "https://fred.stlouisfed.org/series/DGS30",
-      "status": "verified_observation"
-    },
-    {
       "id": "VX",
       "observation_date": "2026-12-15",
       "value": {
@@ -74,11 +74,15 @@
       "status": "verified_backwardation"
     },
     {
-      "id": "VIX_spot",
+      "id": "SRB",
       "observation_date": "2026-12-15",
-      "value": 23.47,
-      "source_url": "https://www.cboe.com/tradable-products/vix/",
-      "status": "verified_spot_not_close"
+      "source_url": "https://www.srb.europa.eu/en/content/srb-finalises-operational-guidance-liquidity-and-funding-resolution",
+      "status": "guidance_update_not_crisis_event"
+    },
+    {
+      "id": "OFR_FSI",
+      "source_url": "https://www.financialresearch.gov/financial-stress-index/",
+      "status": "methodology_read_value_unavailable"
     }
   ],
   "coverage": "partial",
@@ -90,8 +94,9 @@
     "BGCR/TGCR",
     "dollar funding and treasury liquidity",
     "equity drawdown official series",
-    "institutional contagion, private credit, CRE, energy and emergency measures comprehensive primary-source verification",
-    "historical thresholds and comparable rating"
+    "comprehensive institutional contagion, private credit, CRE, energy and emergency measures",
+    "historical thresholds and comparable rating",
+    "natural run intervals"
   ],
   "decision": "unknown",
   "delivery_status": "unknown"
