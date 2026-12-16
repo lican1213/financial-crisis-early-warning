@@ -2,13 +2,14 @@
   "schema": "fcews.chatgpt.watchdog.v1",
   "origin": "automation_unverified_schedule",
   "scheduled_for_utc": null,
-  "checked_at_utc": "2026-12-16T15:28:13Z",
+  "checked_at_utc": "2026-12-16T17:28:13Z",
   "operational_only": true,
   "authorizes_notification": false,
   "github": {
     "last_successful_scheduled_poll_utc": "2026-12-10T09:58:36.938579+00:00",
     "run_id": "49801136112",
-    "heartbeat_age_minutes": 154.79,
+    "heartbeat_age_minutes": 274.78701666666666,
+    "last_success_age_minutes": 9089.601033333332,
     "full_poll_completed": false,
     "natural_run_intervals_minutes": null,
     "continuous_24h": null,
@@ -18,16 +19,24 @@
     {
       "channel": "credit",
       "series": "BAMLH0A0HYM2",
-      "observation_date": "2026-12-14",
-      "value": 3.85,
+      "observation_date": "2026-12-15",
+      "value": 3.91,
       "source_url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
+      "status": "observed_threshold_review_incomplete"
+    },
+    {
+      "channel": "credit",
+      "series": "BAMLH0A3HYC",
+      "observation_date": "2026-12-15",
+      "value": 13.7,
+      "source_url": "https://fred.stlouisfed.org/series/BAMLH0A3HYC",
       "status": "observed_threshold_review_incomplete"
     },
     {
       "channel": "volatility",
       "series": "VIXCLS",
-      "observation_date": "2026-12-14",
-      "value": 24.61,
+      "observation_date": "2026-12-15",
+      "value": 25.4,
       "source_url": "https://fred.stlouisfed.org/series/VIXCLS",
       "status": "observed_threshold_review_incomplete"
     },
@@ -49,6 +58,14 @@
     },
     {
       "channel": "composite",
+      "series": "STLFSI4",
+      "observation_date": "2026-12-11",
+      "value": -0.2243,
+      "source_url": "https://fred.stlouisfed.org/series/STLFSI4",
+      "status": "observed_threshold_review_incomplete"
+    },
+    {
+      "channel": "composite",
       "series": "NFCI",
       "observation_date": "2026-12-11",
       "value": -0.433,
@@ -64,14 +81,6 @@
       "status": "observed_threshold_review_incomplete"
     },
     {
-      "channel": "composite",
-      "series": "STLFSI4",
-      "observation_date": "2026-12-04",
-      "value": -0.4519,
-      "source_url": "https://fred.stlouisfed.org/series/STLFSI4",
-      "status": "observed_threshold_review_incomplete"
-    },
-    {
       "channel": "equity",
       "series": "SP500",
       "observation_date": "2026-12-15",
@@ -80,22 +89,35 @@
       "status": "observed_threshold_review_incomplete"
     },
     {
+      "channel": "equity",
+      "series": "NASDAQCOM",
+      "observation_date": "2026-12-15",
+      "value": 23106.43,
+      "source_url": "https://fred.stlouisfed.org/series/NASDAQCOM",
+      "status": "observed_threshold_review_incomplete"
+    },
+    {
       "channel": "composite",
       "source_url": "https://www.financialresearch.gov/financial-stress-index/",
       "status": "methodology_read_current_value_unavailable"
+    },
+    {
+      "channel": "institutional",
+      "source_url": "https://www.federalreserve.gov/recentpostings.htm",
+      "status": "recent_postings_reviewed_not_comprehensive"
     }
   ],
   "coverage": "partial",
   "four_gate_review": "partial",
   "missing": [
-    "natural workflow history",
+    "natural workflow history (endpoint rejected)",
     "OFR FSI value",
     "MOVE and volatility term structure",
-    "repo spreads and dollar funding",
+    "BGCR/TGCR and dollar funding spreads",
     "Treasury liquidity",
-    "other equity drawdowns",
-    "current institutional contagion, private credit, CRE, energy and emergency measures comprehensive review",
-    "historical threshold and notification deduplication verification"
+    "full equity drawdown history",
+    "comprehensive institutional contagion, private credit, CRE, energy and emergency measures review",
+    "historical thresholds and notification deduplication"
   ],
   "decision": "unknown",
   "delivery_status": "unknown"
