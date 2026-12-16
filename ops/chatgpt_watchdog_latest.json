@@ -2,15 +2,15 @@
   "schema": "fcews.chatgpt.watchdog.v1",
   "origin": "automation_unverified_schedule",
   "scheduled_for_utc": null,
-  "checked_at_utc": "2026-12-15T22:28:12Z",
+  "checked_at_utc": "2026-12-16T00:28:12Z",
   "operational_only": true,
   "authorizes_notification": false,
   "github": {
     "last_successful_scheduled_poll_utc": "2026-12-10T09:58:36.938579Z",
     "run_id": "49542282355",
     "run_id_is_latest_attempt_not_last_success": true,
-    "heartbeat_age_minutes": 586,
-    "last_success_age_minutes": 7949,
+    "heartbeat_age_minutes": 706,
+    "last_success_age_minutes": 8069,
     "natural_run_intervals": null,
     "full_poll_completed": false,
     "candidate_count": 0
@@ -42,18 +42,18 @@
     },
     {
       "channel": "sovereign",
-      "id": "DGS30",
+      "id": "DGS10",
       "observation_date": "2026-12-14",
-      "value": 5.24,
-      "source_url": "https://fred.stlouisfed.org/series/DGS30",
+      "value": 4.86,
+      "source_url": "https://fred.stlouisfed.org/series/DGS10",
       "status": "verified_observation"
     },
     {
       "channel": "sovereign",
-      "id": "DGS10",
-      "observation_date": "2026-12-11",
-      "value": 4.88,
-      "source_url": "https://fred.stlouisfed.org/series/DGS10",
+      "id": "DGS30",
+      "observation_date": "2026-12-14",
+      "value": 5.24,
+      "source_url": "https://fred.stlouisfed.org/series/DGS30",
       "status": "verified_observation"
     },
     {
@@ -84,18 +84,30 @@
       "channel": "system",
       "id": "OFR_FSI",
       "source_url": "https://www.financialresearch.gov/financial-stress-index/",
-      "status": "methodology_read_numeric_unavailable"
+      "status": "numeric_unavailable"
+    },
+    {
+      "channel": "institutional",
+      "observation_date": "2026-12-15",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1157647/000199937126027669/wneb-8k_121526.htm",
+      "status": "verified_service_disruption_cross_market_contagion_unconfirmed"
+    },
+    {
+      "channel": "policy",
+      "observation_date": "2026-12-09",
+      "source_url": "https://www.federalreserve.gov/monetarypolicy/files/monetary20261209a1.pdf",
+      "status": "verified_policy_rate_change_not_emergency"
     }
   ],
   "coverage": "partial",
   "four_gate_review": "partial",
   "missing": [
-    "OFR numeric observation",
+    "OFR numeric",
     "MOVE and volatility term structure",
     "BGCR/TGCR and dollar funding breadth",
     "Treasury liquidity",
-    "equity drawdowns",
-    "current primary institutional contagion, private credit, CRE, energy and emergency policy coverage",
+    "primary equity drawdowns",
+    "full institutional contagion, private credit, CRE and energy coverage",
     "historical thresholds and delivery deduplication",
     "natural run intervals"
   ],
