@@ -2,14 +2,13 @@
   "schema": "fcews.chatgpt.watchdog.v1",
   "origin": "automation_unverified_schedule",
   "scheduled_for_utc": null,
-  "checked_at_utc": "2026-12-16T14:28:12Z",
+  "checked_at_utc": "2026-12-16T15:28:13Z",
   "operational_only": true,
   "authorizes_notification": false,
   "github": {
     "last_successful_scheduled_poll_utc": "2026-12-10T09:58:36.938579+00:00",
     "run_id": "49801136112",
-    "heartbeat_age_minutes": 94.77,
-    "last_success_age_minutes": 8910,
+    "heartbeat_age_minutes": 154.79,
     "full_poll_completed": false,
     "natural_run_intervals_minutes": null,
     "continuous_24h": null,
@@ -84,24 +83,18 @@
       "channel": "composite",
       "source_url": "https://www.financialresearch.gov/financial-stress-index/",
       "status": "methodology_read_current_value_unavailable"
-    },
-    {
-      "channel": "institutional",
-      "source_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-15/html/2026-25524.htm",
-      "observation_date": "2026-12-15",
-      "status": "regulatory_guidance_not_distress_event"
     }
   ],
   "coverage": "partial",
   "four_gate_review": "partial",
   "missing": [
-    "natural workflow run history",
-    "OFR FSI current value",
+    "natural workflow history",
+    "OFR FSI value",
     "MOVE and volatility term structure",
     "repo spreads and dollar funding",
     "Treasury liquidity",
-    "other major equity drawdowns",
-    "global bank fund sovereign payment contagion and private credit CRE energy emergency measures comprehensive review",
+    "other equity drawdowns",
+    "current institutional contagion, private credit, CRE, energy and emergency measures comprehensive review",
     "historical threshold and notification deduplication verification"
   ],
   "decision": "unknown",
