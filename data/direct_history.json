@@ -70,5 +70,23 @@
       "source": "https://www.newyorkfed.org/markets/reference-rates/tgcr",
       "value": 4.12
     }
+  },
+  "2026-12-15": {
+    "SOFR": {
+      "available_at_utc": null,
+      "date": "2026-12-15",
+      "retrieved_utc": "2026-12-16T17:58:09.615053+00:00",
+      "series": "SOFR",
+      "source": "https://www.newyorkfed.org/markets/reference-rates/sofr",
+      "value": 4.2
+    },
+    "TGCR": {
+      "available_at_utc": null,
+      "date": "2026-12-15",
+      "retrieved_utc": "2026-12-16T17:58:09.615178+00:00",
+      "series": "TGCR",
+      "source": "https://www.newyorkfed.org/markets/reference-rates/tgcr",
+      "value": 4.17
+    }
   }
 }
