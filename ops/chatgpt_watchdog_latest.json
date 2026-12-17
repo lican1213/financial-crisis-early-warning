@@ -2,7 +2,7 @@
   "schema": "fcews.chatgpt.watchdog.v1",
   "origin": "automation_unverified_schedule",
   "scheduled_for_utc": null,
-  "checked_at_utc": "2026-12-17T00:28:12Z",
+  "checked_at_utc": "2026-12-17T01:28:36Z",
   "operational_only": true,
   "authorizes_notification": false,
   "github": {
@@ -12,10 +12,42 @@
     "last_successful_scheduled_poll_utc": "2026-12-10T09:58:36.938579Z",
     "run_id": "49938062486",
     "run_id_is_latest_heartbeat_not_success": true,
-    "heartbeat_age_minutes": 21.27,
-    "last_success_age_minutes": 9510,
-    "natural_run_intervals": null,
-    "full_poll_completed": false
+    "heartbeat_age_minutes": 81.66926666666667,
+    "last_success_age_minutes": 9569.984366666667,
+    "full_poll_completed": false,
+    "natural_run_intervals": [
+      {
+        "from": "2026-12-16T01:34:36Z",
+        "to": "2026-12-16T06:33:55Z",
+        "minutes": 299.31666666666666,
+        "conclusion": "failure"
+      },
+      {
+        "from": "2026-12-16T06:33:55Z",
+        "to": "2026-12-16T12:53:02Z",
+        "minutes": 379.1166666666667,
+        "conclusion": "failure"
+      },
+      {
+        "from": "2026-12-16T12:53:02Z",
+        "to": "2026-12-16T17:57:55Z",
+        "minutes": 304.8833333333333,
+        "conclusion": "failure"
+      },
+      {
+        "from": "2026-12-16T17:57:55Z",
+        "to": "2026-12-16T21:55:21Z",
+        "minutes": 237.43333333333334,
+        "conclusion": "failure"
+      },
+      {
+        "from": "2026-12-16T21:55:21Z",
+        "to": "2026-12-17T00:06:22Z",
+        "minutes": 131.01666666666668,
+        "conclusion": "failure"
+      }
+    ],
+    "continuous_24h_success": false
   },
   "official_evidence": [
     {
@@ -27,43 +59,19 @@
       "status": "verified_value"
     },
     {
-      "channel": "volatility",
-      "series": "VIX",
-      "observation_date": "2026-12-16",
-      "value": 25.17,
-      "source_url": "https://www.cboe.com/tradable-products/vix/",
-      "status": "verified_value"
-    },
-    {
-      "channel": "volatility",
-      "series": "VX next two unexpired monthly spread",
-      "observation_date": "2026-12-16",
-      "value": 0.0765,
-      "source_url": "https://www.cboe.com/markets/us/futures/market-statistics/settlement/futures/daily/",
-      "status": "verified_value"
-    },
-    {
       "channel": "funding",
       "series": "SOFR",
       "observation_date": "2026-12-15",
       "value": 4.2,
-      "source_url": "https://markets.newyorkfed.org/api/rates/secured/all/latest.json",
+      "source_url": "https://fred.stlouisfed.org/series/SOFR",
       "status": "verified_value"
     },
     {
       "channel": "funding",
-      "series": "TGCR",
+      "series": "IORB",
       "observation_date": "2026-12-15",
-      "value": 4.17,
-      "source_url": "https://markets.newyorkfed.org/api/rates/secured/all/latest.json",
-      "status": "verified_value"
-    },
-    {
-      "channel": "funding",
-      "series": "BGCR",
-      "observation_date": "2026-12-15",
-      "value": 4.17,
-      "source_url": "https://markets.newyorkfed.org/api/rates/secured/all/latest.json",
+      "value": 4.15,
+      "source_url": "https://fred.stlouisfed.org/series/IORB",
       "status": "verified_value"
     },
     {
@@ -99,14 +107,45 @@
       "status": "verified_value"
     },
     {
+      "channel": "sovereign",
+      "series": "DGS30",
+      "observation_date": "2026-12-15",
+      "value": 5.24,
+      "source_url": "https://fred.stlouisfed.org/series/DGS30",
+      "status": "verified_value"
+    },
+    {
+      "channel": "equity",
+      "series": "SP500",
+      "observation_date": "2026-12-16",
+      "value": 6974.08,
+      "source_url": "https://fred.stlouisfed.org/series/SP500",
+      "status": "verified_value"
+    },
+    {
+      "channel": "volatility",
+      "series": "VIX",
+      "observation_date": "2026-12-16",
+      "value": 25.17,
+      "source_url": "https://www.cboe.com/tradable-products/vix/",
+      "status": "verified_value"
+    },
+    {
+      "channel": "volatility",
+      "series": "VX next two unexpired monthly spread",
+      "observation_date": "2026-12-16",
+      "value": 0.0765,
+      "source_url": "https://www.cboe.com/markets/us/futures/market-statistics/settlement/futures/daily/",
+      "status": "verified_value"
+    },
+    {
       "channel": "composite",
       "source_url": "https://www.financialresearch.gov/financial-stress-index/",
       "status": "page_read_value_unavailable"
     },
     {
       "channel": "institutional",
-      "source_url": "https://www.newyorkfed.org/newsevents/speeches/2026/wil261215",
-      "observation_date": "2026-12-15",
+      "source_url": "https://www.bis.org/speeches/20261216-supervision-and-regulation",
       "status": "official_speech_read_not_comprehensive"
     }
   ],
@@ -114,13 +153,12 @@
   "four_gate_review": "partial",
   "missing": [
     "OFR current value",
-    "MOVE and VIX index tenor series",
-    "dollar swaps",
-    "Treasury liquidity and 30-year yield",
-    "official equity drawdowns",
-    "global institutional contagion, payments, private credit/CRE, energy and emergency measures comprehensive verification",
-    "historical thresholds and aligned confirmation groups",
-    "natural run intervals"
+    "MOVE and VIX index tenors",
+    "current BGCR TGCR and dollar swaps",
+    "Treasury liquidity",
+    "official equity drawdowns and Nasdaq",
+    "comprehensive global bank fund sovereign payments private credit CRE energy and emergency measures verification",
+    "historical thresholds and aligned confirmation groups"
   ],
   "decision": "unknown",
   "delivery_status": "unknown"
