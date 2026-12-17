@@ -2,129 +2,130 @@
   "schema": "fcews.chatgpt.watchdog.v1",
   "origin": "automation_unverified_schedule",
   "scheduled_for_utc": null,
-  "checked_at_utc": "2026-12-17T07:28:16Z",
+  "checked_at_utc": "2026-12-17T08:28:12Z",
   "operational_only": true,
   "authorizes_notification": false,
   "github": {
     "last_successful_scheduled_poll_utc": "2026-12-10T09:58:36.938579+00:00",
     "run_id": "49987356568",
-    "heartbeat_age_minutes": 94.03,
-    "last_success_age_minutes": 9930,
+    "heartbeat_age_minutes": 154,
     "full_poll_completed": false,
     "natural_run_intervals": null,
+    "workflow_api_status": "unavailable",
     "candidate_count": 0
   },
-  "official_evidence": [
+  "coverage": "partial",
+  "four_gate_review": "partial",
+  "decision": "unknown",
+  "delivery_status": "unknown",
+  "evidence": [
     {
-      "id": "BAMLH0A0HYM2",
+      "name": "HY OAS",
       "observation_date": "2026-12-15",
       "value": 3.91,
       "source_url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
-      "status": "verified_observation"
+      "status": "checked"
     },
     {
-      "id": "VIXCLS",
+      "name": "VIX",
       "observation_date": "2026-12-15",
       "value": 25.4,
       "source_url": "https://fred.stlouisfed.org/series/VIXCLS",
-      "status": "verified_observation"
+      "status": "checked"
     },
     {
-      "id": "SOFR",
-      "observation_date": "2026-12-15",
-      "value": 4.2,
-      "source_url": "https://fred.stlouisfed.org/series/SOFR",
-      "status": "verified_observation"
-    },
-    {
-      "id": "IORB",
-      "observation_date": "2026-12-15",
-      "value": 4.15,
-      "source_url": "https://fred.stlouisfed.org/series/IORB",
-      "status": "verified_observation"
-    },
-    {
-      "id": "DGS10",
-      "observation_date": "2026-12-15",
-      "value": 4.84,
-      "source_url": "https://fred.stlouisfed.org/series/DGS10",
-      "status": "verified_observation"
-    },
-    {
-      "id": "DGS30",
-      "observation_date": "2026-12-15",
-      "value": 5.24,
-      "source_url": "https://fred.stlouisfed.org/series/DGS30",
-      "status": "verified_observation"
-    },
-    {
-      "id": "STLFSI4",
+      "name": "STLFSI4",
       "observation_date": "2026-12-11",
       "value": -0.2243,
       "source_url": "https://fred.stlouisfed.org/series/STLFSI4",
-      "status": "verified_observation"
+      "status": "checked"
     },
     {
-      "id": "NFCI",
+      "name": "NFCI",
       "observation_date": "2026-12-11",
       "value": -0.433,
       "source_url": "https://fred.stlouisfed.org/series/NFCI",
-      "status": "verified_observation"
+      "status": "checked"
     },
     {
-      "id": "ANFCI",
+      "name": "ANFCI",
       "observation_date": "2026-12-11",
       "value": -0.458,
       "source_url": "https://fred.stlouisfed.org/series/ANFCI",
-      "status": "verified_observation"
+      "status": "checked"
     },
     {
-      "id": "SP500",
+      "name": "SOFR",
+      "observation_date": "2026-12-15",
+      "value": 4.2,
+      "source_url": "https://www.newyorkfed.org/markets/data-hub",
+      "status": "checked"
+    },
+    {
+      "name": "BGCR",
+      "observation_date": "2026-12-15",
+      "value": 4.17,
+      "source_url": "https://www.newyorkfed.org/markets/data-hub",
+      "status": "checked"
+    },
+    {
+      "name": "TGCR",
+      "observation_date": "2026-12-15",
+      "value": 4.17,
+      "source_url": "https://www.newyorkfed.org/markets/data-hub",
+      "status": "checked"
+    },
+    {
+      "name": "DGS10",
+      "observation_date": "2026-12-15",
+      "value": 4.84,
+      "source_url": "https://fred.stlouisfed.org/series/DGS10",
+      "status": "checked"
+    },
+    {
+      "name": "DGS30",
+      "observation_date": "2026-12-15",
+      "value": 5.24,
+      "source_url": "https://fred.stlouisfed.org/series/DGS30",
+      "status": "checked"
+    },
+    {
+      "name": "SP500",
       "observation_date": "2026-12-16",
       "value": 6974.08,
       "source_url": "https://fred.stlouisfed.org/series/SP500",
-      "status": "verified_observation"
+      "status": "checked"
     },
     {
-      "id": "NASDAQCOM",
+      "name": "NASDAQCOM",
       "observation_date": "2026-12-16",
       "value": 23448.5,
       "source_url": "https://fred.stlouisfed.org/series/NASDAQCOM",
-      "status": "verified_observation"
+      "status": "checked"
     },
     {
+      "name": "OFR FSI",
       "source_url": "https://www.financialresearch.gov/financial-stress-index/",
-      "status": "page_read_value_unavailable"
+      "status": "value_unavailable"
     },
     {
-      "source_url": "https://www.fitchratings.com/research/corporate-finance/fitch-ratings-us-private-credit-default-rate-declined-to-5-8-in-november-2026-16-12-2026",
-      "observation_date": "2026-11-30",
-      "value": 5.8,
-      "status": "verified_issuer_research"
+      "name": "VX futures",
+      "source_url": "https://www.cboe.com/markets/us/futures/market-statistics/settlement/futures/daily",
+      "status": "value_unavailable"
     },
     {
-      "source_url": "https://occ.treas.gov/publications-and-resources/publications/semiannual-risk-perspective/files/semiannual-risk-perspective-spring-2026.html",
-      "status": "background_read"
-    },
-    {
-      "source_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-15/html/2026-25524.htm",
-      "status": "regulatory_guidance_not_contagion_event"
+      "name": "institutional contagion",
+      "source_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-15/html/2026-25431.htm",
+      "status": "partial_no_qualified_positive_evidence"
     }
   ],
-  "coverage": "partial",
-  "four_gate_review": "partial",
   "missing": [
-    "OFR FSI value",
-    "MOVE",
-    "VIX term structure",
-    "BGCR/TGCR",
-    "cross-border dollar funding",
-    "Treasury liquidity",
-    "index peak drawdowns",
-    "complete institutional/payment/sovereign/energy/emergency event review",
-    "natural run intervals",
-    "historical threshold verification"
-  ],
-  "decision": "unknown",
-  "delivery_status": "unknown"
+    "OFR current value",
+    "ICE MOVE primary source",
+    "VIX term structure and VX settlements",
+    "Treasury liquidity and cross-border dollar funding",
+    "complete institutional, sovereign, payment, CRE and energy primary-source verification",
+    "historical direct threshold and drawdown comparison",
+    "natural run intervals"
+  ]
 }
