@@ -2,12 +2,12 @@
   "schema": "fcews.chatgpt.watchdog.v1",
   "origin": "automation_unverified_schedule",
   "scheduled_for_utc": null,
-  "checked_at_utc": "2026-12-17T04:28:12Z",
+  "checked_at_utc": "2026-12-17T05:28:12Z",
   "operational_only": true,
   "authorizes_notification": false,
   "last_successful_scheduled_poll_utc": "2026-12-10T09:58:36.938579Z",
   "run_id": "49962359228",
-  "heartbeat_age_minutes": 99.2,
+  "heartbeat_age_minutes": 159.2,
   "natural_run_intervals": null,
   "coverage": "partial",
   "four_gate_review": "partial",
@@ -21,9 +21,9 @@
       "status": "widening"
     },
     "VIX": {
-      "source": "https://www.cboe.com/tradable-products/vix/",
-      "observation_date": "2026-12-16",
-      "value": 25.17,
+      "source": "https://fred.stlouisfed.org/series/VIXCLS",
+      "observation_date": "2026-12-15",
+      "value": 25.4,
       "status": "elevated"
     },
     "VX": {
@@ -54,7 +54,7 @@
       "status": "below_average"
     },
     "STLFSI4": {
-      "source": "https://fred.stlouisfed.org/graph/?graph_id=1122882",
+      "source": "https://fred.stlouisfed.org/series/STLFSI4",
       "observation_date": "2026-12-11",
       "value": -0.2243,
       "status": "rising_below_average"
@@ -72,8 +72,21 @@
       "status": "elevated"
     },
     "institutional": {
-      "source": "https://www.federalreserve.gov/publications/2026-november-financial-stability-report-funding-risks.htm",
-      "status": "background_only"
+      "source": "https://www.govinfo.gov/content/pkg/FR-2026-12-15/html/2026-25431.htm",
+      "status": "closed FDIC meeting December 10; no specific contagion established"
+    },
+    "repo": {
+      "source": "https://www.newyorkfed.org/markets/data-hub",
+      "observation_date": "2026-12-16",
+      "value": {
+        "accepted_usd_billions": 0.001,
+        "rate": 4.25
+      },
+      "status": "limited uptake"
+    },
+    "OFR": {
+      "source": "https://www.financialresearch.gov/financial-stress-index/data/fsi.csv",
+      "status": "unavailable"
     }
   },
   "missing": [
@@ -85,5 +98,6 @@
     "current institutional contagion, private credit, CRE, energy and emergency policy comprehensive verification",
     "natural Actions intervals",
     "historical threshold and delivery verification"
-  ]
+  ],
+  "last_success_age_minutes": 9809.584366666666
 }
