@@ -5,8 +5,8 @@
   "confirmation_matches": {},
   "confirming_families": [],
   "critical_families": [],
-  "evidence_sha256": "d3eea23ee992c6f7b2341599df3c2d493f620aac26e4a699450ad9d1cdeb785c",
-  "first_recorded_utc": "2026-12-16T17:58:01.362825+00:00",
+  "evidence_sha256": "e2b540ad1c6fd79bb9fbb14846bfc1354829f0a6666d1ff0d9749f08ada86287",
+  "first_recorded_utc": "2026-12-17T13:08:23.051461+00:00",
   "observations": {
     "ANFCI": {
       "date": "2026-12-04",
@@ -14,9 +14,9 @@
       "value": -0.455
     },
     "BGCR": {
-      "date": "2026-12-15",
+      "date": "2026-12-16",
       "source": "https://www.newyorkfed.org/markets/reference-rates/bgcr",
-      "value": 4.17
+      "value": 4.15
     },
     "NFCI": {
       "date": "2026-12-04",
@@ -29,9 +29,9 @@
       "value": -1.411
     },
     "SOFR": {
-      "date": "2026-12-15",
+      "date": "2026-12-16",
       "source": "https://www.newyorkfed.org/markets/reference-rates/sofr",
-      "value": 4.2
+      "value": 4.18
     },
     "STLFSI4": {
       "date": "2026-12-04",
@@ -39,9 +39,9 @@
       "value": -0.4519
     },
     "TGCR": {
-      "date": "2026-12-15",
+      "date": "2026-12-16",
       "source": "https://www.newyorkfed.org/markets/reference-rates/tgcr",
-      "value": 4.17
+      "value": 4.15
     }
   },
   "present_families": [

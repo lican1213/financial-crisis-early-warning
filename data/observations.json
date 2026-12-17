@@ -17,11 +17,11 @@
   },
   "BGCR": {
     "available_at_utc": null,
-    "date": "2026-12-15",
-    "retrieved_utc": "2026-12-16T17:58:09.620982+00:00",
+    "date": "2026-12-16",
+    "retrieved_utc": "2026-12-17T13:08:31.185383+00:00",
     "series": "BGCR",
     "source": "https://www.newyorkfed.org/markets/reference-rates/bgcr",
-    "value": 4.17
+    "value": 4.15
   },
   "DGS10": {
     "available_at_utc": null,
@@ -57,11 +57,11 @@
   },
   "SOFR": {
     "available_at_utc": null,
-    "date": "2026-12-15",
-    "retrieved_utc": "2026-12-16T17:58:09.615053+00:00",
+    "date": "2026-12-16",
+    "retrieved_utc": "2026-12-17T13:08:31.185049+00:00",
     "series": "SOFR",
     "source": "https://www.newyorkfed.org/markets/reference-rates/sofr",
-    "value": 4.2
+    "value": 4.18
   },
   "STLFSI4": {
     "available_at_utc": null,
@@ -73,11 +73,11 @@
   },
   "TGCR": {
     "available_at_utc": null,
-    "date": "2026-12-15",
-    "retrieved_utc": "2026-12-16T17:58:09.615178+00:00",
+    "date": "2026-12-16",
+    "retrieved_utc": "2026-12-17T13:08:31.185210+00:00",
     "series": "TGCR",
     "source": "https://www.newyorkfed.org/markets/reference-rates/tgcr",
-    "value": 4.17
+    "value": 4.15
   },
   "VIXCLS": {
     "available_at_utc": null,
