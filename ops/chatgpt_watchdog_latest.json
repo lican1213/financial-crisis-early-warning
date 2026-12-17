@@ -2,13 +2,13 @@
   "schema": "fcews.chatgpt.watchdog.v1",
   "origin": "automation_unverified_schedule",
   "scheduled_for_utc": null,
-  "checked_at_utc": "2026-12-17T21:28:12Z",
+  "checked_at_utc": "2026-12-17T22:28:12Z",
   "operational_only": true,
   "authorizes_notification": false,
   "last_successful_scheduled_poll_utc": "2026-12-10T09:58:36.938579Z",
-  "run_id": "50126083476",
-  "heartbeat_age_minutes": 180.6075,
-  "last_success_age_minutes": 10769.584366666666,
+  "run_id": "50162121219",
+  "heartbeat_age_minutes": 58.105866666666664,
+  "last_success_age_minutes": 10829.584366666666,
   "natural_run_intervals": null,
   "full_poll_completed": false,
   "coverage": "partial",
@@ -42,13 +42,6 @@
       "observation_date": "2026-12-11",
       "value": -0.458,
       "url": "https://fred.stlouisfed.org/series/ANFCI",
-      "status": "observed"
-    },
-    {
-      "name": "VIXCLS",
-      "observation_date": "2026-12-16",
-      "value": 23.77,
-      "url": "https://fred.stlouisfed.org/series/VIXCLS",
       "status": "observed"
     },
     {
@@ -87,53 +80,57 @@
       "status": "observed"
     },
     {
-      "name": "VX monthly",
+      "name": "VIX",
       "observation_date": "2026-12-17",
+      "value": 21.9,
+      "url": "https://www.cboe.com/tradable-products/vix/",
+      "status": "observed_intraday_not_close"
+    },
+    {
+      "name": "VX monthly",
+      "observation_date": "2026-12-16",
       "value": {
-        "front": 20.7277,
-        "second": 21.2989
+        "front": 22.8234,
+        "second": 22.8999
       },
-      "url": "https://www.cboe.com/markets/us/futures/market-statistics/settlement/futures/daily",
-      "status": "observed_contango"
+      "url": "https://www.cboe.com/markets/us/futures/market-statistics/settlement/futures/daily/",
+      "status": "observed_contango_excluding_expired_contract"
     },
     {
       "name": "OFR FSI",
       "url": "https://www.financialresearch.gov/financial-stress-index/",
-      "status": "page_read_csv_unavailable"
+      "status": "page_read_value_unavailable"
     },
     {
-      "name": "ECB policy",
-      "observation_date": "2026-12-17",
-      "value": 25,
-      "url": "https://www.ecb.europa.eu/press/press_conference/monetary-policy-statement/2026/html/ecb.is261217~6ec8abb070.en.html",
-      "status": "official_statement_excerpt_rate_hike_bp_energy_inflation_not_emergency"
+      "name": "MOVE",
+      "url": "https://developer.ice.com/fixed-income-data-services/catalog/ice-data-indices-move-index",
+      "status": "definition_only"
     },
     {
-      "name": "SRB guidance",
-      "observation_date": "2026-12-15",
-      "url": "https://www.srb.europa.eu/en/content/srb-finalises-operational-guidance-liquidity-and-funding-resolution?page=1",
-      "status": "official_excerpt_preparedness_not_failure"
+      "name": "ECB financial stability",
+      "url": "https://www.ecb.europa.eu/press/financial-stability-publications/fsr/html/ecb.fsr202611~e03b919d36.en.html",
+      "status": "historical_review_only"
     },
     {
-      "name": "RBI repo",
-      "observation_date": "2026-12-17",
-      "url": "https://rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64208",
-      "status": "official_excerpt_routine_auction"
+      "name": "US bank equity selloff",
+      "url": "https://www.reuters.com/business/finance/us-bank-stocks-endure-worst-rout-decades-pitfalls-multiply-2026-12-17/",
+      "status": "secondary_report_not_independent_confirmation"
     }
   ],
   "missing": [
     "OFR current value",
-    "MOVE",
-    "VIX9D/VIX3M",
-    "BGCR/TGCR and dollar swaps",
+    "MOVE current value",
+    "VIX9D/VIX3M primary",
+    "BGCR/TGCR",
+    "dollar swaps",
     "Treasury liquidity",
     "equity peak drawdowns",
-    "comprehensive global bank/fund/sovereign/payment contagion",
+    "bank/fund/sovereign/payment contagion primary confirmation",
     "private credit/CRE",
-    "energy disruption full review",
-    "central bank emergency measures full review",
+    "energy disruptions",
+    "central bank emergency measures",
     "historical threshold alignment",
     "natural run intervals API rejected"
   ],
-  "assessment": "No independently established qualifying event in observed subset; incomplete coverage prevents negative conclusion. ECB rate hike is inflation response, not itself crisis trigger."
+  "assessment": "No qualifying event independently established in observed subset; bank equity selloff reported by secondary source warrants follow-up but is not itself contagion evidence. Incomplete coverage prevents negative conclusion."
 }
