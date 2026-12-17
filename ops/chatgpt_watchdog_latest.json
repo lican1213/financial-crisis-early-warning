@@ -2,85 +2,100 @@
   "schema": "fcews.chatgpt.watchdog.v1",
   "origin": "automation_unverified_schedule",
   "scheduled_for_utc": null,
-  "checked_at_utc": "2026-12-17T16:28:15Z",
+  "checked_at_utc": "2026-12-17T17:28:15Z",
   "operational_only": true,
   "authorizes_notification": false,
   "github": {
     "last_successful_scheduled_poll_utc": "2026-12-10T09:58:36.938579+00:00",
-    "run_id": "50060163315",
-    "heartbeat_age_minutes": 199.55363333333332,
+    "run_id": "50107223730",
+    "heartbeat_age_minutes": 31.590883333333334,
+    "last_success_age_minutes": 10529.634366666667,
+    "natural_run_intervals": null,
     "full_poll_completed": false,
-    "candidate_count": 0,
-    "natural_runs": null,
-    "natural_run_intervals": null
+    "candidate_count": 0
   },
-  "coverage": "partial",
-  "four_gate_review": "partial",
-  "decision": "unknown",
-  "delivery_status": "unknown",
-  "evidence": {
-    "credit": {
+  "evidence": [
+    {
+      "channel": "credit",
       "source_url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
       "observation_date": "2026-12-16",
       "value": 3.89,
-      "status": "observed"
+      "status": "verified_observation"
     },
-    "volatility": {
-      "source_url": "https://fred.stlouisfed.org/series/VIXCLS",
-      "observation_date": "2026-12-16",
-      "value": 23.77,
-      "status": "observed"
+    {
+      "channel": "volatility",
+      "source_url": "https://www.cboe.com/tradable-products/vix/",
+      "observation_date": "2026-12-17",
+      "value": 21.9,
+      "status": "verified_observation"
     },
-    "funding": {
+    {
+      "channel": "funding",
       "source_url": "https://fred.stlouisfed.org/series/SOFR",
-      "observation_date": "2026-12-15",
-      "value": 4.2,
-      "status": "observed"
+      "observation_date": "2026-12-16",
+      "value": 4.18,
+      "status": "verified_observation"
     },
-    "composite": [
-      {
-        "source_url": "https://fred.stlouisfed.org/series/STLFSI4",
-        "observation_date": "2026-12-11",
-        "value": -0.2243,
-        "status": "observed"
-      },
-      {
-        "source_url": "https://fred.stlouisfed.org/series/NFCI",
-        "observation_date": "2026-12-11",
-        "value": -0.433,
-        "status": "observed"
-      },
-      {
-        "source_url": "https://fred.stlouisfed.org/series/ANFCI",
-        "observation_date": "2026-12-11",
-        "value": -0.458,
-        "status": "observed"
-      },
-      {
-        "source_url": "https://www.financialresearch.gov/financial-stress-index/",
-        "status": "value_unavailable"
-      }
-    ],
-    "sovereign": {
+    {
+      "channel": "STLFSI4",
+      "source_url": "https://fred.stlouisfed.org/series/STLFSI4",
+      "observation_date": "2026-12-11",
+      "value": -0.2243,
+      "status": "verified_observation"
+    },
+    {
+      "channel": "NFCI",
+      "source_url": "https://fred.stlouisfed.org/series/NFCI",
+      "observation_date": "2026-12-11",
+      "value": -0.433,
+      "status": "verified_observation"
+    },
+    {
+      "channel": "ANFCI",
+      "source_url": "https://fred.stlouisfed.org/series/ANFCI",
+      "observation_date": "2026-12-11",
+      "value": -0.458,
+      "status": "verified_observation"
+    },
+    {
+      "channel": "DGS10",
       "source_url": "https://fred.stlouisfed.org/series/DGS10",
       "observation_date": "2026-12-15",
       "value": 4.84,
-      "status": "observed"
+      "status": "verified_observation"
     },
-    "institutional": {
-      "source_url": "https://www.sec.gov/Archives/edgar/data/1010470/000093905726000322/prov-20261215.htm",
+    {
+      "channel": "DGS30",
+      "source_url": "https://fred.stlouisfed.org/series/DGS30",
       "observation_date": "2026-12-15",
-      "status": "third_party_incident_no_bank_customer_service_impact_reported"
+      "value": 5.24,
+      "status": "verified_observation"
+    },
+    {
+      "channel": "institutional_contagion",
+      "source_url": "https://www.occ.gov/news-issuances/news-releases/2026/nr-occ-2026-118.html",
+      "publication_date": "2026-12-17",
+      "status": "prior_bank_event_enforcement_disclosure_no_new_contagion_established"
+    },
+    {
+      "channel": "OFR_FSI",
+      "source_url": "https://www.financialresearch.gov/financial-stress-index/",
+      "status": "page_read_value_unavailable"
     }
-  },
+  ],
+  "coverage": "partial",
+  "four_gate_review": "partial",
   "missing": [
-    "OFR value",
-    "MOVE",
-    "VIX term structure",
-    "latest repo and dollar funding",
-    "Treasury liquidity and 30y",
-    "equity drawdowns",
-    "comprehensive institutional contagion, CRE, private credit, energy and emergency measures",
-    "historical threshold alignment"
-  ]
+    "natural run history",
+    "OFR FSI value",
+    "MOVE official value",
+    "VX and index term structure values",
+    "full repo and dollar funding",
+    "Treasury liquidity",
+    "official equity drawdowns",
+    "comprehensive sovereign fund payment private credit CRE energy and emergency action checks",
+    "historical notification deduplication"
+  ],
+  "decision": "unknown",
+  "delivery_status": "unknown"
 }
