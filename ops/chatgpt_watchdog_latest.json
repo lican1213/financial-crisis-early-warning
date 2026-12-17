@@ -2,13 +2,13 @@
   "schema": "fcews.chatgpt.watchdog.v1",
   "origin": "automation_unverified_schedule",
   "scheduled_for_utc": null,
-  "checked_at_utc": "2026-12-17T19:28:13Z",
+  "checked_at_utc": "2026-12-17T20:28:12Z",
   "operational_only": true,
   "authorizes_notification": false,
   "last_successful_scheduled_poll_utc": "2026-12-10T09:58:36.938579Z",
   "run_id": "50126083476",
-  "heartbeat_age_minutes": 60.62416666666667,
-  "last_success_age_minutes": 10649.601033333332,
+  "heartbeat_age_minutes": 120.6075,
+  "last_success_age_minutes": 10709.584366666666,
   "natural_run_intervals": null,
   "full_poll_completed": false,
   "coverage": "partial",
@@ -18,82 +18,72 @@
   "official_evidence": [
     {
       "name": "BAMLH0A0HYM2",
-      "url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
       "observation_date": "2026-12-16",
       "value": 3.89,
-      "status": "observed"
-    },
-    {
-      "name": "VIXCLS",
-      "url": "https://fred.stlouisfed.org/series/VIXCLS",
-      "observation_date": "2026-12-16",
-      "value": 23.77,
+      "url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
       "status": "observed"
     },
     {
       "name": "STLFSI4",
-      "url": "https://fred.stlouisfed.org/series/STLFSI4",
       "observation_date": "2026-12-11",
       "value": -0.2243,
+      "url": "https://fred.stlouisfed.org/series/STLFSI4",
       "status": "observed"
     },
     {
       "name": "NFCI",
-      "url": "https://fred.stlouisfed.org/series/NFCI",
       "observation_date": "2026-12-11",
       "value": -0.433,
+      "url": "https://fred.stlouisfed.org/series/NFCI",
       "status": "observed"
     },
     {
       "name": "ANFCI",
-      "url": "https://fred.stlouisfed.org/series/ANFCI",
       "observation_date": "2026-12-11",
       "value": -0.458,
+      "url": "https://fred.stlouisfed.org/series/ANFCI",
       "status": "observed"
     },
     {
       "name": "DGS10",
-      "url": "https://fred.stlouisfed.org/series/DGS10",
       "observation_date": "2026-12-15",
       "value": 4.84,
+      "url": "https://fred.stlouisfed.org/series/DGS10",
+      "status": "observed"
+    },
+    {
+      "name": "DGS30",
+      "observation_date": "2026-12-15",
+      "value": 5.24,
+      "url": "https://fred.stlouisfed.org/series/DGS30",
       "status": "observed"
     },
     {
       "name": "SP500",
-      "url": "https://fred.stlouisfed.org/series/SP500",
       "observation_date": "2026-12-16",
       "value": 6974.08,
+      "url": "https://fred.stlouisfed.org/series/SP500",
       "status": "observed"
     },
     {
       "name": "NASDAQCOM",
-      "url": "https://fred.stlouisfed.org/series/NASDAQCOM",
       "observation_date": "2026-12-16",
       "value": 23448.5,
+      "url": "https://fred.stlouisfed.org/series/NASDAQCOM",
       "status": "observed"
+    },
+    {
+      "name": "VIX",
+      "url": "https://www.cboe.com/tradable-products/vix/",
+      "observation_date": "2026-12-17",
+      "value": 21.9,
+      "status": "observed_intraday_1034_ET"
     },
     {
       "name": "SOFR",
-      "url": "https://www.newyorkfed.org/markets/data-hub",
+      "url": "https://www.newyorkfed.org/markets/reference-rates/sofr",
       "observation_date": "2026-12-15",
       "value": 4.2,
-      "status": "observed"
-    },
-    {
-      "name": "BGCR/TGCR",
-      "url": "https://www.newyorkfed.org/markets/data-hub",
-      "observation_date": "2026-12-15",
-      "value": 4.17,
-      "status": "observed"
-    },
-    {
-      "name": "VX Jan/Feb",
-      "url": "https://www.cboe.com/markets/us/futures/market-statistics/settlement/futures/daily",
-      "observation_date": "2026-12-16",
-      "value": [
-        22.8234,
-        22.8999
-      ],
       "status": "observed"
     },
     {
@@ -102,25 +92,28 @@
       "status": "page_read_value_unavailable"
     },
     {
-      "name": "Fed supervision testimony",
-      "url": "https://www.federalreserve.gov/newsevents/testimony/bowman20261215a.htm",
-      "publication_date": "2026-12-15",
-      "status": "reviewed"
+      "name": "VX",
+      "url": "https://www.cboe.com/markets/us/futures/market-statistics/settlement/futures/daily",
+      "status": "page_read_value_unavailable"
+    },
+    {
+      "name": "ECB FSR",
+      "url": "https://www.ecb.europa.eu/press/financial-stability-publications/fsr/html/ecb.fsr202611~e03b919d36.en.html",
+      "status": "search_excerpt_only"
     }
   ],
   "missing": [
     "OFR current value",
     "MOVE",
-    "VIX9D/VIX3M",
-    "Dec 16 repo official value",
-    "dollar swaps",
-    "Treasury liquidity and 30Y",
+    "VIX9D/VIX3M and VX settlement",
+    "Dec 16 official repo rates and dollar swaps",
+    "Treasury liquidity",
     "equity peak drawdowns",
-    "global bank/fund/sovereign/payment contagion coverage",
+    "global bank/fund/sovereign/payment contagion",
     "private credit/CRE",
     "energy disruption",
-    "global central bank emergency measures",
-    "historical threshold alignment and full four-gate review",
+    "central bank emergency measures",
+    "historical threshold alignment and complete four-gate review",
     "natural run intervals (API rejected)"
   ]
 }
