@@ -2,7 +2,7 @@
   "schema": "fcews.chatgpt.watchdog.v1",
   "origin": "automation_unverified_schedule",
   "scheduled_for_utc": null,
-  "checked_at_utc": "2026-12-17T02:28:13Z",
+  "checked_at_utc": "2026-12-17T03:28:15Z",
   "operational_only": true,
   "authorizes_notification": false,
   "github": {
@@ -10,10 +10,10 @@
     "candidate_count": 0,
     "monitor_health": "degraded",
     "last_successful_scheduled_poll_utc": "2026-12-10T09:58:36.938579Z",
-    "run_id": "49938062486",
+    "run_id": "49962359228",
     "run_id_is_latest_heartbeat_not_success": true,
-    "heartbeat_age_minutes": 141.29,
-    "last_success_age_minutes": 9629.6,
+    "heartbeat_age_minutes": 39.24641666666667,
+    "last_success_age_minutes": 9689.634366666667,
     "full_poll_completed": false,
     "natural_run_intervals": null,
     "continuous_24h_success": false
@@ -28,19 +28,11 @@
       "status": "verified_value"
     },
     {
-      "channel": "funding",
-      "series": "SOFR",
-      "observation_date": "2026-12-15",
-      "value": 4.2,
-      "source_url": "https://fred.stlouisfed.org/series/SOFR",
-      "status": "verified_value"
-    },
-    {
-      "channel": "funding",
-      "series": "IORB",
-      "observation_date": "2026-12-15",
-      "value": 4.15,
-      "source_url": "https://fred.stlouisfed.org/series/IORB",
+      "channel": "composite",
+      "series": "STLFSI4",
+      "observation_date": "2026-12-11",
+      "value": -0.2243,
+      "source_url": "https://fred.stlouisfed.org/series/STLFSI4",
       "status": "verified_value"
     },
     {
@@ -60,14 +52,6 @@
       "status": "verified_value"
     },
     {
-      "channel": "composite",
-      "series": "STLFSI4",
-      "observation_date": "2026-12-11",
-      "value": -0.2243,
-      "source_url": "https://fred.stlouisfed.org/series/STLFSI4",
-      "status": "verified_value"
-    },
-    {
       "channel": "sovereign",
       "series": "DGS10",
       "observation_date": "2026-12-15",
@@ -84,35 +68,27 @@
       "status": "verified_value"
     },
     {
-      "channel": "equity",
-      "series": "SP500",
-      "observation_date": "2026-12-16",
-      "value": 6974.08,
-      "source_url": "https://fred.stlouisfed.org/series/SP500",
-      "status": "verified_value"
-    },
-    {
-      "channel": "equity",
-      "series": "NASDAQCOM",
+      "channel": "funding",
+      "series": "SOFR",
+      "value": 4.2,
       "observation_date": "2026-12-15",
-      "value": 23106.43,
-      "source_url": "https://fred.stlouisfed.org/series/NASDAQCOM",
+      "source_url": "https://www.newyorkfed.org/markets/data-hub?form=MG0AV3",
       "status": "verified_value"
     },
     {
-      "channel": "volatility",
-      "series": "VIX spot",
-      "observation_date": "2026-12-16",
-      "value": 25.17,
-      "source_url": "https://www.cboe.com/tradable-products/vix/",
+      "channel": "funding",
+      "series": "TGCR",
+      "value": 4.17,
+      "observation_date": "2026-12-15",
+      "source_url": "https://www.newyorkfed.org/markets/data-hub?form=MG0AV3",
       "status": "verified_value"
     },
     {
-      "channel": "volatility",
-      "series": "VX next two unexpired monthly spread",
-      "observation_date": "2026-12-16",
-      "value": 0.0765,
-      "source_url": "https://www.cboe.com/markets/us/futures/market-statistics/settlement/futures/daily/",
+      "channel": "funding",
+      "series": "EFFR",
+      "value": 4.14,
+      "observation_date": "2026-12-15",
+      "source_url": "https://www.newyorkfed.org/markets/data-hub?form=MG0AV3",
       "status": "verified_value"
     },
     {
@@ -121,27 +97,27 @@
       "status": "page_read_value_unavailable"
     },
     {
-      "channel": "institutional",
-      "source_url": "https://www.bis.org/speeches/20261216-supervision-and-regulation",
-      "status": "official_speech_read_not_comprehensive"
+      "channel": "volatility",
+      "source_url": "https://www.cboe.com/tradable-products/vix/vix-historical-data",
+      "status": "page_read_value_unavailable"
     },
     {
       "channel": "institutional",
-      "source_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-15/html/2026-25524.htm",
-      "status": "regulatory_guidance_not_new_distress_event"
+      "source_url": "https://www.federalreserve.gov/recentpostings.htm",
+      "status": "official_listing_read_not_comprehensive"
     }
   ],
   "coverage": "partial",
   "four_gate_review": "partial",
   "missing": [
     "OFR current value",
-    "MOVE and VIX index tenors",
-    "BGCR TGCR inaccessible and dollar swaps",
+    "VIX MOVE and term structure official values",
+    "BGCR OBFR dollar swaps",
     "Treasury liquidity",
-    "equity peak drawdowns and current Nasdaq",
+    "official equity closes and peak drawdowns",
     "comprehensive global institution payments private credit CRE energy emergency measures",
     "historical thresholds and aligned confirmation groups",
-    "current workflow run list rejected"
+    "workflow run list rejected"
   ],
   "decision": "unknown",
   "delivery_status": "unknown"
