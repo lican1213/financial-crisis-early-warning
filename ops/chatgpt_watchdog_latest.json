@@ -2,13 +2,13 @@
   "schema": "fcews.chatgpt.watchdog.v1",
   "origin": "automation_unverified_schedule",
   "scheduled_for_utc": null,
-  "checked_at_utc": "2026-12-17T08:28:12Z",
+  "checked_at_utc": "2026-12-17T09:28:12Z",
   "operational_only": true,
   "authorizes_notification": false,
   "github": {
     "last_successful_scheduled_poll_utc": "2026-12-10T09:58:36.938579+00:00",
     "run_id": "49987356568",
-    "heartbeat_age_minutes": 154,
+    "heartbeat_age_minutes": 214,
     "full_poll_completed": false,
     "natural_run_intervals": null,
     "workflow_api_status": "unavailable",
@@ -109,20 +109,57 @@
       "status": "value_unavailable"
     },
     {
-      "name": "VX futures",
+      "name": "VIX spot",
+      "observation_date": "2026-12-16",
+      "value": 23.77,
+      "source_url": "https://www.cboe.com/tradable-products/vix/",
+      "status": "checked"
+    },
+    {
+      "name": "VIX3M",
+      "observation_date": "2026-12-16",
+      "value": 24.51,
+      "source_url": "https://www.cboe.com/data/quotes/vix3m/metrics",
+      "status": "checked"
+    },
+    {
+      "name": "VX January",
+      "observation_date": "2026-12-16",
+      "value": 22.8234,
       "source_url": "https://www.cboe.com/markets/us/futures/market-statistics/settlement/futures/daily",
-      "status": "value_unavailable"
+      "status": "checked"
+    },
+    {
+      "name": "VX February",
+      "observation_date": "2026-12-16",
+      "value": 22.8999,
+      "source_url": "https://www.cboe.com/markets/us/futures/market-statistics/settlement/futures/daily",
+      "status": "checked"
+    },
+    {
+      "name": "standing repo accepted USD billions",
+      "observation_date": "2026-12-16",
+      "value": 0.001,
+      "source_url": "https://www.newyorkfed.org/markets/data-hub",
+      "status": "checked"
     },
     {
       "name": "institutional contagion",
-      "source_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-15/html/2026-25431.htm",
-      "status": "partial_no_qualified_positive_evidence"
+      "source_url": "https://www.srb.europa.eu/en/content/srb-finalises-operational-guidance-liquidity-and-funding-resolution",
+      "status": "partial_no_qualified_positive_evidence",
+      "publication_date": "2026-12-15"
+    },
+    {
+      "name": "FSOC nonbank guidance",
+      "source_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-15/html/2026-25524.htm",
+      "status": "policy_guidance_not_confirmed_crisis_event",
+      "publication_date": "2026-12-15"
     }
   ],
   "missing": [
     "OFR current value",
     "ICE MOVE primary source",
-    "VIX term structure and VX settlements",
+    "official VIX9D",
     "Treasury liquidity and cross-border dollar funding",
     "complete institutional, sovereign, payment, CRE and energy primary-source verification",
     "historical direct threshold and drawdown comparison",
