@@ -2,14 +2,14 @@
   "schema": "fcews.chatgpt.watchdog.v1",
   "origin": "automation_unverified_schedule",
   "scheduled_for_utc": null,
-  "checked_at_utc": "2026-12-17T11:28:12Z",
+  "checked_at_utc": "2026-12-17T12:28:23Z",
   "operational_only": true,
   "authorizes_notification": false,
   "github": {
     "last_successful_scheduled_poll_utc": "2026-12-10T09:58:36.938579+00:00",
     "run_id": "50032454130",
-    "heartbeat_age_minutes": 55,
-    "successful_poll_age_minutes": 10169,
+    "heartbeat_age_minutes": 115,
+    "successful_poll_age_minutes": 10230,
     "natural_run_intervals": null,
     "full_poll_completed": false,
     "candidate_count": 0
@@ -36,14 +36,14 @@
         "source_url": "https://www.cboe.com/tradable-products/vix/",
         "observation_date": "2026-12-16",
         "value": 23.77,
-        "status": "easing"
+        "status": "previous_close"
       },
       {
         "source_url": "https://www.cboe.com/markets/us/futures/market-statistics/settlement/futures/daily",
         "observation_date": "2026-12-16",
         "front": 22.8234,
         "second": 22.8999,
-        "status": "non_inverted_unexpired_monthlies"
+        "status": "unexpired_monthlies_non_inverted"
       }
     ],
     "funding": {
@@ -57,7 +57,7 @@
     },
     "composite": [
       {
-        "source_url": "https://fred.stlouisfed.org/series/STLFSI4",
+        "source_url": "https://fred.stlouisfed.org/graph/?graph_id=1122882",
         "observation_date": "2026-12-11",
         "value": -0.2243,
         "status": "observed"
@@ -75,8 +75,8 @@
         "status": "observed"
       },
       {
-        "source_url": "https://www.financialresearch.gov/financial-stress-index/",
-        "status": "value_unavailable"
+        "source_url": "https://www.financialresearch.gov/financial-stress-index/data/fsi.csv",
+        "status": "unavailable"
       }
     ],
     "sovereign": [
@@ -108,24 +108,27 @@
       }
     ],
     "institutional": {
-      "source_url": "https://banks.data.fdic.gov/bankfind-suite/failures",
-      "status": "partial_US_only"
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1902649/000114036126048247/ef20087607_8k.htm",
+      "observation_date": "2026-12-16",
+      "tender_pct": 3.89,
+      "offer_limit_pct": 5,
+      "status": "preliminary_below_limit_not_final"
     },
     "energy": {
       "source_url": "https://www.ukmto.org/-/media/ukmto/products/20261214-ukmto_warning_attack_242-26.pdf",
       "observation_date": "2026-12-13",
-      "status": "incident_confirmed_no_financial_contagion_established"
+      "status": "incident_verified_financial_contagion_unestablished"
     }
   },
   "missing": [
     "natural run intervals",
-    "OFR FSI value",
-    "MOVE",
-    "current VIX9D",
+    "OFR FSI current value",
+    "primary MOVE",
+    "VIX9D/VIX3M",
     "Treasury liquidity",
     "global dollar funding",
     "full equity drawdowns",
-    "global institutional/payment/CRE and sovereign contagion review",
+    "FDIC readable data and comprehensive global institutional/payment/CRE/sovereign contagion",
     "central bank emergency measures comprehensive review",
     "historical threshold alignment"
   ]
