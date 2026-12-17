@@ -2,7 +2,7 @@
   "schema": "fcews.chatgpt.watchdog.v1",
   "origin": "automation_unverified_schedule",
   "scheduled_for_utc": null,
-  "checked_at_utc": "2026-12-17T01:28:36Z",
+  "checked_at_utc": "2026-12-17T02:28:13Z",
   "operational_only": true,
   "authorizes_notification": false,
   "github": {
@@ -12,41 +12,10 @@
     "last_successful_scheduled_poll_utc": "2026-12-10T09:58:36.938579Z",
     "run_id": "49938062486",
     "run_id_is_latest_heartbeat_not_success": true,
-    "heartbeat_age_minutes": 81.66926666666667,
-    "last_success_age_minutes": 9569.984366666667,
+    "heartbeat_age_minutes": 141.29,
+    "last_success_age_minutes": 9629.6,
     "full_poll_completed": false,
-    "natural_run_intervals": [
-      {
-        "from": "2026-12-16T01:34:36Z",
-        "to": "2026-12-16T06:33:55Z",
-        "minutes": 299.31666666666666,
-        "conclusion": "failure"
-      },
-      {
-        "from": "2026-12-16T06:33:55Z",
-        "to": "2026-12-16T12:53:02Z",
-        "minutes": 379.1166666666667,
-        "conclusion": "failure"
-      },
-      {
-        "from": "2026-12-16T12:53:02Z",
-        "to": "2026-12-16T17:57:55Z",
-        "minutes": 304.8833333333333,
-        "conclusion": "failure"
-      },
-      {
-        "from": "2026-12-16T17:57:55Z",
-        "to": "2026-12-16T21:55:21Z",
-        "minutes": 237.43333333333334,
-        "conclusion": "failure"
-      },
-      {
-        "from": "2026-12-16T21:55:21Z",
-        "to": "2026-12-17T00:06:22Z",
-        "minutes": 131.01666666666668,
-        "conclusion": "failure"
-      }
-    ],
+    "natural_run_intervals": null,
     "continuous_24h_success": false
   },
   "official_evidence": [
@@ -123,8 +92,16 @@
       "status": "verified_value"
     },
     {
+      "channel": "equity",
+      "series": "NASDAQCOM",
+      "observation_date": "2026-12-15",
+      "value": 23106.43,
+      "source_url": "https://fred.stlouisfed.org/series/NASDAQCOM",
+      "status": "verified_value"
+    },
+    {
       "channel": "volatility",
-      "series": "VIX",
+      "series": "VIX spot",
       "observation_date": "2026-12-16",
       "value": 25.17,
       "source_url": "https://www.cboe.com/tradable-products/vix/",
@@ -147,6 +124,11 @@
       "channel": "institutional",
       "source_url": "https://www.bis.org/speeches/20261216-supervision-and-regulation",
       "status": "official_speech_read_not_comprehensive"
+    },
+    {
+      "channel": "institutional",
+      "source_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-15/html/2026-25524.htm",
+      "status": "regulatory_guidance_not_new_distress_event"
     }
   ],
   "coverage": "partial",
@@ -154,11 +136,12 @@
   "missing": [
     "OFR current value",
     "MOVE and VIX index tenors",
-    "current BGCR TGCR and dollar swaps",
+    "BGCR TGCR inaccessible and dollar swaps",
     "Treasury liquidity",
-    "official equity drawdowns and Nasdaq",
-    "comprehensive global bank fund sovereign payments private credit CRE energy and emergency measures verification",
-    "historical thresholds and aligned confirmation groups"
+    "equity peak drawdowns and current Nasdaq",
+    "comprehensive global institution payments private credit CRE energy emergency measures",
+    "historical thresholds and aligned confirmation groups",
+    "current workflow run list rejected"
   ],
   "decision": "unknown",
   "delivery_status": "unknown"
