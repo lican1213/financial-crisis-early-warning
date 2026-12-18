@@ -2,13 +2,13 @@
   "schema": "fcews.chatgpt.watchdog.v1",
   "origin": "automation_unverified_schedule",
   "scheduled_for_utc": null,
-  "checked_at_utc": "2026-12-18T02:28:12Z",
+  "checked_at_utc": "2026-12-18T03:28:12Z",
   "operational_only": true,
   "authorizes_notification": false,
   "github_last_natural_success_utc": "2026-12-10T09:58:36.938579Z",
   "run_id": "50208598492",
-  "heartbeat_age_minutes": 11069.584366666666,
-  "heartbeat_record_age_minutes": 7.16,
+  "heartbeat_age_minutes": 11129.584366666666,
+  "heartbeat_record_age_minutes": 67.15971666666667,
   "natural_run_intervals_minutes": null,
   "full_poll_completed": false,
   "candidate_count": 0,
@@ -26,9 +26,40 @@
     },
     {
       "channel": "volatility",
-      "source_url": "https://fred.stlouisfed.org/series/VIXCLS",
+      "source_url": "https://www.cboe.com/tradable-products/vix/",
+      "observation_date": "2026-12-17",
+      "value": 21.9,
+      "status": "checked_intraday"
+    },
+    {
+      "channel": "volatility_term",
+      "source_url": "https://www.cboe.com/markets/us/futures/market-statistics/settlement/futures/daily/",
+      "observation_date": "2026-12-17",
+      "value": {
+        "front": 20.7277,
+        "second": 21.2989
+      },
+      "status": "checked_contango"
+    },
+    {
+      "channel": "funding",
+      "source_url": "https://www.newyorkfed.org/markets/data-hub",
+      "observation_date": "2026-12-15",
+      "value": {
+        "SOFR": 4.2,
+        "BGCR": 4.17,
+        "TGCR": 4.17,
+        "EFFR": 4.14
+      },
+      "status": "checked"
+    },
+    {
+      "channel": "funding",
+      "source_url": "https://www.newyorkfed.org/markets/data-hub",
       "observation_date": "2026-12-16",
-      "value": 23.77,
+      "value": {
+        "repo_accepted_billions": 0.001
+      },
       "status": "checked"
     },
     {
@@ -60,13 +91,6 @@
       "status": "checked"
     },
     {
-      "channel": "sovereign",
-      "source_url": "https://fred.stlouisfed.org/series/DGS30",
-      "observation_date": "2026-12-16",
-      "value": 5.3,
-      "status": "checked"
-    },
-    {
       "channel": "equity",
       "source_url": "https://fred.stlouisfed.org/series/SP500",
       "observation_date": "2026-12-16",
@@ -74,48 +98,21 @@
       "status": "checked"
     },
     {
-      "channel": "equity",
-      "source_url": "https://fred.stlouisfed.org/series/NASDAQCOM",
-      "observation_date": "2026-12-16",
-      "value": 23448.5,
-      "status": "checked"
-    },
-    {
-      "channel": "volatility_term",
-      "source_url": "https://www.cboe.com/tradable-products/vix/term-structure/",
-      "observation_date": "2026-12-17",
-      "value": {
-        "front": 20.39,
-        "second": 21.32
-      },
-      "status": "checked_intraday_contango"
-    },
-    {
-      "channel": "funding",
-      "source_url": "https://www.newyorkfed.org/markets/data-hub",
-      "status": "page_read_values_unavailable"
-    },
-    {
       "channel": "composite_OFR",
       "source_url": "https://www.financialresearch.gov/financial-stress-index/",
       "status": "page_read_value_unavailable"
-    },
-    {
-      "channel": "private_credit",
-      "source_url": "https://www.bankofengland.co.uk/financial-stability-report/2026/november-2026",
-      "status": "checked_historical_vulnerabilities_not_new_event"
     }
   ],
   "missing": [
     "OFR value",
     "MOVE",
     "VIX9D/VIX3M",
-    "current SOFR/repo and cross currency funding values",
-    "Treasury liquidity",
-    "equity drawdown full history",
-    "current institutional contagion and payments primary evidence",
-    "current CRE and private credit events",
-    "current energy and emergency central bank announcements",
+    "latest SOFR and cross currency funding",
+    "Treasury liquidity and 30-year yield",
+    "full equity drawdowns",
+    "institutional contagion and payments",
+    "CRE/private credit",
+    "energy and emergency central bank announcements",
     "natural run history API rejected",
     "historical alert comparison"
   ]
