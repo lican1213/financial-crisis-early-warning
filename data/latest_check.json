@@ -5,8 +5,8 @@
   "confirmation_matches": {},
   "confirming_families": [],
   "critical_families": [],
-  "evidence_sha256": "d6ccc8a4c430ad9e2eea3c19d12683ce708b51ea6fb73fa422ff8729ff171c43",
-  "first_recorded_utc": "2026-12-18T14:24:54.486101+00:00",
+  "evidence_sha256": "cc4cc419def477e6dcac9e413490e4aab25e3d963da7b77972124a1af4e7fc03",
+  "first_recorded_utc": "2026-12-18T16:15:32.155831+00:00",
   "observations": {
     "ANFCI": {
       "date": "2026-12-04",
@@ -24,9 +24,9 @@
       "value": -0.422
     },
     "OFR_FSI": {
-      "date": "2026-12-15",
+      "date": "2026-12-16",
       "source": "https://www.financialresearch.gov/financial-stress-index/data/fsi.csv",
-      "value": -1.317
+      "value": -1.294
     },
     "SOFR": {
       "date": "2026-12-17",
