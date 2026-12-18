@@ -2,13 +2,13 @@
   "schema": "fcews.chatgpt.watchdog.v1",
   "origin": "automation_unverified_schedule",
   "scheduled_for_utc": null,
-  "checked_at_utc": "2026-12-18T16:28:12Z",
+  "checked_at_utc": "2026-12-18T17:28:12Z",
   "operational_only": true,
   "authorizes_notification": false,
   "last_successful_scheduled_poll_utc": "2026-12-10T09:58:36.938579Z",
   "run_id": "50335775241",
-  "heartbeat_age_minutes": 12.34,
-  "last_success_age_minutes": 11910,
+  "heartbeat_age_minutes": 72.34,
+  "last_success_age_minutes": 11970,
   "natural_run_intervals_minutes": null,
   "past_24h_continuous": false,
   "coverage": "partial",
@@ -21,18 +21,18 @@
     {
       "channel": "credit",
       "url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
-      "observation_date": "2026-12-16",
+      "observation_date": "2026-12-17",
       "values": {
-        "BAMLH0A0HYM2": 3.89
+        "BAMLH0A0HYM2": 3.71
       },
       "status": "observed"
     },
     {
       "channel": "volatility",
       "url": "https://fred.stlouisfed.org/series/VIXCLS",
-      "observation_date": "2026-12-16",
+      "observation_date": "2026-12-17",
       "values": {
-        "VIXCLS": 23.77
+        "VIXCLS": 20.38
       },
       "status": "observed"
     },
@@ -102,13 +102,13 @@
   "missing": [
     "OFR value",
     "MOVE",
-    "official VIX term structure",
-    "latest Dec 17 credit and funding values",
-    "cross-border dollar funding",
+    "VIX term structure",
+    "Dec 17 funding",
+    "cross-border funding",
     "Treasury liquidity and 30-year yield",
-    "official equity drawdowns",
-    "comprehensive institution sovereign payment private credit CRE energy emergency policy review",
-    "historical thresholds and confirmed user alert history",
-    "workflow runs endpoint rejected"
+    "equity drawdowns",
+    "comprehensive institutional and sovereign event review, private credit, CRE, energy and emergency measures",
+    "historical thresholds and alert history",
+    "workflow run intervals"
   ]
 }
