@@ -2,15 +2,24 @@
   "schema": "fcews.chatgpt.watchdog.v1",
   "origin": "automation_unverified_schedule",
   "scheduled_for_utc": null,
-  "checked_at_utc": "2026-12-18T07:28:23Z",
+  "checked_at_utc": "2026-12-18T08:28:22Z",
   "checked_at_basis": "runtime supplied start time",
   "operational_only": true,
   "authorizes_notification": false,
   "github_last_natural_success_utc": "2026-12-10T09:58:36.938579Z",
   "run_id": "50246151518",
-  "heartbeat_age_minutes": 11369.7677,
-  "heartbeat_record_age_minutes": 15.73,
-  "natural_run_intervals_minutes": null,
+  "heartbeat_age_minutes": 11429.751033333334,
+  "heartbeat_record_age_minutes": 75.71668333333334,
+  "natural_run_intervals_minutes": [
+    291.65,
+    81.2667,
+    130.3333,
+    79.25,
+    182.9,
+    90.5833,
+    228.0333,
+    155.4
+  ],
   "full_poll_completed": false,
   "candidate_count": 0,
   "coverage": "partial",
@@ -83,22 +92,76 @@
       "status": "checked"
     },
     {
-      "channel": "composite",
+      "channel": "DGS30",
+      "source_url": "https://fred.stlouisfed.org/series/DGS30",
+      "observation_date": "2026-12-16",
+      "value": 5.3,
+      "status": "checked"
+    },
+    {
+      "channel": "VIX3M",
+      "source_url": "https://www.cboe.com/data/quotes/_VIX3M/metrics",
+      "observation_date": "2026-12-17",
+      "value": 22.01,
+      "status": "checked"
+    },
+    {
+      "channel": "OFR",
       "source_url": "https://www.financialresearch.gov/financial-stress-index/",
       "status": "page_read_value_unavailable"
+    },
+    {
+      "channel": "ECB",
+      "source_url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html",
+      "observation_date": "2026-12-17",
+      "value": {
+        "rate_hike_bp": 25
+      },
+      "status": "checked_scheduled_policy"
+    },
+    {
+      "channel": "BoE",
+      "source_url": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026",
+      "observation_date": "2026-12-17",
+      "value": 4,
+      "status": "checked_scheduled_policy"
+    },
+    {
+      "channel": "energy",
+      "source_url": "https://www.iea.org/reports/oil-market-report-december-2026?language=pt",
+      "observation_date": "2026-11",
+      "value": {
+        "global_supply_mbd": 103.1,
+        "monthly_change_mbd": -2.3
+      },
+      "status": "checked_persistent_shock"
+    },
+    {
+      "channel": "SP500",
+      "source_url": "https://fred.stlouisfed.org/series/SP500",
+      "observation_date": "2026-12-16",
+      "value": 6974.08,
+      "status": "checked_close_only"
+    },
+    {
+      "channel": "NASDAQCOM",
+      "source_url": "https://fred.stlouisfed.org/series/NASDAQCOM",
+      "observation_date": "2026-12-17",
+      "value": 24420.18,
+      "status": "checked_close_only"
     }
   ],
   "missing": [
     "OFR value",
     "MOVE",
-    "VIX9D/VIX3M",
+    "VIX9D",
     "cross currency funding",
-    "Treasury liquidity and 30y",
-    "official equity drawdowns",
+    "Treasury liquidity",
+    "official equity peak drawdowns",
     "institutional contagion and payments",
     "private credit and CRE",
-    "energy and emergency policy primary confirmation",
-    "natural run intervals",
+    "global sovereign event coverage",
     "historical alert comparison"
-  ]
+  ],
+  "natural_run_intervals_basis": "descending adjacent first-attempt scheduled hourly run creation times, all failed, latest 9 observed runs; not continuous coverage"
 }
