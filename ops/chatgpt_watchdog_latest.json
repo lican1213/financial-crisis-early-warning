@@ -2,13 +2,13 @@
   "schema": "fcews.chatgpt.watchdog.v1",
   "origin": "automation_unverified_schedule",
   "scheduled_for_utc": null,
-  "checked_at_utc": "2026-12-18T17:28:12Z",
+  "checked_at_utc": "2026-12-18T20:28:12Z",
   "operational_only": true,
   "authorizes_notification": false,
   "last_successful_scheduled_poll_utc": "2026-12-10T09:58:36.938579Z",
-  "run_id": "50335775241",
-  "heartbeat_age_minutes": 72.34,
-  "last_success_age_minutes": 11970,
+  "run_id": "50369385530",
+  "heartbeat_age_minutes": 72,
+  "last_success_age_minutes": 12150,
   "natural_run_intervals_minutes": null,
   "past_24h_continuous": false,
   "coverage": "partial",
@@ -30,9 +30,9 @@
     {
       "channel": "volatility",
       "url": "https://fred.stlouisfed.org/series/VIXCLS",
-      "observation_date": "2026-12-17",
+      "observation_date": "2026-12-16",
       "values": {
-        "VIXCLS": 20.38
+        "VIXCLS": 23.77
       },
       "status": "observed"
     },
@@ -76,20 +76,29 @@
       "status": "observed"
     },
     {
-      "channel": "funding",
-      "url": "https://www.newyorkfed.org/markets/desk-operations/repo",
-      "observation_date": "2026-12-17",
-      "values": {
-        "afternoon_accepted_billions": 0
-      },
-      "status": "observed"
-    },
-    {
       "channel": "sovereign",
       "url": "https://fred.stlouisfed.org/series/DGS10",
       "observation_date": "2026-12-16",
       "values": {
         "DGS10": 4.9
+      },
+      "status": "observed"
+    },
+    {
+      "channel": "sovereign",
+      "url": "https://fred.stlouisfed.org/series/DGS30",
+      "observation_date": "2026-12-16",
+      "values": {
+        "DGS30": 5.3
+      },
+      "status": "observed"
+    },
+    {
+      "channel": "policy_energy",
+      "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html",
+      "observation_date": "2026-12-17",
+      "values": {
+        "rate_increase_bp": 25
       },
       "status": "observed"
     },
@@ -102,12 +111,11 @@
   "missing": [
     "OFR value",
     "MOVE",
-    "VIX term structure",
-    "Dec 17 funding",
-    "cross-border funding",
-    "Treasury liquidity and 30-year yield",
+    "VIX term structure and newer VIX",
+    "latest repo and cross-border funding",
+    "Treasury liquidity",
     "equity drawdowns",
-    "comprehensive institutional and sovereign event review, private credit, CRE, energy and emergency measures",
+    "comprehensive institution, sovereign, payment, private credit, CRE and energy event review",
     "historical thresholds and alert history",
     "workflow run intervals"
   ]
