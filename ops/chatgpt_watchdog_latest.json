@@ -2,14 +2,14 @@
   "schema": "fcews.chatgpt.watchdog.v1",
   "origin": "automation_unverified_schedule",
   "scheduled_for_utc": null,
-  "checked_at_utc": "2026-12-18T05:28:14Z",
-  "checked_at_basis": "runtime supplied current time at start",
+  "checked_at_utc": "2026-12-18T07:28:23Z",
+  "checked_at_basis": "runtime supplied start time",
   "operational_only": true,
   "authorizes_notification": false,
   "github_last_natural_success_utc": "2026-12-10T09:58:36.938579Z",
-  "run_id": "50208598492",
-  "heartbeat_age_minutes": 11249.6177,
-  "heartbeat_record_age_minutes": 187.19305,
+  "run_id": "50246151518",
+  "heartbeat_age_minutes": 11369.7677,
+  "heartbeat_record_age_minutes": 15.73,
   "natural_run_intervals_minutes": null,
   "full_poll_completed": false,
   "candidate_count": 0,
@@ -19,38 +19,50 @@
   "delivery_status": "unknown",
   "official_evidence": [
     {
-      "channel": "credit",
+      "channel": "BAMLH0A0HYM2",
       "source_url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
       "observation_date": "2026-12-16",
       "value": 3.89,
       "status": "checked"
     },
     {
-      "channel": "funding",
-      "source_url": "https://fred.stlouisfed.org/series/SOFR",
+      "channel": "DGS10",
+      "source_url": "https://fred.stlouisfed.org/series/DGS10",
       "observation_date": "2026-12-16",
-      "value": 4.18,
+      "value": 4.9,
       "status": "checked"
     },
     {
-      "channel": "composite",
+      "channel": "NFCI",
       "source_url": "https://fred.stlouisfed.org/series/NFCI",
       "observation_date": "2026-12-11",
       "value": -0.433,
       "status": "checked"
     },
     {
-      "channel": "composite",
+      "channel": "ANFCI",
       "source_url": "https://fred.stlouisfed.org/series/ANFCI",
       "observation_date": "2026-12-11",
       "value": -0.458,
       "status": "checked"
     },
     {
-      "channel": "composite",
+      "channel": "STLFSI4",
       "source_url": "https://fred.stlouisfed.org/series/STLFSI4",
       "observation_date": "2026-12-11",
       "value": -0.2243,
+      "status": "checked"
+    },
+    {
+      "channel": "funding",
+      "source_url": "https://www.newyorkfed.org/markets/data-hub",
+      "observation_date": "2026-12-16",
+      "value": {
+        "SOFR": 4.18,
+        "EFFR": 4.14,
+        "BGCR": 4.15,
+        "TGCR": 4.15
+      },
       "status": "checked"
     },
     {
@@ -71,75 +83,22 @@
       "status": "checked"
     },
     {
-      "channel": "equity",
-      "source_url": "https://fred.stlouisfed.org/series/SP500",
-      "observation_date": "2026-12-16",
-      "value": 6974.08,
-      "status": "checked"
-    },
-    {
-      "channel": "equity",
-      "source_url": "https://fred.stlouisfed.org/series/NASDAQCOM",
-      "observation_date": "2026-12-17",
-      "value": 24420.18,
-      "status": "checked"
-    },
-    {
-      "channel": "funding",
-      "source_url": "https://www.federalreserve.gov/releases/H15/default.htm",
-      "observation_date": "2026-12-16",
-      "value": {
-        "EFFR": 4.14
-      },
-      "status": "checked"
-    },
-    {
-      "channel": "sovereign",
-      "source_url": "https://www.newyorkfed.org/markets/desk-operations/treasury-securities",
-      "observation_date": "2026-12-17",
-      "value": {
-        "bill_purchase_million": 2800
-      },
-      "status": "checked_operation_not_liquidity_measure"
-    },
-    {
-      "channel": "policy",
-      "source_url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html",
-      "observation_date": "2026-12-17",
-      "value": {
-        "rate_hike_bp": 25
-      },
-      "status": "checked_regular_policy"
-    },
-    {
-      "channel": "energy",
-      "source_url": "https://www.iea.org/news/global-coal-demand-rises-in-2026-as-hormuz-crisis-pushes-up-natural-gas-prices",
-      "observation_date": "2026-12-17",
-      "status": "checked_existing_energy_shock_context"
-    },
-    {
-      "channel": "institutional",
-      "source_url": "https://www.federalreserve.gov/",
-      "observation_date": "2026-12-17",
-      "status": "announcement_index_read_not_comprehensive"
-    },
-    {
       "channel": "composite",
       "source_url": "https://www.financialresearch.gov/financial-stress-index/",
       "status": "page_read_value_unavailable"
     }
   ],
   "missing": [
-    "OFR current value",
+    "OFR value",
     "MOVE",
-    "VIX9D/VIX3M official values",
-    "BGCR/TGCR and cross-currency funding",
-    "long Treasury yields and liquidity complete verification",
-    "full equity drawdowns",
-    "institutional contagion and payments comprehensive verification",
-    "CRE/private credit events",
-    "new energy disruptions and emergency policy comprehensive verification",
-    "natural run history API rejected",
+    "VIX9D/VIX3M",
+    "cross currency funding",
+    "Treasury liquidity and 30y",
+    "official equity drawdowns",
+    "institutional contagion and payments",
+    "private credit and CRE",
+    "energy and emergency policy primary confirmation",
+    "natural run intervals",
     "historical alert comparison"
   ]
 }
