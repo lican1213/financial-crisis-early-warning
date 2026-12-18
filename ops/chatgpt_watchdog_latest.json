@@ -2,13 +2,13 @@
   "schema": "fcews.chatgpt.watchdog.v1",
   "origin": "automation_unverified_schedule",
   "scheduled_for_utc": null,
-  "checked_at_utc": "2026-12-18T15:28:12Z",
+  "checked_at_utc": "2026-12-18T16:28:12Z",
   "operational_only": true,
   "authorizes_notification": false,
   "last_successful_scheduled_poll_utc": "2026-12-10T09:58:36.938579Z",
-  "run_id": "50314885340",
-  "heartbeat_age_minutes": 62,
-  "last_success_age_minutes": 11849,
+  "run_id": "50335775241",
+  "heartbeat_age_minutes": 12.34,
+  "last_success_age_minutes": 11910,
   "natural_run_intervals_minutes": null,
   "past_24h_continuous": false,
   "coverage": "partial",
@@ -30,9 +30,9 @@
     {
       "channel": "volatility",
       "url": "https://fred.stlouisfed.org/series/VIXCLS",
-      "observation_date": "2026-12-17",
+      "observation_date": "2026-12-16",
       "values": {
-        "VIXCLS": 20.38
+        "VIXCLS": 23.77
       },
       "status": "observed"
     },
@@ -47,7 +47,7 @@
     },
     {
       "channel": "composite",
-      "url": "https://fred.stlouisfed.org/graph/?graph_id=731016",
+      "url": "https://fred.stlouisfed.org/series/NFCI",
       "observation_date": "2026-12-11",
       "values": {
         "NFCI": -0.433
@@ -79,8 +79,10 @@
       "channel": "funding",
       "url": "https://www.newyorkfed.org/markets/desk-operations/repo",
       "observation_date": "2026-12-17",
-      "status": "observed_conflicting_snapshots",
-      "note": "Repo page shows zero in morning; dashboard variant shows 0.001 billion MBS in afternoon; no full-day total asserted."
+      "values": {
+        "afternoon_accepted_billions": 0
+      },
+      "status": "observed"
     },
     {
       "channel": "sovereign",
@@ -92,74 +94,21 @@
       "status": "observed"
     },
     {
-      "channel": "sovereign",
-      "url": "https://fred.stlouisfed.org/series/DGS30",
-      "observation_date": "2026-12-16",
-      "values": {
-        "DGS30": 5.3
-      },
-      "status": "observed"
-    },
-    {
-      "channel": "equity",
-      "url": "https://fred.stlouisfed.org/series/SP500",
-      "observation_date": "2026-12-16",
-      "values": {
-        "SP500": 6974.08
-      },
-      "status": "observed"
-    },
-    {
-      "channel": "equity",
-      "url": "https://fred.stlouisfed.org/series/NASDAQCOM",
-      "observation_date": "2026-12-17",
-      "values": {
-        "NASDAQCOM": 24420.18
-      },
-      "status": "observed"
-    },
-    {
-      "channel": "policy",
-      "url": "https://www.ecb.europa.eu/press/press_conference/monetary-policy-statement/2026/html/ecb.is261217~6ec8abb070.en.html",
-      "observation_date": "2026-12-17",
-      "values": {
-        "rate_hike_bp": 25
-      },
-      "status": "observed_scheduled_policy_not_emergency"
-    },
-    {
-      "channel": "energy",
-      "url": "https://www.eia.gov/outlooks/steo/marketreview/crude.php",
-      "status": "forecast_read_existing_shipping_constraints_not_new_event"
-    },
-    {
-      "channel": "institution",
-      "url": "https://www.sec.gov/Archives/edgar/data/1814390/000121390026130696/ea0315401-01_n23c3a.htm",
-      "observation_date": "2026-12-18",
-      "status": "routine_periodic_repurchase_notice_not_contagion"
-    },
-    {
       "channel": "composite",
-      "url": "https://www.financialresearch.gov/financial-stress-index/data/fsi.csv",
-      "status": "unavailable"
-    },
-    {
-      "channel": "volatility",
-      "url": "https://www.cboe.com/tradable_products/vix/vix_historical_data/",
-      "status": "term_values_unavailable"
+      "url": "https://www.financialresearch.gov/financial-stress-index/",
+      "status": "page_read_current_value_unavailable"
     }
   ],
   "missing": [
-    "OFR current value",
+    "OFR value",
     "MOVE",
-    "VIX term structure",
+    "official VIX term structure",
+    "latest Dec 17 credit and funding values",
     "cross-border dollar funding",
-    "Treasury liquidity",
-    "full equity drawdowns",
-    "comprehensive bank sovereign payment private credit CRE contagion review",
-    "same-date historical threshold calibration",
-    "confirmed user alert history",
-    "workflow runs endpoint rejected",
-    "latest NYFed reference rates beyond Dec 16"
+    "Treasury liquidity and 30-year yield",
+    "official equity drawdowns",
+    "comprehensive institution sovereign payment private credit CRE energy emergency policy review",
+    "historical thresholds and confirmed user alert history",
+    "workflow runs endpoint rejected"
   ]
 }
