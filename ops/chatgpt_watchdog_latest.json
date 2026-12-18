@@ -2,13 +2,13 @@
   "schema": "fcews.chatgpt.watchdog.v1",
   "origin": "automation_unverified_schedule",
   "scheduled_for_utc": null,
-  "checked_at_utc": "2026-12-18T00:28:12Z",
+  "checked_at_utc": "2026-12-18T01:28:12Z",
   "operational_only": true,
   "authorizes_notification": false,
   "github_last_natural_success_utc": "2026-12-10T09:58:36.938579Z",
-  "run_id": "50176732048",
-  "heartbeat_age_minutes": 10949.6,
-  "heartbeat_record_age_minutes": 98.85,
+  "run_id": "50197222995",
+  "heartbeat_age_minutes": 11009.584366666666,
+  "heartbeat_record_age_minutes": 28.481933333333334,
   "natural_run_intervals_minutes": null,
   "full_poll_completed": false,
   "candidate_count": 0,
@@ -43,15 +43,15 @@
     },
     {
       "channel": "funding",
-      "source_url": "https://www.newyorkfed.org/markets/data-hub",
-      "observation_date": "2026-12-15",
+      "source_url": "https://www.newyorkfed.org/markets/data-hub?s=09",
+      "observation_date": "2026-12-16",
       "value": {
-        "SOFR": 4.2,
-        "BGCR": 4.17,
-        "TGCR": 4.17,
+        "SOFR": 4.18,
+        "BGCR": 4.15,
+        "TGCR": 4.15,
         "EFFR": 4.14
       },
-      "status": "checked_lagged"
+      "status": "checked"
     },
     {
       "channel": "composite",
@@ -65,33 +65,28 @@
       "source_url": "https://fred.stlouisfed.org/series/NFCI",
       "observation_date": "2026-12-11",
       "value": -0.433,
-      "status": "checked"
+      "status": "checked_below_average"
     },
     {
       "channel": "composite",
       "source_url": "https://fred.stlouisfed.org/series/ANFCI",
       "observation_date": "2026-12-11",
       "value": -0.458,
+      "status": "checked_below_average"
+    },
+    {
+      "channel": "sovereign",
+      "source_url": "https://fred.stlouisfed.org/series/DGS10",
+      "observation_date": "2026-12-16",
+      "value": 4.9,
       "status": "checked"
     },
     {
       "channel": "sovereign",
-      "source_url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?field_tdr_date_=&type=daily_treasury_yield_curve",
-      "observation_date": "2026-12-17",
-      "value": {
-        "ten_year": 4.99,
-        "thirty_year": 5.38
-      },
-      "status": "checked_rising"
-    },
-    {
-      "channel": "energy_monetary",
-      "source_url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.mt.html",
-      "observation_date": "2026-12-17",
-      "value": {
-        "hike_bp": 25
-      },
-      "status": "checked_scheduled_policy_not_emergency"
+      "source_url": "https://fred.stlouisfed.org/series/DGS30",
+      "observation_date": "2026-12-16",
+      "value": 5.3,
+      "status": "checked"
     },
     {
       "channel": "composite_OFR",
@@ -100,15 +95,15 @@
     }
   ],
   "missing": [
-    "OFR current value",
+    "OFR value",
     "MOVE",
     "VIX9D/VIX3M",
-    "Dec16 funding independent value",
-    "dollar cross-currency funding",
+    "cross currency funding",
     "Treasury liquidity",
     "official equity drawdowns",
-    "institutional contagion primary evidence including banks funds payments private credit CRE",
-    "energy disruption primary event evidence",
+    "institutional contagion primary evidence including bank equity rout reported by Reuters Dec17",
+    "private credit CRE payments",
+    "energy disruption and central bank primary announcements",
     "natural run history",
     "historical alert comparison"
   ]
