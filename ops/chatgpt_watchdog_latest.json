@@ -2,13 +2,13 @@
   "schema": "fcews.chatgpt.watchdog.v1",
   "origin": "automation_unverified_schedule",
   "scheduled_for_utc": null,
-  "checked_at_utc": "2026-12-18T13:28:13Z",
+  "checked_at_utc": "2026-12-18T14:28:12Z",
   "operational_only": true,
   "authorizes_notification": false,
   "last_successful_scheduled_poll_utc": "2026-12-10T09:58:36.938579Z",
-  "run_id": "50268062745",
-  "heartbeat_age_minutes": 229,
-  "last_success_age_minutes": 11729,
+  "run_id": "50314885340",
+  "heartbeat_age_minutes": 3,
+  "last_success_age_minutes": 11790,
   "natural_run_intervals_minutes": null,
   "past_24h_continuous": false,
   "coverage": "partial",
@@ -23,7 +23,7 @@
       "url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
       "observation_date": "2026-12-16",
       "values": {
-        "OAS_pct": 3.89
+        "BAMLH0A0HYM2": 3.89
       },
       "status": "observed"
     },
@@ -32,29 +32,7 @@
       "url": "https://fred.stlouisfed.org/series/VIXCLS",
       "observation_date": "2026-12-16",
       "values": {
-        "VIX": 23.77
-      },
-      "status": "observed"
-    },
-    {
-      "channel": "volatility",
-      "url": "https://www.cboe.com/markets/us/futures/market-statistics/settlement/futures/daily",
-      "observation_date": null,
-      "values": {
-        "VX_F7": 20.7277,
-        "VX_G7": 21.2989
-      },
-      "status": "observed_date_unverified"
-    },
-    {
-      "channel": "funding",
-      "url": "https://www.newyorkfed.org/markets/data-hub",
-      "observation_date": "2026-12-16",
-      "values": {
-        "SOFR": 4.18,
-        "EFFR": 4.14,
-        "BGCR": 4.15,
-        "TGCR": 4.15
+        "VIXCLS": 23.77
       },
       "status": "observed"
     },
@@ -122,40 +100,48 @@
       "status": "observed"
     },
     {
-      "channel": "institution",
-      "url": "https://banks.data.fdic.gov/bankfind-suite/failures",
-      "observation_date": "2026-11-27",
+      "channel": "funding",
+      "url": "https://www.newyorkfed.org/markets/data-hub",
+      "observation_date": "2026-12-16",
       "values": {
-        "assets_thousand_usd": 5915451
+        "SOFR": 4.18,
+        "EFFR": 4.14,
+        "BGCR": 4.15,
+        "TGCR": 4.15
       },
-      "status": "historical_failure_no_new_contagion_confirmed"
+      "status": "observed"
     },
     {
-      "channel": "institution",
-      "url": "https://occ.treas.gov/news-issuances/news-releases/2026/nr-occ-2026-118.html",
+      "channel": "funding",
+      "url": "https://www.newyorkfed.org/markets/desk-operations/repo",
       "observation_date": "2026-12-17",
-      "values": {},
-      "status": "enforcement_release_not_new_failure"
+      "values": {
+        "accepted_billions": 0
+      },
+      "status": "observed"
     },
     {
       "channel": "composite",
       "url": "https://www.financialresearch.gov/financial-stress-index/",
-      "observation_date": null,
-      "values": {},
       "status": "current_value_unavailable"
+    },
+    {
+      "channel": "volatility",
+      "url": "https://www.cboe.com/tradable_products/vix/vix_historical_data/",
+      "status": "term_values_unavailable"
     }
   ],
   "missing": [
     "OFR FSI value",
     "MOVE",
-    "VIX9D and VIX3M current",
-    "Treasury liquidity",
+    "VIX term structure",
     "cross-border dollar funding",
-    "full equity drawdown",
-    "current energy primary evidence",
-    "complete institution contagion and emergency measures review",
+    "Treasury liquidity",
+    "full equity drawdowns",
+    "institution contagion and emergency measures comprehensive review",
+    "energy primary evidence",
     "same-date threshold calibration",
     "confirmed user alert history",
-    "workflow run list endpoint rejected"
+    "workflow runs endpoint rejected"
   ]
 }
