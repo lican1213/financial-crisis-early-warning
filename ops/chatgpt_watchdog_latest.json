@@ -2,13 +2,13 @@
   "schema": "fcews.chatgpt.watchdog.v1",
   "origin": "automation_unverified_schedule",
   "scheduled_for_utc": null,
-  "checked_at_utc": "2026-12-18T20:28:12Z",
+  "checked_at_utc": "2026-12-18T21:28:12Z",
   "operational_only": true,
   "authorizes_notification": false,
   "last_successful_scheduled_poll_utc": "2026-12-10T09:58:36.938579Z",
-  "run_id": "50369385530",
-  "heartbeat_age_minutes": 72,
-  "last_success_age_minutes": 12150,
+  "run_id": "50388895183",
+  "heartbeat_age_minutes": 18.44,
+  "last_success_age_minutes": 12209.58,
   "natural_run_intervals_minutes": null,
   "past_24h_continuous": false,
   "coverage": "partial",
@@ -65,13 +65,10 @@
     },
     {
       "channel": "funding",
-      "url": "https://www.newyorkfed.org/markets/data-hub",
-      "observation_date": "2026-12-16",
+      "url": "https://fred.stlouisfed.org/series/SOFR",
+      "observation_date": "2026-12-17",
       "values": {
-        "SOFR": 4.18,
-        "EFFR": 4.14,
-        "BGCR": 4.15,
-        "TGCR": 4.15
+        "SOFR": 4.17
       },
       "status": "observed"
     },
@@ -85,20 +82,14 @@
       "status": "observed"
     },
     {
-      "channel": "sovereign",
-      "url": "https://fred.stlouisfed.org/series/DGS30",
+      "channel": "funding",
+      "url": "https://www.newyorkfed.org/markets/data-hub",
       "observation_date": "2026-12-16",
       "values": {
-        "DGS30": 5.3
-      },
-      "status": "observed"
-    },
-    {
-      "channel": "policy_energy",
-      "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html",
-      "observation_date": "2026-12-17",
-      "values": {
-        "rate_increase_bp": 25
+        "EFFR": 4.14,
+        "BGCR": 4.15,
+        "TGCR": 4.15,
+        "SOFR": 4.18
       },
       "status": "observed"
     },
@@ -110,12 +101,12 @@
   ],
   "missing": [
     "OFR value",
-    "MOVE",
-    "VIX term structure and newer VIX",
-    "latest repo and cross-border funding",
-    "Treasury liquidity",
+    "MOVE and volatility term structure",
+    "latest VIX",
+    "cross-border funding and repo operations",
+    "Treasury liquidity and DGS30",
     "equity drawdowns",
-    "comprehensive institution, sovereign, payment, private credit, CRE and energy event review",
+    "comprehensive institution sovereign payment private credit CRE energy and emergency policy review",
     "historical thresholds and alert history",
     "workflow run intervals"
   ]
