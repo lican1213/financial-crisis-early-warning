@@ -2,165 +2,114 @@
   "schema": "fcews.chatgpt.watchdog.v1",
   "origin": "automation_unverified_schedule",
   "scheduled_for_utc": null,
-  "checked_at_utc": "2026-12-17T23:28:14Z",
+  "checked_at_utc": "2026-12-18T00:28:12Z",
   "operational_only": true,
   "authorizes_notification": false,
-  "last_successful_scheduled_poll_utc": "2026-12-10T09:58:36.938579Z",
+  "github_last_natural_success_utc": "2026-12-10T09:58:36.938579Z",
   "run_id": "50176732048",
-  "heartbeat_age_minutes": 38.88375,
-  "last_success_age_minutes": 10889.6177,
-  "natural_run_intervals": null,
+  "heartbeat_age_minutes": 10949.6,
+  "heartbeat_record_age_minutes": 98.85,
+  "natural_run_intervals_minutes": null,
   "full_poll_completed": false,
+  "candidate_count": 0,
   "coverage": "partial",
   "four_gate_review": "partial",
   "decision": "unknown",
   "delivery_status": "unknown",
   "official_evidence": [
     {
-      "name": "BAMLH0A0HYM2",
+      "channel": "credit",
+      "source_url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
       "observation_date": "2026-12-16",
       "value": 3.89,
-      "url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
-      "status": "observed"
+      "status": "checked_no_clear_stress"
     },
     {
-      "name": "STLFSI4",
-      "observation_date": "2026-12-11",
-      "value": -0.2243,
-      "url": "https://fred.stlouisfed.org/series/STLFSI4",
-      "status": "observed"
-    },
-    {
-      "name": "NFCI",
-      "observation_date": "2026-12-11",
-      "value": -0.433,
-      "url": "https://fred.stlouisfed.org/series/NFCI",
-      "status": "observed"
-    },
-    {
-      "name": "ANFCI",
-      "observation_date": "2026-12-11",
-      "value": -0.458,
-      "url": "https://fred.stlouisfed.org/series/ANFCI",
-      "status": "observed"
-    },
-    {
-      "name": "SOFR",
-      "observation_date": "2026-12-16",
-      "value": 4.18,
-      "url": "https://fred.stlouisfed.org/series/SOFR",
-      "status": "observed"
-    },
-    {
-      "name": "DGS10",
-      "observation_date": "2026-12-16",
-      "value": 4.9,
-      "url": "https://fred.stlouisfed.org/series/DGS10",
-      "status": "observed"
-    },
-    {
-      "name": "DGS30",
-      "observation_date": "2026-12-16",
-      "value": 5.3,
-      "url": "https://fred.stlouisfed.org/series/DGS30",
-      "status": "observed"
-    },
-    {
-      "name": "SP500",
-      "observation_date": "2026-12-16",
-      "value": 6974.08,
-      "url": "https://fred.stlouisfed.org/series/SP500",
-      "status": "observed"
-    },
-    {
-      "name": "NASDAQCOM",
-      "observation_date": "2026-12-16",
-      "value": 23448.5,
-      "url": "https://fred.stlouisfed.org/series/NASDAQCOM",
-      "status": "observed"
-    },
-    {
-      "name": "BGCR/TGCR",
-      "observation_date": "2026-12-16",
-      "value": {
-        "BGCR": 4.15,
-        "TGCR": 4.15
-      },
-      "url": "https://www.newyorkfed.org/markets/data-hub?s=09",
-      "status": "observed"
-    },
-    {
-      "name": "VIX",
+      "channel": "volatility",
+      "source_url": "https://www.cboe.com/data/quotes/vix/metrics",
       "observation_date": "2026-12-17",
       "value": 20.24,
-      "url": "https://www.cboe.com/data/quotes/vix/metrics",
-      "status": "observed_delayed_intraday"
+      "status": "checked_intraday_not_close"
     },
     {
-      "name": "VIX9D",
-      "observation_date": "2026-12-16",
-      "value": 23.25,
-      "url": "https://www.cboe.com/data/quotes/VIX9D/metrics",
-      "status": "observed"
-    },
-    {
-      "name": "VIX3M",
-      "observation_date": "2026-12-16",
-      "value": 24.51,
-      "url": "https://www.cboe.com/data/quotes/vix3m/multiple",
-      "status": "observed"
-    },
-    {
-      "name": "VX monthly",
+      "channel": "volatility_term",
+      "source_url": "https://www.cboe.com/markets/us/futures/market-statistics/settlement/futures/daily/",
       "observation_date": "2026-12-17",
       "value": {
         "front": 20.7277,
         "second": 21.2989
       },
-      "url": "https://www.cboe.com/markets/us/futures/market-statistics/settlement/futures/daily",
-      "status": "observed"
+      "status": "checked_contango"
     },
     {
-      "name": "ECB policy",
+      "channel": "funding",
+      "source_url": "https://www.newyorkfed.org/markets/data-hub",
+      "observation_date": "2026-12-15",
+      "value": {
+        "SOFR": 4.2,
+        "BGCR": 4.17,
+        "TGCR": 4.17,
+        "EFFR": 4.14
+      },
+      "status": "checked_lagged"
+    },
+    {
+      "channel": "composite",
+      "source_url": "https://fred.stlouisfed.org/series/STLFSI4",
+      "observation_date": "2026-12-11",
+      "value": -0.2243,
+      "status": "checked_below_average"
+    },
+    {
+      "channel": "composite",
+      "source_url": "https://fred.stlouisfed.org/series/NFCI",
+      "observation_date": "2026-12-11",
+      "value": -0.433,
+      "status": "checked"
+    },
+    {
+      "channel": "composite",
+      "source_url": "https://fred.stlouisfed.org/series/ANFCI",
+      "observation_date": "2026-12-11",
+      "value": -0.458,
+      "status": "checked"
+    },
+    {
+      "channel": "sovereign",
+      "source_url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?field_tdr_date_=&type=daily_treasury_yield_curve",
       "observation_date": "2026-12-17",
-      "value": 25,
-      "url": "https://www.ecb.europa.eu/press/press_conference/monetary-policy-statement/2026/html/ecb.is261217~6ec8abb070.nl.html",
-      "status": "rate_increase_bps_energy_shock_not_emergency"
+      "value": {
+        "ten_year": 4.99,
+        "thirty_year": 5.38
+      },
+      "status": "checked_rising"
     },
     {
-      "name": "OFR FSI",
-      "url": "https://www.financialresearch.gov/financial-stress-index/",
+      "channel": "energy_monetary",
+      "source_url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.mt.html",
+      "observation_date": "2026-12-17",
+      "value": {
+        "hike_bp": 25
+      },
+      "status": "checked_scheduled_policy_not_emergency"
+    },
+    {
+      "channel": "composite_OFR",
+      "source_url": "https://www.financialresearch.gov/financial-stress-index/",
       "status": "page_read_value_unavailable"
-    },
-    {
-      "name": "OCC",
-      "url": "https://occ.gov/news-issuances/news-releases/2026/nr-occ-2026-118.html",
-      "publication_date": "2026-12-17",
-      "status": "existing_bank_case_not_new_failure"
-    },
-    {
-      "name": "Fed releases",
-      "url": "https://www.federalreserve.gov/newsevents/pressreleases/2026-press.htm",
-      "status": "reviewed_recent_enforcement_not_contagion"
-    },
-    {
-      "name": "Private credit",
-      "url": "https://www.fitchratings.com/research/banks/north-american-private-credit-conditions-weaken-modestly-in-3q26-17-12-2026",
-      "publication_date": "2026-12-17",
-      "status": "rating_agency_research_not_regulatory_confirmation"
     }
   ],
   "missing": [
     "OFR current value",
-    "MOVE current value",
-    "dollar swaps",
+    "MOVE",
+    "VIX9D/VIX3M",
+    "Dec16 funding independent value",
+    "dollar cross-currency funding",
     "Treasury liquidity",
-    "equity peak drawdowns",
-    "global sovereign/fund/payment contagion exhaustive verification",
-    "CRE aggregate",
-    "energy physical disruption verification",
-    "historical threshold alignment",
-    "prior alert ledger verification"
-  ],
-  "assessment": "Observed volatility eased and monthly VX contango widened; credit OAS and repo rates do not establish synchronous stress. ECB rate increase and existing bank enforcement do not independently establish a new qualifying contagion event. Coverage incomplete."
+    "official equity drawdowns",
+    "institutional contagion primary evidence including banks funds payments private credit CRE",
+    "energy disruption primary event evidence",
+    "natural run history",
+    "historical alert comparison"
+  ]
 }
