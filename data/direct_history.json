@@ -1,22 +1,4 @@
 {
-  "2026-12-11": {
-    "SOFR": {
-      "available_at_utc": null,
-      "date": "2026-12-11",
-      "retrieved_utc": "2026-12-14T15:40:23.022949+00:00",
-      "series": "SOFR",
-      "source": "https://www.newyorkfed.org/markets/reference-rates/sofr",
-      "value": 4.13
-    },
-    "TGCR": {
-      "available_at_utc": null,
-      "date": "2026-12-11",
-      "retrieved_utc": "2026-12-14T15:40:23.023332+00:00",
-      "series": "TGCR",
-      "source": "https://www.newyorkfed.org/markets/reference-rates/tgcr",
-      "value": 4.1
-    }
-  },
   "2026-12-14": {
     "SOFR": {
       "available_at_utc": null,
