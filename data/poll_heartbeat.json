@@ -9,9 +9,9 @@
   "natural_schedule_attempt": true,
   "natural_schedule_only": true,
   "operational_only": true,
-  "recorded_at_utc": "2026-12-19T00:33:24.825667+00:00",
+  "recorded_at_utc": "2026-12-19T02:40:07.552675+00:00",
   "run_attempt": "1",
-  "run_id": "50418848114",
+  "run_id": "50432928277",
   "schema": "fcews.poll_heartbeat.v1",
   "stage_outcomes": {
     "bridge": "success",
