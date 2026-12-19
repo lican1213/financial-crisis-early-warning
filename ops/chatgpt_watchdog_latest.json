@@ -2,13 +2,13 @@
   "schema": "fcews.chatgpt.watchdog.v1",
   "origin": "automation_unverified_schedule",
   "scheduled_for_utc": null,
-  "checked_at_utc": "2026-12-19T00:28:19Z",
+  "checked_at_utc": "2026-12-19T02:28:12Z",
   "operational_only": true,
   "authorizes_notification": false,
   "last_successful_scheduled_poll_utc": "2026-12-10T09:58:36.938579Z",
-  "run_id": "50407145016",
-  "heartbeat_age_minutes": 83.19,
-  "last_success_age_minutes": 12389.701033333333,
+  "run_id": "50418848114",
+  "heartbeat_age_minutes": 114.78625,
+  "last_success_age_minutes": 12509.584366666666,
   "natural_run_intervals_minutes": null,
   "past_24h_continuous": false,
   "coverage": "partial",
@@ -29,29 +29,19 @@
     },
     {
       "channel": "volatility",
-      "url": "https://www.cboe.com/markets/us/futures/market-statistics/settlement/futures/daily/",
-      "observation_date": "2026-12-18",
+      "url": "https://fred.stlouisfed.org/series/VIXCLS",
+      "observation_date": "2026-12-17",
       "values": {
-        "F1": 19.6035,
-        "F2": 20.4094
+        "VIXCLS": 20.38
       },
       "status": "observed"
     },
     {
-      "channel": "volatility",
-      "url": "https://www.cboe.com/tradable-products/vix/",
-      "observation_date": "2026-12-18",
-      "values": {
-        "VIX": 20.84
-      },
-      "status": "intraday_not_close"
-    },
-    {
       "channel": "funding",
       "url": "https://fred.stlouisfed.org/series/SOFR",
-      "observation_date": "2026-12-17",
+      "observation_date": "2026-12-16",
       "values": {
-        "SOFR": 4.17
+        "SOFR": 4.18
       },
       "status": "observed"
     },
@@ -61,15 +51,6 @@
       "observation_date": "2026-12-17",
       "values": {
         "DGS10": 4.99
-      },
-      "status": "observed"
-    },
-    {
-      "channel": "sovereign",
-      "url": "https://fred.stlouisfed.org/series/DGS30",
-      "observation_date": "2026-12-17",
-      "values": {
-        "DGS30": 5.38
       },
       "status": "observed"
     },
@@ -101,25 +82,28 @@
       "status": "observed"
     },
     {
+      "channel": "funding",
+      "url": "https://www.newyorkfed.org/markets/desk-operations/repo",
+      "observation_date": "2026-12-18",
+      "values": {
+        "afternoon_repo_accepted_usd_billions": 1,
+        "rate_pct": 4.25
+      },
+      "status": "observed"
+    },
+    {
       "channel": "composite",
       "url": "https://www.financialresearch.gov/financial-stress-index/",
       "status": "page_read_value_unavailable"
-    },
-    {
-      "channel": "institution",
-      "url": "https://www.treas.gov/system/files/261/FSOC_20261210_Readout.pdf",
-      "observation_date": "2026-12-10",
-      "status": "readout_observed_not_current_comprehensive_review"
     }
   ],
   "missing": [
     "OFR value",
-    "MOVE and spot index term structure",
-    "VIX closing value",
-    "BGCR TGCR and cross-border funding",
-    "Treasury liquidity",
+    "MOVE and term structures",
+    "latest SOFR BGCR TGCR cross-border funding",
+    "DGS30 Treasury liquidity",
     "equity drawdowns",
-    "comprehensive current institution payment sovereign private credit CRE energy emergency policy review",
+    "comprehensive institution payment sovereign private credit CRE energy emergency policy review",
     "historical thresholds and alert history",
     "workflow run intervals"
   ]
