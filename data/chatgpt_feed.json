@@ -14,7 +14,7 @@
     "verified_candidate_issue_is_not_sufficient_evidence": true
   },
   "current_technical_severity": "unknown",
-  "fingerprint_sha256": "0ac829166f2b1d47c7a175dd33f8707a3dcc7e2fa5fea72789b6774be963903d",
+  "fingerprint_sha256": "66b5aa6d4f2b8798c30b755eff751dd7f70ddd7aabb4985590e1ebd53f2b6cdd",
   "health_not_financial_crisis": true,
   "last_evidence_observation_dates": {
     "BGCR": "2026-12-17",
@@ -27,7 +27,7 @@
     "authorizes_notification": false,
     "china_recovery_breadth_score": null,
     "china_source_status": "independent_original_document_verification_required",
-    "source_snapshot_date": "2026-12-19",
+    "source_snapshot_date": "2026-12-20",
     "staffing_firm_source_status": "independent_original_document_verification_required",
     "staffing_global_score": null,
     "status": "fresh",
@@ -91,6 +91,7 @@
     "available_issuers": [
       "HAYS",
       "KORN_FERRY",
+      "MANPOWERGROUP",
       "PAGEGROUP",
       "RANDSTAD"
     ],
@@ -107,6 +108,12 @@
         "period_end": "2026-07-31",
         "source_url": "https://ir.kornferry.com/news-events/press-releases/detail/733/korn-ferry-announces-first-quarter-fiscal-2027-results-of-operations"
       },
+      "MANPOWERGROUP": {
+        "basis": "organic_constant_currency_revenue_yoy_pct",
+        "direction": "positive",
+        "period_end": "2026-09-30",
+        "source_url": "https://www.manpowergroup.com/en/news-releases/news/manpowergroup-reports-3rd-quarter-2026-results"
+      },
       "PAGEGROUP": {
         "basis": "constant_currency_gross_profit_yoy_pct",
         "direction": "positive",
@@ -120,13 +127,11 @@
         "source_url": "https://www.randstad.com/press/2026/q3-2026-continued-top-line-momentum-drives-double-digit-profit-growth/"
       }
     },
-    "missing_issuers": [
-      "MANPOWERGROUP"
-    ],
-    "positive_fee_breadth_pct": null,
+    "missing_issuers": [],
+    "positive_fee_breadth_pct": 80.0,
     "risk_alert_authorized": false,
     "staffing_global_score": null,
-    "status": "partial"
+    "status": "complete"
   },
   "technical_model_comparable_to_weekly": false,
   "transport": "ChatGPT_hourly_poll_not_GitHub_webhook",
