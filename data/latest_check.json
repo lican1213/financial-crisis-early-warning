@@ -5,23 +5,13 @@
   "confirmation_matches": {},
   "confirming_families": [],
   "critical_families": [],
-  "evidence_sha256": "cc4cc419def477e6dcac9e413490e4aab25e3d963da7b77972124a1af4e7fc03",
-  "first_recorded_utc": "2026-12-18T16:15:32.155831+00:00",
+  "evidence_sha256": "abcef5f0997b6d8328f4f803017d3134f3256f9722e91aa330a9dd3843920514",
+  "first_recorded_utc": "2026-12-20T01:03:39.161020+00:00",
   "observations": {
-    "ANFCI": {
-      "date": "2026-12-04",
-      "source": "https://fred.stlouisfed.org/series/ANFCI",
-      "value": -0.455
-    },
     "BGCR": {
       "date": "2026-12-17",
       "source": "https://www.newyorkfed.org/markets/reference-rates/bgcr",
       "value": 4.14
-    },
-    "NFCI": {
-      "date": "2026-12-04",
-      "source": "https://fred.stlouisfed.org/series/NFCI",
-      "value": -0.422
     },
     "OFR_FSI": {
       "date": "2026-12-16",
@@ -32,11 +22,6 @@
       "date": "2026-12-17",
       "source": "https://www.newyorkfed.org/markets/reference-rates/sofr",
       "value": 4.17
-    },
-    "STLFSI4": {
-      "date": "2026-12-04",
-      "source": "https://fred.stlouisfed.org/series/STLFSI4",
-      "value": -0.4519
     },
     "TGCR": {
       "date": "2026-12-17",
