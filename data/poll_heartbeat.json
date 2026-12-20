@@ -1,6 +1,6 @@
 {
   "authorizes_notification": false,
-  "evidence_sha256": "cc4cc419def477e6dcac9e413490e4aab25e3d963da7b77972124a1af4e7fc03",
+  "evidence_sha256": "abcef5f0997b6d8328f4f803017d3134f3256f9722e91aa330a9dd3843920514",
   "evidence_stages_completed": false,
   "full_poll_completed": false,
   "last_successful_poll_utc": "2026-12-10T09:58:36.938579+00:00",
@@ -9,9 +9,9 @@
   "natural_schedule_attempt": true,
   "natural_schedule_only": true,
   "operational_only": true,
-  "recorded_at_utc": "2026-12-19T22:32:39.260722+00:00",
+  "recorded_at_utc": "2026-12-20T01:03:57.804668+00:00",
   "run_attempt": "1",
-  "run_id": "50548320125",
+  "run_id": "50562733741",
   "schema": "fcews.poll_heartbeat.v1",
   "stage_outcomes": {
     "bridge": "success",
