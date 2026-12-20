@@ -2,13 +2,13 @@
   "schema": "fcews.chatgpt.watchdog.v1",
   "origin": "automation_unverified_schedule",
   "scheduled_for_utc": null,
-  "checked_at_utc": "2026-12-19T23:28:36.738Z",
+  "checked_at_utc": "2026-12-20T00:28:40.359Z",
   "operational_only": true,
   "authorizes_notification": false,
   "last_successful_scheduled_poll_utc": "2026-12-10T09:58:36.938579+00:00",
   "run_id": "50548320125",
-  "heartbeat_age_minutes": 55.55,
-  "last_successful_scheduled_poll_age_minutes": 13769.6,
+  "heartbeat_age_minutes": 116.01831666666666,
+  "last_successful_scheduled_poll_age_minutes": 13830.057016666668,
   "natural_run_intervals": null,
   "coverage": "partial",
   "four_gate_review": "partial",
@@ -16,17 +16,45 @@
   "delivery_status": "unknown",
   "evidence": [
     {
-      "metric": "HY OAS",
+      "metric": "BAMLH0A0HYM2",
       "observation_date": "2026-12-17",
       "value": 3.71,
       "source_url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
       "status": "observed"
     },
     {
-      "metric": "VIX",
-      "observation_date": "2026-12-18",
-      "value": 17.39,
-      "source_url": "https://www.cboe.com/data/quotes/vix/multiple",
+      "metric": "VIXCLS",
+      "observation_date": "2026-12-17",
+      "value": 20.38,
+      "source_url": "https://fred.stlouisfed.org/series/VIXCLS",
+      "status": "observed"
+    },
+    {
+      "metric": "STLFSI4",
+      "observation_date": "2026-12-11",
+      "value": -0.2243,
+      "source_url": "https://fred.stlouisfed.org/series/STLFSI4",
+      "status": "observed"
+    },
+    {
+      "metric": "NFCI",
+      "observation_date": "2026-12-11",
+      "value": -0.433,
+      "source_url": "https://fred.stlouisfed.org/series/NFCI",
+      "status": "observed"
+    },
+    {
+      "metric": "ANFCI",
+      "observation_date": "2026-12-11",
+      "value": -0.458,
+      "source_url": "https://fred.stlouisfed.org/series/ANFCI",
+      "status": "observed"
+    },
+    {
+      "metric": "SP500",
+      "observation_date": "2026-12-17",
+      "value": 7196.6,
+      "source_url": "https://fred.stlouisfed.org/series/SP500",
       "status": "observed"
     },
     {
@@ -44,50 +72,43 @@
       "status": "observed"
     },
     {
-      "metric": "STLFSI4",
-      "observation_date": "2026-12-11",
-      "value": -0.2243,
-      "source_url": "https://fred.stlouisfed.org/series/STLFSI4",
-      "status": "observed"
-    },
-    {
-      "metric": "NFCI",
-      "observation_date": "2026-12-11",
-      "value": -0.433,
-      "source_url": "https://fred.stlouisfed.org/graph/?graph_id=976597",
-      "status": "observed"
-    },
-    {
-      "metric": "ANFCI",
-      "observation_date": "2026-12-11",
-      "value": -0.458,
-      "source_url": "https://fred.stlouisfed.org/series/ANFCI",
-      "status": "observed"
-    },
-    {
-      "metric": "DGS10",
+      "metric": "BGCR",
       "observation_date": "2026-12-17",
-      "value": 4.99,
-      "source_url": "https://fred.stlouisfed.org/series/DGS10",
+      "value": 4.14,
+      "source_url": "https://www.newyorkfed.org/markets/data-hub",
       "status": "observed"
     },
     {
-      "metric": "SP500",
+      "metric": "TGCR",
       "observation_date": "2026-12-17",
-      "value": 7196.6,
-      "source_url": "https://fred.stlouisfed.org/series/SP500",
+      "value": 4.14,
+      "source_url": "https://www.newyorkfed.org/markets/data-hub",
+      "status": "observed"
+    },
+    {
+      "metric": "repo accepted USD billions",
+      "observation_date": "2026-12-18",
+      "value": 1.002,
+      "source_url": "https://www.newyorkfed.org/markets/data-hub",
+      "status": "observed"
+    },
+    {
+      "metric": "ECB rate increase bp",
+      "observation_date": "2026-12-17",
+      "value": 25,
+      "source_url": "https://www.ecb.europa.eu/press/press_conference/monetary-policy-statement/2026/html/ecb.is261217~6ec8abb070.et.html",
       "status": "observed"
     }
   ],
   "missing": [
-    "OFR FSI current value",
-    "MOVE primary source",
-    "Treasury liquidity",
+    "OFR current official value",
+    "MOVE and VIX term structure",
+    "Treasury yields and liquidity",
     "cross-border dollar funding",
     "global equity drawdowns",
-    "current primary-source institutional and sovereign contagion, energy, emergency measures",
+    "complete institutional sovereign payment private credit CRE and energy event verification",
     "workflow API confirmation",
     "historical alert comparison"
   ],
-  "notes": "Heartbeat natural attempt 1 collect failure, full poll false. VIX term structure upward Jan 17.26 Feb 19.22 on Dec 18. No sufficient new trigger established."
+  "notes": "Feed candidate_count=0; heartbeat natural attempt 1 collect failure, full poll false. Same-date credit, volatility and funding readings do not establish a new systemic trigger; ECB energy-driven rate hike is not itself a contagion event."
 }
