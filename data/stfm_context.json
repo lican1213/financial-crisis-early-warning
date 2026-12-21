@@ -1,11 +1,11 @@
 {
-  "last_checked_utc_date": "2026-12-20",
+  "last_checked_utc_date": "2026-12-21",
   "observation": {
     "code": "OFR_REPO_DVP_G30",
     "date": "2026-12-17",
     "mnemonic": "REPO-DVP_AR_G30-P",
     "purpose": "context_only",
-    "retrieved_at_utc": "2026-12-20T05:30:24.365309+00:00",
+    "retrieved_at_utc": "2026-12-21T06:04:46.908832+00:00",
     "source_url": "https://www.financialresearch.gov/short-term-funding-monitor/api-specs/api-data-single/",
     "unit": "percent",
     "value": 4.26
