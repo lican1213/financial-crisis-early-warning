@@ -1,19 +1,19 @@
 {
   "ANFCI": {
     "available_at_utc": null,
-    "date": "2026-12-04",
-    "retrieved_utc": "2026-12-09T21:43:02.199378+00:00",
+    "date": "2026-12-11",
+    "retrieved_utc": "2026-12-22T01:27:10.942889+00:00",
     "series": "ANFCI",
     "source": "https://fred.stlouisfed.org/series/ANFCI",
-    "value": -0.455
+    "value": -0.458
   },
   "BAMLH0A0HYM2": {
     "available_at_utc": null,
-    "date": "2026-12-08",
-    "retrieved_utc": "2026-12-09T21:43:02.199677+00:00",
+    "date": "2026-12-18",
+    "retrieved_utc": "2026-12-22T01:27:10.943193+00:00",
     "series": "BAMLH0A0HYM2",
     "source": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
-    "value": 3.6
+    "value": 3.65
   },
   "BGCR": {
     "available_at_utc": null,
@@ -25,27 +25,27 @@
   },
   "DGS10": {
     "available_at_utc": null,
-    "date": "2026-12-08",
-    "retrieved_utc": "2026-12-09T21:43:03.035165+00:00",
+    "date": "2026-12-18",
+    "retrieved_utc": "2026-12-22T01:27:11.375616+00:00",
     "series": "DGS10",
     "source": "https://fred.stlouisfed.org/series/DGS10",
-    "value": 5.01
+    "value": 4.98
   },
   "DGS30": {
     "available_at_utc": null,
-    "date": "2026-12-08",
-    "retrieved_utc": "2026-12-09T21:43:03.158656+00:00",
+    "date": "2026-12-18",
+    "retrieved_utc": "2026-12-22T01:27:11.376722+00:00",
     "series": "DGS30",
     "source": "https://fred.stlouisfed.org/series/DGS30",
-    "value": 5.38
+    "value": 5.37
   },
   "NFCI": {
     "available_at_utc": null,
-    "date": "2026-12-04",
-    "retrieved_utc": "2026-12-09T21:43:02.199020+00:00",
+    "date": "2026-12-11",
+    "retrieved_utc": "2026-12-22T01:27:10.942539+00:00",
     "series": "NFCI",
     "source": "https://fred.stlouisfed.org/series/NFCI",
-    "value": -0.422
+    "value": -0.433
   },
   "OFR_FSI": {
     "available_at_utc": null,
@@ -65,11 +65,11 @@
   },
   "STLFSI4": {
     "available_at_utc": null,
-    "date": "2026-12-04",
-    "retrieved_utc": "2026-12-09T21:43:02.198475+00:00",
+    "date": "2026-12-11",
+    "retrieved_utc": "2026-12-22T01:27:10.941952+00:00",
     "series": "STLFSI4",
     "source": "https://fred.stlouisfed.org/series/STLFSI4",
-    "value": -0.4519
+    "value": -0.2243
   },
   "TGCR": {
     "available_at_utc": null,
@@ -81,10 +81,10 @@
   },
   "VIXCLS": {
     "available_at_utc": null,
-    "date": "2026-12-08",
-    "retrieved_utc": "2026-12-09T21:43:02.200154+00:00",
+    "date": "2026-12-18",
+    "retrieved_utc": "2026-12-22T01:27:10.943730+00:00",
     "series": "VIXCLS",
     "source": "https://fred.stlouisfed.org/series/VIXCLS",
-    "value": 21.83
+    "value": 17.39
   }
 }

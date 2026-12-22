@@ -13,16 +13,23 @@
     "research_context_cannot_authorize_crisis_notification": true,
     "verified_candidate_issue_is_not_sufficient_evidence": true
   },
-  "current_technical_severity": "unknown",
-  "fingerprint_sha256": "a6b5e9f3346d650c3a32fbedf80d1b1bcc523d8b5790f08fc8404b6091abfaf9",
+  "current_technical_severity": "green",
+  "fingerprint_sha256": "fc43ac08f0e35603ec2574bd012d98fc1621c36c0960a8a6b11e89ab1c190eb2",
   "health_not_financial_crisis": true,
   "last_evidence_observation_dates": {
+    "ANFCI": "2026-12-11",
+    "BAMLH0A0HYM2": "2026-12-18",
     "BGCR": "2026-12-18",
+    "DGS10": "2026-12-18",
+    "DGS30": "2026-12-18",
+    "NFCI": "2026-12-11",
     "OFR_FSI": "2026-12-17",
     "SOFR": "2026-12-18",
-    "TGCR": "2026-12-18"
+    "STLFSI4": "2026-12-11",
+    "TGCR": "2026-12-18",
+    "VIXCLS": "2026-12-18"
   },
-  "latest_evidence_sha256": "868a8a340a0d31a121900a7f4d7c24f545b62832dff1ba8e476e25f06d7fc4d1",
+  "latest_evidence_sha256": "ce5b164a4f99f13ae196de150cbd703b5274be8be2aff051f7efb7482c26f1cd",
   "leading_research": {
     "authorizes_notification": false,
     "china_recovery_breadth_score": null,
@@ -34,7 +41,7 @@
     "us_observation_dates": {},
     "us_source_status": "partial"
   },
-  "monitor_health": "degraded",
+  "monitor_health": "healthy",
   "nbs_pmi_research": {
     "authorizes_notification": false,
     "china_recovery_breadth_score": null,
