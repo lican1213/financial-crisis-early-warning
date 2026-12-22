@@ -63,12 +63,18 @@ class CollectorTests(unittest.TestCase):
             raise TimeoutError("FRED unavailable")
         def fake_nyfed(series, timeout):
             return ob(series, 3.9)
+        def fake_cboe(timeout, now):
+            raise TimeoutError("CBOE unavailable")
         with patch("fcews.collect.fetch_fred", fake_fred), patch(
             "fcews.collect.fetch_nyfed", fake_nyfed
-        ), patch("fcews.collect.fetch_ofr", lambda timeout: ob("OFR_FSI", -1)):
+        ), patch("fcews.collect.fetch_ofr", lambda timeout: ob("OFR_FSI", -1)), patch(
+            "fcews.collect.fetch_cboe_vix", fake_cboe
+        ):
             rows, errors = collect_all(0.1)
         self.assertEqual(rows["SOFR"].value, 3.9)
         self.assertEqual(rows["OFR_FSI"].value, -1)
+        self.assertNotIn("VIXCLS", rows)
+        self.assertIn("CBOE:VIX", errors)
         self.assertEqual(len([k for k in errors if k.startswith("FRED:")]), 9)
 
 
@@ -229,6 +235,21 @@ class MonitorTests(unittest.TestCase):
         self.assertEqual(result["status"], "partial")
         self.assertEqual(read_json(self.root / "data/health.json", {})["unresolved_source_errors"],
                          ["FRED:TGCR"])
+
+    def test_stale_live_credit_does_not_certify_usable_collection(self):
+        now = datetime(2026, 11, 5, 1, 0, tzinfo=timezone.utc)
+        rows = {key: ob(key, value, "2026-11-04") for key, value in
+                {"STLFSI4": -0.5, "VIXCLS": 18, "SOFR": 3.93, "TGCR": 3.92}.items()}
+        rows["BAMLH0A0HYM2"] = ob("BAMLH0A0HYM2", 3, "2026-10-30")
+        output_path = self.root / "gh_output.txt"
+        with patch.dict("os.environ", {"GITHUB_OUTPUT": str(output_path)}):
+            result = run(self.root, lambda: (rows, {}), now)
+        health = read_json(self.root / "data/health.json", {})
+        self.assertEqual(result["status"], "degraded")
+        self.assertFalse(health["last_successful_data"])
+        self.assertIn("credit", health["missing_required_families"])
+        self.assertIn("healthy=false", output_path.read_text().splitlines())
+        self.assertEqual(health["lagging_live_observations_business_days"]["BAMLH0A0HYM2"], 4)
 
     def test_old_daily_rates_cannot_certify_fully_healthy_monitor(self):
         now = datetime(2026, 11, 5, 1, 0, tzinfo=timezone.utc)

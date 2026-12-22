@@ -108,13 +108,16 @@ def reconcile_health(root: Path, client: GitHubClient) -> str:
                       "Source diagnostics:\n\n\`\`\`json\n" + details + "\n\`\`\`\n\n"
                       "Review the latest Actions job and official feeds; do not infer market calm.")
         return "opened"
-    if status in ("healthy", "partial"):
+    if status == "healthy":
         for issue in matching:
             client.patch(issue["number"], {
                 "state": "closed",
                 "state_reason": "completed",
             })
         return "recovered" if matching else "not_applicable"
+    if status == "partial":
+        # Still missing required coverage: keep any open incident untouched.
+        return "not_applicable"
     return "unrecognized_health"
 
 

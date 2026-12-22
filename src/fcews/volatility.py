@@ -15,11 +15,10 @@ import math
 import re
 import statistics
 from concurrent.futures import ThreadPoolExecutor, as_completed
-from datetime import date, datetime, timezone, timedelta
+from datetime import date, datetime, timezone
 from pathlib import Path
-from zoneinfo import ZoneInfo
 
-from .collect import read_url, FRED_GRAPH
+from .collect import read_url, FRED_GRAPH, latest_exchange_day
 from .cli import ROOT, write_if_changed
 
 CBOE_BASE = "https://cdn.cboe.com/api/global/us_indices/daily_prices"
@@ -142,14 +141,6 @@ def parse_cfe_vx_settlement(raw: str, settlement_date: str) -> dict:
     }
 
 
-def _latest_exchange_day(now: datetime) -> date:
-    et = now.astimezone(ZoneInfo("America/New_York"))
-    day = et.date() if et.hour >= 19 else et.date() - timedelta(days=1)
-    while day.weekday() >= 5:
-        day -= timedelta(days=1)
-    return day
-
-
 def collect_context(now: datetime | None = None, fetcher=read_url, include_futures: bool = True) -> dict:
     now = now or datetime.now(timezone.utc)
     sources, errors, indexed, yields = {}, {}, {}, {}
@@ -158,7 +149,7 @@ def collect_context(now: datetime | None = None, fetcher=read_url, include_futur
         jobs.append(("CBOE:" + code, CBOE_BASE + "/" + code + "_History.csv"))
     for code in FRED_YIELDS:
         jobs.append(("FRED:" + code, FRED_GRAPH + "?id=" + code + "&cosd=2026-01-01"))
-    as_of = _latest_exchange_day(now)
+    as_of = latest_exchange_day(now)
     # Official date-specific settlement CSV is explicitly labeled post-close.
     if include_futures:
         jobs.append(("CFE:VX", CFE_ENDPOINT + "?dt=" + as_of.isoformat()))

@@ -10,7 +10,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 from urllib.parse import urlsplit
 
-from .collect import collect_all
+from .collect import collect_all, CBOE_VIX_HOSTS
 from .core import Observation, advance_state, decide, fresh, indicators
 from .events import verify_events
 from .quality import late_source_dates
@@ -23,8 +23,9 @@ REQUIRED_FAMILIES = frozenset({"system", "credit", "volatility", "funding"})
 def split_source_errors(errors: dict[str, str], fetched: dict[str, Observation]):
     """Separate failed primary requests from successful official fallback coverage.
 
-    FRED and NY Fed expose SOFR/TGCR independently. A failed redundant read
-    remains auditable but must not imply the rate itself is unavailable.
+    FRED and NY Fed expose SOFR/TGCR independently; FRED VIXCLS is also published
+    by Cboe directly. A failed redundant read remains auditable but must not
+    imply the measure itself is unavailable.
     """
     unresolved, recovered = {}, {}
     for name, message in errors.items():
@@ -39,7 +40,11 @@ def split_source_errors(errors: dict[str, str], fetched: dict[str, Observation])
             and ((provider == "FRED" and source_host in {"newyorkfed.org", "www.newyorkfed.org"})
                  or (provider == "NYFED" and source_host == "fred.stlouisfed.org"))
         )
-        (recovered if other_official_available else unresolved)[name] = message
+        cboe_vix_available = (
+            sep and provider == "FRED" and code == "VIXCLS" and source is not None
+            and source_host in CBOE_VIX_HOSTS
+        )
+        (recovered if other_official_available or cboe_vix_available else unresolved)[name] = message
     return unresolved, recovered
 
 
@@ -169,9 +174,15 @@ def run(root: Path = ROOT, collector=collect_all, now: datetime | None = None):
     present = outcome["present_families"]
     # A recent cache supports continuity of risk analysis but CANNOT prove the
     # current polling run is healthy if the official endpoints all failed.
-    live_present = sorted({v["family"] for v in indicators(fetched, now.date()).values()})
+    live_indicators = indicators(fetched, now.date())
     lagging_sources = late_source_dates(fetched, now.date())
-    usable = len(live_present) >= 3
+    # The risk model can retain recent historical credit as context, but a
+    # fetched old credit print does not satisfy the operational credit gate.
+    live_present = sorted({item["family"] for code, item in live_indicators.items()
+                           if item["family"] != "credit" or code not in lagging_sources})
+    # Credit is a required family with no official fallback: restoring only VIX
+    # must not make the monitor usable or clear the degraded data-health state.
+    usable = len(live_present) >= 3 and "credit" in live_present
     fully_covered = REQUIRED_FAMILIES.issubset(live_present)
     health_status = ("healthy" if fully_covered and not unresolved_errors and not lagging_sources
                      else "partial" if usable else "degraded")
