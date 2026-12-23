@@ -1,38 +1,4 @@
 {
-  "2026-12-15": {
-    "BAMLH0A0HYM2": {
-      "available_at_utc": null,
-      "date": "2026-12-15",
-      "retrieved_utc": "2026-12-22T01:27:10.943193+00:00",
-      "series": "BAMLH0A0HYM2",
-      "source": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
-      "value": 3.91
-    },
-    "SOFR": {
-      "available_at_utc": null,
-      "date": "2026-12-15",
-      "retrieved_utc": "2026-12-16T17:58:09.615053+00:00",
-      "series": "SOFR",
-      "source": "https://www.newyorkfed.org/markets/reference-rates/sofr",
-      "value": 4.2
-    },
-    "TGCR": {
-      "available_at_utc": null,
-      "date": "2026-12-15",
-      "retrieved_utc": "2026-12-16T17:58:09.615178+00:00",
-      "series": "TGCR",
-      "source": "https://www.newyorkfed.org/markets/reference-rates/tgcr",
-      "value": 4.17
-    },
-    "VIXCLS": {
-      "available_at_utc": null,
-      "date": "2026-12-15",
-      "retrieved_utc": "2026-12-22T01:27:10.943730+00:00",
-      "series": "VIXCLS",
-      "source": "https://fred.stlouisfed.org/series/VIXCLS",
-      "value": 25.4
-    }
-  },
   "2026-12-16": {
     "BAMLH0A0HYM2": {
       "available_at_utc": null,

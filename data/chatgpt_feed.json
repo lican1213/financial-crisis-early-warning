@@ -14,7 +14,7 @@
     "verified_candidate_issue_is_not_sufficient_evidence": true
   },
   "current_technical_severity": "green",
-  "fingerprint_sha256": "e948a64b375be0c9dc3ce5e7c80a89bec664afa697416d5eaad4ebe986888827",
+  "fingerprint_sha256": "17db08b62036251b6baaa825bd0a1932d62ef94895c4e91477180404742543d6",
   "health_not_financial_crisis": true,
   "last_evidence_observation_dates": {
     "ANFCI": "2026-12-11",
@@ -63,22 +63,14 @@
   },
   "nbs_property_research": {
     "china_recovery_breadth_score": null,
-    "developer_source": "https://www.stats.gov.cn/sj/zxfb/202612/t20261215_1966081.html",
-    "directional_signals": {
-      "developer_mortgage_receipts_yoy_pp_change": -1.1,
-      "new_price_rising_city_count_change": -4,
-      "residential_sales_cumulative_yoy_pp_change": -1.2,
-      "unsold_area_yoy_pp_change": -0.3,
-      "used_price_rising_city_count_change": -5
-    },
+    "directional_signals": null,
     "needs_independent_pboc_mortgage_crosscheck": true,
-    "new_city_rising_count": 13,
-    "new_price_source": "https://www.stats.gov.cn/sj/zxfb/202612/t20261215_1966077.html",
+    "new_city_rising_count": null,
     "risk_alert_authorized": false,
-    "source_period": "2026-11-30",
-    "status": "source_snapshot_available_not_original_vintage",
+    "source_period": null,
+    "status": "missing_or_stale",
     "turning_point_confirmed": false,
-    "used_city_rising_count": 4
+    "used_city_rising_count": null
   },
   "notification_decision": "ChatGPT_independent_primary_source_and_four_gate_review_required",
   "pboc_credit_research": {
