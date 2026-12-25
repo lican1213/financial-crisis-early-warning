@@ -1,5 +1,5 @@
 {
-  "as_of_date_utc": "2026-12-24",
+  "as_of_date_utc": "2026-12-25",
   "model_comparability": "not_calibrated",
   "notification_authorized": false,
   "official_release_research": {
@@ -31,21 +31,21 @@
     "observations": {
       "BAMLC0A0CM": {
         "frequency": "daily",
-        "observation_date": "2026-12-22",
+        "observation_date": "2026-12-23",
         "producer": "ICE_BofA",
         "publication_date": null,
-        "retrieved_utc": "2026-12-24T07:49:43.459821+00:00",
+        "retrieved_utc": "2026-12-25T08:02:15.192090+00:00",
         "source_url": "https://fred.stlouisfed.org/series/BAMLC0A0CM",
         "unit": "percent",
-        "value": 0.97,
+        "value": 0.96,
         "vintage_status": "latest_not_original_release"
       },
       "ICSA": {
         "frequency": "weekly",
-        "observation_date": "2026-12-12",
+        "observation_date": "2026-12-19",
         "producer": "US_DOL",
         "publication_date": null,
-        "retrieved_utc": "2026-12-24T07:49:43.453770+00:00",
+        "retrieved_utc": "2026-12-25T08:02:15.184478+00:00",
         "source_url": "https://fred.stlouisfed.org/series/ICSA",
         "unit": "persons",
         "value": 181000.0,
@@ -56,7 +56,7 @@
         "observation_date": "2026-10-01",
         "producer": "BLS",
         "publication_date": null,
-        "retrieved_utc": "2026-12-24T07:49:43.453216+00:00",
+        "retrieved_utc": "2026-12-25T08:02:15.184030+00:00",
         "source_url": "https://fred.stlouisfed.org/series/JTSJOL",
         "unit": "thousand_vacancies",
         "value": 7739.0,
@@ -64,24 +64,24 @@
       },
       "T10Y2Y": {
         "frequency": "daily",
-        "observation_date": "2026-12-23",
+        "observation_date": "2026-12-24",
         "producer": "FED",
         "publication_date": null,
-        "retrieved_utc": "2026-12-24T07:49:43.458826+00:00",
+        "retrieved_utc": "2026-12-25T08:02:15.191235+00:00",
         "source_url": "https://fred.stlouisfed.org/series/T10Y2Y",
         "unit": "percentage_points",
-        "value": 0.17,
+        "value": 0.19,
         "vintage_status": "latest_not_original_release"
       },
       "T10Y3M": {
         "frequency": "daily",
-        "observation_date": "2026-12-23",
+        "observation_date": "2026-12-24",
         "producer": "FED",
         "publication_date": null,
-        "retrieved_utc": "2026-12-24T07:49:43.455405+00:00",
+        "retrieved_utc": "2026-12-25T08:02:15.185794+00:00",
         "source_url": "https://fred.stlouisfed.org/series/T10Y3M",
         "unit": "percentage_points",
-        "value": 0.57,
+        "value": 0.58,
         "vintage_status": "latest_not_original_release"
       },
       "TEMPHELPS": {
@@ -89,7 +89,7 @@
         "observation_date": "2026-11-01",
         "producer": "BLS",
         "publication_date": null,
-        "retrieved_utc": "2026-12-24T07:49:43.452383+00:00",
+        "retrieved_utc": "2026-12-25T08:02:15.183412+00:00",
         "source_url": "https://fred.stlouisfed.org/series/TEMPHELPS",
         "unit": "thousand_persons",
         "value": 2510.1,
