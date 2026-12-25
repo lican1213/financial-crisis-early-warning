@@ -1,38 +1,38 @@
 {
   "alert_role": "context_only_no_independent_family_or_notification_gate",
-  "as_of_date_utc": "2026-12-24",
+  "as_of_date_utc": "2026-12-25",
   "context": {
     "equity_vol_index_term_structure": {
-      "equity_index_spread_vix9d_minus_vix3m": -6.41,
-      "equity_index_spread_vix_minus_vix3m": -3.48,
+      "equity_index_spread_vix9d_minus_vix3m": -7.0,
+      "equity_index_spread_vix_minus_vix3m": -3.89,
       "instrument": "CBOE_EQUITY_IMPLIED_VOL_INDICES_NOT_VIX_FUTURES",
       "near_term_equity_implied_vol_higher": false,
-      "observation_date": "2026-12-23"
+      "observation_date": "2026-12-24"
     },
     "indexes": {
       "VIX": {
-        "date": "2026-12-23",
+        "date": "2026-12-24",
         "source_url": "https://cdn.cboe.com/api/global/us_indices/daily_prices/VIX_History.csv",
         "tenor_days": 30,
-        "value": 15.68
+        "value": 14.82
       },
       "VIX3M": {
-        "date": "2026-12-23",
+        "date": "2026-12-24",
         "source_url": "https://cdn.cboe.com/api/global/us_indices/daily_prices/VIX3M_History.csv",
         "tenor_days": 90,
-        "value": 19.16
+        "value": 18.71
       },
       "VIX6M": {
-        "date": "2026-12-23",
+        "date": "2026-12-24",
         "source_url": "https://cdn.cboe.com/api/global/us_indices/daily_prices/VIX6M_History.csv",
         "tenor_days": 180,
-        "value": 21.53
+        "value": 21.14
       },
       "VIX9D": {
-        "date": "2026-12-23",
+        "date": "2026-12-24",
         "source_url": "https://cdn.cboe.com/api/global/us_indices/daily_prices/VIX9D_History.csv",
         "tenor_days": 9,
-        "value": 12.75
+        "value": 11.71
       }
     },
     "move": {
@@ -67,18 +67,18 @@
     "vx_futures": {
       "backwardation": false,
       "contract_basis": "STANDARD_MONTHLY_VX_FUTURES",
-      "f2_minus_f1": 0.9475,
+      "f2_minus_f1": 1.0411,
       "front": {
         "expiration_date": "2027-01-20",
-        "settlement": 19.005,
+        "settlement": 18.5566,
         "symbol": "VX/F7"
       },
       "second": {
         "expiration_date": "2027-02-17",
-        "settlement": 19.9525,
+        "settlement": 19.5977,
         "symbol": "VX/G7"
       },
-      "settlement_date": "2026-12-23",
+      "settlement_date": "2026-12-24",
       "source_url": "https://www.cboe.com/markets/us/futures/market-statistics/settlement/futures/daily"
     }
   },
