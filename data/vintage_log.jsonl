@@ -307,3 +307,4 @@
 {"first_seen_utc": "2026-12-24T17:55:42.025675+00:00", "observation_date": "2026-12-22", "previous_value": null, "series": "OFR_FSI", "source": "https://www.financialresearch.gov/financial-stress-index/data/fsi.csv", "value": -2.145}
 {"first_seen_utc": "2026-12-24T17:55:42.025675+00:00", "observation_date": "2026-12-23", "previous_value": null, "series": "TGCR", "source": "https://www.newyorkfed.org/markets/reference-rates/tgcr", "value": 4.17}
 {"first_seen_utc": "2026-12-24T17:55:42.025675+00:00", "observation_date": "2026-12-23", "previous_value": null, "series": "BGCR", "source": "https://www.newyorkfed.org/markets/reference-rates/bgcr", "value": 4.17}
+{"first_seen_utc": "2026-12-25T17:56:05.267946+00:00", "observation_date": "2026-12-23", "previous_value": null, "series": "OFR_FSI", "source": "https://www.financialresearch.gov/financial-stress-index/data/fsi.csv", "value": -2.255}

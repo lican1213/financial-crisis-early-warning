@@ -49,11 +49,11 @@
   },
   "OFR_FSI": {
     "available_at_utc": null,
-    "date": "2026-12-22",
-    "retrieved_utc": "2026-12-24T17:55:42.850695+00:00",
+    "date": "2026-12-23",
+    "retrieved_utc": "2026-12-25T17:56:06.030983+00:00",
     "series": "OFR_FSI",
     "source": "https://www.financialresearch.gov/financial-stress-index/data/fsi.csv",
-    "value": -2.145
+    "value": -2.255
   },
   "SOFR": {
     "available_at_utc": null,
