@@ -14,7 +14,7 @@
     "verified_candidate_issue_is_not_sufficient_evidence": true
   },
   "current_technical_severity": "green",
-  "fingerprint_sha256": "29824f6e2f804d06f44c8e602b5b0ac672393497488e376c80b0f4c123c5964a",
+  "fingerprint_sha256": "2f26a043c03d7ae4efc0561173a10fd42f19f71fa7c2c41327c6e2abffbe66c6",
   "health_not_financial_crisis": true,
   "last_evidence_observation_dates": {
     "ANFCI": "2026-12-18",
@@ -34,16 +34,16 @@
     "authorizes_notification": false,
     "china_recovery_breadth_score": null,
     "china_source_status": "independent_original_document_verification_required",
-    "source_snapshot_date": "2026-12-24",
+    "source_snapshot_date": "2026-12-25",
     "staffing_firm_source_status": "independent_original_document_verification_required",
     "staffing_global_score": null,
     "status": "fresh",
     "us_observation_dates": {
-      "BAMLC0A0CM": "2026-12-22",
-      "ICSA": "2026-12-12",
+      "BAMLC0A0CM": "2026-12-23",
+      "ICSA": "2026-12-19",
       "JTSJOL": "2026-10-01",
-      "T10Y2Y": "2026-12-23",
-      "T10Y3M": "2026-12-23",
+      "T10Y2Y": "2026-12-24",
+      "T10Y3M": "2026-12-24",
       "TEMPHELPS": "2026-11-01"
     },
     "us_source_status": "complete"
