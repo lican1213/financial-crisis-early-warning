@@ -1,6 +1,6 @@
 {
   "alert_role": "context_only_no_independent_family_or_notification_gate",
-  "as_of_date_utc": "2026-12-25",
+  "as_of_date_utc": "2026-12-26",
   "context": {
     "equity_vol_index_term_structure": {
       "equity_index_spread_vix9d_minus_vix3m": -7.0,
@@ -63,26 +63,11 @@
         "std_daily_yield_change_bp_20d": 5.56682,
         "window": 20
       }
-    },
-    "vx_futures": {
-      "backwardation": false,
-      "contract_basis": "STANDARD_MONTHLY_VX_FUTURES",
-      "f2_minus_f1": 1.0411,
-      "front": {
-        "expiration_date": "2027-01-20",
-        "settlement": 18.5566,
-        "symbol": "VX/F7"
-      },
-      "second": {
-        "expiration_date": "2027-02-17",
-        "settlement": 19.5977,
-        "symbol": "VX/G7"
-      },
-      "settlement_date": "2026-12-24",
-      "source_url": "https://www.cboe.com/markets/us/futures/market-statistics/settlement/futures/daily"
     }
   },
-  "errors": {},
+  "errors": {
+    "CFE:VX": "ValueError: fewer than two standard monthly VX futures"
+  },
   "source_status": {
     "cboe_index_count": 4,
     "yield_maturities": [
