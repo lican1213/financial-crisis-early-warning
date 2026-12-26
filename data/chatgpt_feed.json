@@ -14,7 +14,7 @@
     "verified_candidate_issue_is_not_sufficient_evidence": true
   },
   "current_technical_severity": "green",
-  "fingerprint_sha256": "7db7492b744fbcc1bbc9652d56b0e24ee23c0662a8baeab5b52a7feb63150b58",
+  "fingerprint_sha256": "9daef368beda6f12d302efb541f53b0f9cffe83318768203f199992047787def",
   "health_not_financial_crisis": true,
   "last_evidence_observation_dates": {
     "ANFCI": "2026-12-18",
@@ -34,7 +34,7 @@
     "authorizes_notification": false,
     "china_recovery_breadth_score": null,
     "china_source_status": "independent_original_document_verification_required",
-    "source_snapshot_date": "2026-12-25",
+    "source_snapshot_date": "2026-12-26",
     "staffing_firm_source_status": "independent_original_document_verification_required",
     "staffing_global_score": null,
     "status": "fresh",
@@ -98,7 +98,6 @@
       "HAYS",
       "KORN_FERRY",
       "MANPOWERGROUP",
-      "PAGEGROUP",
       "RANDSTAD"
     ],
     "demand_directions": {
@@ -120,12 +119,6 @@
         "period_end": "2026-09-30",
         "source_url": "https://www.manpowergroup.com/en/news-releases/news/manpowergroup-reports-3rd-quarter-2026-results"
       },
-      "PAGEGROUP": {
-        "basis": "constant_currency_gross_profit_yoy_pct",
-        "direction": "positive",
-        "period_end": "2026-09-30",
-        "source_url": "https://investors.michaelpage.com/~/media/Files/P/page-v2/ir/result-reports/2026/q3-2026-trading-statement.pdf"
-      },
       "RANDSTAD": {
         "basis": "organic_revenue_yoy_pct",
         "direction": "positive",
@@ -133,11 +126,13 @@
         "source_url": "https://www.randstad.com/press/2026/q3-2026-continued-top-line-momentum-drives-double-digit-profit-growth/"
       }
     },
-    "missing_issuers": [],
-    "positive_fee_breadth_pct": 80.0,
+    "missing_issuers": [
+      "PAGEGROUP"
+    ],
+    "positive_fee_breadth_pct": null,
     "risk_alert_authorized": false,
     "staffing_global_score": null,
-    "status": "complete"
+    "status": "partial"
   },
   "technical_model_comparable_to_weekly": false,
   "transport": "ChatGPT_hourly_poll_not_GitHub_webhook",
