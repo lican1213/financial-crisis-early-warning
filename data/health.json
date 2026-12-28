@@ -1,7 +1,10 @@
 {
   "event_validation_errors": {},
   "freshness_basis": "business-day grace heuristic; no holiday or publisher release-time attestation",
-  "lagging_live_observations_business_days": {},
+  "lagging_live_observations_business_days": {
+    "DGS10": 4,
+    "DGS30": 4
+  },
   "last_observation_dates": {
     "ANFCI": "2026-12-18",
     "BAMLH0A0HYM2": "2026-12-23",
@@ -36,6 +39,6 @@
   "source_error_types": {
     "FRED:TGCR": "HTTPError"
   },
-  "status": "healthy",
+  "status": "partial",
   "unresolved_source_errors": []
 }

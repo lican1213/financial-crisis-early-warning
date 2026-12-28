@@ -5,8 +5,8 @@
   "confirmation_matches": {},
   "confirming_families": [],
   "critical_families": [],
-  "evidence_sha256": "dacaccfba2d299085c80e7a9ed343895f98754360b420ea86dbb2dc3355d7423",
-  "first_recorded_utc": "2026-12-25T17:56:05.267946+00:00",
+  "evidence_sha256": "47dedb50ce8a3861fb591b94081d61a21619e068cf5241d0a7115a9c3abbfddd",
+  "first_recorded_utc": "2026-12-28T01:06:59.620662+00:00",
   "observations": {
     "ANFCI": {
       "date": "2026-12-18",
@@ -74,5 +74,5 @@
   "source_errors": {
     "FRED:TGCR": "HTTPError"
   },
-  "status": "healthy"
+  "status": "partial"
 }
