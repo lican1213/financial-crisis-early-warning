@@ -1,16 +1,13 @@
 {
   "event_validation_errors": {},
   "freshness_basis": "business-day grace heuristic; no holiday or publisher release-time attestation",
-  "lagging_live_observations_business_days": {
-    "DGS10": 4,
-    "DGS30": 4
-  },
+  "lagging_live_observations_business_days": {},
   "last_observation_dates": {
     "ANFCI": "2026-12-18",
     "BAMLH0A0HYM2": "2026-12-24",
     "BGCR": "2026-12-24",
-    "DGS10": "2026-12-22",
-    "DGS30": "2026-12-22",
+    "DGS10": "2026-12-24",
+    "DGS30": "2026-12-24",
     "NFCI": "2026-12-18",
     "OFR_FSI": "2026-12-24",
     "SOFR": "2026-12-24",
@@ -39,6 +36,6 @@
   "source_error_types": {
     "FRED:TGCR": "HTTPError"
   },
-  "status": "partial",
+  "status": "healthy",
   "unresolved_source_errors": []
 }
