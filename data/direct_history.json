@@ -100,5 +100,23 @@
       "source": "https://fred.stlouisfed.org/series/VIXCLS",
       "value": 14.82
     }
+  },
+  "2026-12-28": {
+    "SOFR": {
+      "available_at_utc": null,
+      "date": "2026-12-28",
+      "retrieved_utc": "2026-12-29T13:57:55.523214+00:00",
+      "series": "SOFR",
+      "source": "https://www.newyorkfed.org/markets/reference-rates/sofr",
+      "value": 4.22
+    },
+    "TGCR": {
+      "available_at_utc": null,
+      "date": "2026-12-28",
+      "retrieved_utc": "2026-12-29T13:57:55.560218+00:00",
+      "series": "TGCR",
+      "source": "https://www.newyorkfed.org/markets/reference-rates/tgcr",
+      "value": 4.2
+    }
   }
 }

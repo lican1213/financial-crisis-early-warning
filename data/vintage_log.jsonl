@@ -316,3 +316,6 @@
 {"first_seen_utc": "2026-12-28T19:02:48.735412+00:00", "observation_date": "2026-12-24", "previous_value": null, "series": "BGCR", "source": "https://www.newyorkfed.org/markets/reference-rates/bgcr", "value": 4.2}
 {"first_seen_utc": "2026-12-28T22:58:56.362091+00:00", "observation_date": "2026-12-24", "previous_value": null, "series": "DGS10", "source": "https://fred.stlouisfed.org/series/DGS10", "value": 5.04}
 {"first_seen_utc": "2026-12-28T22:58:56.362091+00:00", "observation_date": "2026-12-24", "previous_value": null, "series": "DGS30", "source": "https://fred.stlouisfed.org/series/DGS30", "value": 5.43}
+{"first_seen_utc": "2026-12-29T13:57:54.976551+00:00", "observation_date": "2026-12-28", "previous_value": null, "series": "SOFR", "source": "https://www.newyorkfed.org/markets/reference-rates/sofr", "value": 4.22}
+{"first_seen_utc": "2026-12-29T13:57:54.976551+00:00", "observation_date": "2026-12-28", "previous_value": null, "series": "TGCR", "source": "https://www.newyorkfed.org/markets/reference-rates/tgcr", "value": 4.2}
+{"first_seen_utc": "2026-12-29T13:57:54.976551+00:00", "observation_date": "2026-12-28", "previous_value": null, "series": "BGCR", "source": "https://www.newyorkfed.org/markets/reference-rates/bgcr", "value": 4.2}
