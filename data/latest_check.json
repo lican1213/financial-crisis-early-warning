@@ -5,23 +5,23 @@
   "confirmation_matches": {},
   "confirming_families": [],
   "critical_families": [],
-  "evidence_sha256": "44db79e6a4ef762b6ebe1bed10129bd89a3c8aadc99a811362434330b590fb54",
-  "first_recorded_utc": "2026-12-29T21:34:00.758384+00:00",
+  "evidence_sha256": "8e6897bd6759a88790f17e4e9815ddf6e469958d65d48f5061e6356a83bca9c1",
+  "first_recorded_utc": "2026-12-30T16:07:08.819662+00:00",
   "observations": {
     "ANFCI": {
-      "date": "2026-12-18",
+      "date": "2026-12-25",
       "source": "https://fred.stlouisfed.org/series/ANFCI",
-      "value": -0.443
+      "value": -0.477
     },
     "BAMLH0A0HYM2": {
-      "date": "2026-12-28",
+      "date": "2026-12-29",
       "source": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
-      "value": 3.52
+      "value": 3.51
     },
     "BGCR": {
-      "date": "2026-12-28",
+      "date": "2026-12-29",
       "source": "https://www.newyorkfed.org/markets/reference-rates/bgcr",
-      "value": 4.2
+      "value": 4.19
     },
     "DGS10": {
       "date": "2026-12-28",
@@ -34,19 +34,19 @@
       "value": 5.44
     },
     "NFCI": {
-      "date": "2026-12-18",
+      "date": "2026-12-25",
       "source": "https://fred.stlouisfed.org/series/NFCI",
-      "value": -0.438
+      "value": -0.458
     },
     "OFR_FSI": {
-      "date": "2026-12-25",
+      "date": "2026-12-28",
       "source": "https://www.financialresearch.gov/financial-stress-index/data/fsi.csv",
-      "value": -2.39
+      "value": -2.321
     },
     "SOFR": {
-      "date": "2026-12-28",
+      "date": "2026-12-29",
       "source": "https://www.newyorkfed.org/markets/reference-rates/sofr",
-      "value": 4.22
+      "value": 4.21
     },
     "STLFSI4": {
       "date": "2026-12-18",
@@ -54,14 +54,14 @@
       "value": -0.2358
     },
     "TGCR": {
-      "date": "2026-12-28",
+      "date": "2026-12-29",
       "source": "https://www.newyorkfed.org/markets/reference-rates/tgcr",
-      "value": 4.2
+      "value": 4.19
     },
     "VIXCLS": {
-      "date": "2026-12-28",
+      "date": "2026-12-29",
       "source": "https://fred.stlouisfed.org/series/VIXCLS",
-      "value": 15.43
+      "value": 15.55
     }
   },
   "present_families": [
