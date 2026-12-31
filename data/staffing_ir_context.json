@@ -1,5 +1,5 @@
 {
-  "as_of_date_utc": "2026-12-30",
+  "as_of_date_utc": "2026-12-31",
   "breadth_definition": "simple 5-issuer positive comparable direction share, NOT demand-volume weighting or forecast-calibrated",
   "errors": {
     "PAGEGROUP": "ValueError: issuer PDF redirect not pinned to original source"
