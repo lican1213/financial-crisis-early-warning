@@ -9,19 +9,19 @@
   },
   "BAMLH0A0HYM2": {
     "available_at_utc": null,
-    "date": "2026-12-29",
-    "retrieved_utc": "2026-12-30T16:07:08.821414+00:00",
+    "date": "2026-12-30",
+    "retrieved_utc": "2026-12-31T15:44:32.912325+00:00",
     "series": "BAMLH0A0HYM2",
     "source": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
-    "value": 3.51
+    "value": 3.56
   },
   "BGCR": {
     "available_at_utc": null,
-    "date": "2026-12-29",
-    "retrieved_utc": "2026-12-30T16:07:09.366273+00:00",
+    "date": "2026-12-30",
+    "retrieved_utc": "2026-12-31T15:44:33.568515+00:00",
     "series": "BGCR",
     "source": "https://www.newyorkfed.org/markets/reference-rates/bgcr",
-    "value": 4.19
+    "value": 4.18
   },
   "DGS10": {
     "available_at_utc": null,
@@ -49,19 +49,19 @@
   },
   "OFR_FSI": {
     "available_at_utc": null,
-    "date": "2026-12-28",
-    "retrieved_utc": "2026-12-30T16:07:09.570800+00:00",
+    "date": "2026-12-29",
+    "retrieved_utc": "2026-12-31T15:44:33.825143+00:00",
     "series": "OFR_FSI",
     "source": "https://www.financialresearch.gov/financial-stress-index/data/fsi.csv",
-    "value": -2.321
+    "value": -2.377
   },
   "SOFR": {
     "available_at_utc": null,
-    "date": "2026-12-29",
-    "retrieved_utc": "2026-12-30T16:07:09.263975+00:00",
+    "date": "2026-12-30",
+    "retrieved_utc": "2026-12-31T15:44:33.514544+00:00",
     "series": "SOFR",
     "source": "https://www.newyorkfed.org/markets/reference-rates/sofr",
-    "value": 4.21
+    "value": 4.2
   },
   "STLFSI4": {
     "available_at_utc": null,
@@ -73,18 +73,18 @@
   },
   "TGCR": {
     "available_at_utc": null,
-    "date": "2026-12-29",
-    "retrieved_utc": "2026-12-30T16:07:09.277061+00:00",
+    "date": "2026-12-30",
+    "retrieved_utc": "2026-12-31T15:44:33.515570+00:00",
     "series": "TGCR",
     "source": "https://www.newyorkfed.org/markets/reference-rates/tgcr",
-    "value": 4.19
+    "value": 4.18
   },
   "VIXCLS": {
     "available_at_utc": null,
-    "date": "2026-12-29",
-    "retrieved_utc": "2026-12-30T16:07:08.822053+00:00",
+    "date": "2026-12-30",
+    "retrieved_utc": "2026-12-31T15:44:32.912799+00:00",
     "series": "VIXCLS",
     "source": "https://fred.stlouisfed.org/series/VIXCLS",
-    "value": 15.55
+    "value": 16.82
   }
 }

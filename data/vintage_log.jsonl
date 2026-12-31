@@ -335,3 +335,9 @@
 {"first_seen_utc": "2026-12-30T18:01:42.797338+00:00", "observation_date": "2026-12-25", "previous_value": null, "series": "STLFSI4", "source": "https://fred.stlouisfed.org/series/STLFSI4", "value": -0.7245}
 {"first_seen_utc": "2026-12-30T22:06:19.234621+00:00", "observation_date": "2026-12-29", "previous_value": null, "series": "DGS10", "source": "https://fred.stlouisfed.org/series/DGS10", "value": 5.07}
 {"first_seen_utc": "2026-12-30T22:06:19.234621+00:00", "observation_date": "2026-12-29", "previous_value": null, "series": "DGS30", "source": "https://fred.stlouisfed.org/series/DGS30", "value": 5.46}
+{"first_seen_utc": "2026-12-31T15:44:32.910661+00:00", "observation_date": "2026-12-30", "previous_value": null, "series": "BAMLH0A0HYM2", "source": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2", "value": 3.56}
+{"first_seen_utc": "2026-12-31T15:44:32.910661+00:00", "observation_date": "2026-12-30", "previous_value": null, "series": "VIXCLS", "source": "https://fred.stlouisfed.org/series/VIXCLS", "value": 16.82}
+{"first_seen_utc": "2026-12-31T15:44:32.910661+00:00", "observation_date": "2026-12-30", "previous_value": null, "series": "SOFR", "source": "https://www.newyorkfed.org/markets/reference-rates/sofr", "value": 4.2}
+{"first_seen_utc": "2026-12-31T15:44:32.910661+00:00", "observation_date": "2026-12-29", "previous_value": null, "series": "OFR_FSI", "source": "https://www.financialresearch.gov/financial-stress-index/data/fsi.csv", "value": -2.377}
+{"first_seen_utc": "2026-12-31T15:44:32.910661+00:00", "observation_date": "2026-12-30", "previous_value": null, "series": "TGCR", "source": "https://www.newyorkfed.org/markets/reference-rates/tgcr", "value": 4.18}
+{"first_seen_utc": "2026-12-31T15:44:32.910661+00:00", "observation_date": "2026-12-30", "previous_value": null, "series": "BGCR", "source": "https://www.newyorkfed.org/markets/reference-rates/bgcr", "value": 4.18}
