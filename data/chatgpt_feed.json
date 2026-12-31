@@ -14,7 +14,7 @@
     "verified_candidate_issue_is_not_sufficient_evidence": true
   },
   "current_technical_severity": "green",
-  "fingerprint_sha256": "b63bb34fcb58e4f89c506f4559ee6e7e4d69be4a3643702ba6dc4b3ba0787ba0",
+  "fingerprint_sha256": "9a2bd536cc4dbb2559b244e57ebc53ed5ba8fc5955f12d7c578c9cf8a777e6fe",
   "health_not_financial_crisis": true,
   "last_evidence_observation_dates": {
     "ANFCI": "2026-12-25",
@@ -34,16 +34,16 @@
     "authorizes_notification": false,
     "china_recovery_breadth_score": null,
     "china_source_status": "independent_original_document_verification_required",
-    "source_snapshot_date": "2026-12-30",
+    "source_snapshot_date": "2026-12-31",
     "staffing_firm_source_status": "independent_original_document_verification_required",
     "staffing_global_score": null,
     "status": "fresh",
     "us_observation_dates": {
-      "BAMLC0A0CM": "2026-12-28",
+      "BAMLC0A0CM": "2026-12-29",
       "ICSA": "2026-12-19",
       "JTSJOL": "2026-10-01",
-      "T10Y2Y": "2026-12-29",
-      "T10Y3M": "2026-12-29",
+      "T10Y2Y": "2026-12-30",
+      "T10Y3M": "2026-12-30",
       "TEMPHELPS": "2026-11-01"
     },
     "us_source_status": "complete"
@@ -53,12 +53,12 @@
     "authorizes_notification": false,
     "china_recovery_breadth_score": null,
     "observation_periods": {
-      "NBS_PMI_MANUFACTURING": "2026-11-30",
-      "NBS_PMI_NEW_ORDERS": "2026-11-30",
-      "NBS_PMI_SMALL": "2026-11-30"
+      "NBS_PMI_MANUFACTURING": "2026-12-31",
+      "NBS_PMI_NEW_ORDERS": "2026-12-31",
+      "NBS_PMI_SMALL": "2026-12-31"
     },
-    "published_date": "2026-11-30",
-    "source_url": "https://www.stats.gov.cn/sj/zxfbhjd/202611/t20261130_1965955.html",
+    "published_date": "2026-12-31",
+    "source_url": "https://www.stats.gov.cn/sj/zxfbhjd/202612/t20261231_1966220.html",
     "status": "source_snapshot_available_not_independent_vintage"
   },
   "nbs_property_research": {
