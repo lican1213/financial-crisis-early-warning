@@ -341,3 +341,5 @@
 {"first_seen_utc": "2026-12-31T15:44:32.910661+00:00", "observation_date": "2026-12-29", "previous_value": null, "series": "OFR_FSI", "source": "https://www.financialresearch.gov/financial-stress-index/data/fsi.csv", "value": -2.377}
 {"first_seen_utc": "2026-12-31T15:44:32.910661+00:00", "observation_date": "2026-12-30", "previous_value": null, "series": "TGCR", "source": "https://www.newyorkfed.org/markets/reference-rates/tgcr", "value": 4.18}
 {"first_seen_utc": "2026-12-31T15:44:32.910661+00:00", "observation_date": "2026-12-30", "previous_value": null, "series": "BGCR", "source": "https://www.newyorkfed.org/markets/reference-rates/bgcr", "value": 4.18}
+{"first_seen_utc": "2026-12-31T22:13:49.398923+00:00", "observation_date": "2026-12-30", "previous_value": null, "series": "DGS10", "source": "https://fred.stlouisfed.org/series/DGS10", "value": 5.06}
+{"first_seen_utc": "2026-12-31T22:13:49.398923+00:00", "observation_date": "2026-12-30", "previous_value": null, "series": "DGS30", "source": "https://fred.stlouisfed.org/series/DGS30", "value": 5.47}
