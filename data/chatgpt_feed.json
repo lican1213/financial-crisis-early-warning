@@ -14,7 +14,7 @@
     "verified_candidate_issue_is_not_sufficient_evidence": true
   },
   "current_technical_severity": "green",
-  "fingerprint_sha256": "e6a35c603ba1fb026a024794ecbac182673526eaab045ad93ec9ab135f9aea07",
+  "fingerprint_sha256": "d233452a6bb04478f8490eef15c51f6bd1f1e0dff6c27ae63fc0b1e3c75a9fa7",
   "health_not_financial_crisis": true,
   "last_evidence_observation_dates": {
     "ANFCI": "2026-12-25",
@@ -23,13 +23,13 @@
     "DGS10": "2026-12-30",
     "DGS30": "2026-12-30",
     "NFCI": "2026-12-25",
-    "OFR_FSI": "2026-12-29",
+    "OFR_FSI": "2026-12-30",
     "SOFR": "2026-12-30",
     "STLFSI4": "2026-12-25",
     "TGCR": "2026-12-30",
     "VIXCLS": "2026-12-30"
   },
-  "latest_evidence_sha256": "d35dc2a7feae140f09a039d5702c1d163d4a48939d7a6d86b4db91270c54eae2",
+  "latest_evidence_sha256": "676253f8b66cf21383f610f4f401bac7b52462719c09651bb88341cddb1f6990",
   "leading_research": {
     "authorizes_notification": false,
     "china_recovery_breadth_score": null,
